@@ -36,6 +36,7 @@ document.addEventListener('DOMContentLoaded', () => {
   let resourcesState = null; // Holds json/resource.json content
   let adminsState = null;    // Holds json/admins.json content
   let watchPartyState = null; // Holds json/watch_party.json content
+  let clubClassesState = null; // Holds json/club_classes.json content
   let isDataLoading = false;
 
   /* ==========================================================================
@@ -401,18 +402,22 @@ document.addEventListener('DOMContentLoaded', () => {
     discussions(data) {
       const courseData = (data && data.courseData) || { courses: [] };
       const techData = (data && data.techData) || { discussions: [] };
+      const clubData = (data && data.clubData) || { discussions: [] };
 
       const courses = courseData.courses || [];
-      const topics = techData.topics || [];
       const techDiscussions = techData.topics
-        ? topics.flatMap(t => t.discussions || [])
+        ? techData.topics.flatMap(t => t.discussions || [])
         : (techData.discussions || []);
+      const clubClasses = clubData.topics
+        ? clubData.topics.flatMap(t => t.discussions || [])
+        : (clubData.discussions || []);
 
       // Calculate total counts
       let totalCourseLectures = 0;
       courses.forEach(c => { totalCourseLectures += (c.lectures || []).length; });
 
       const totalTechDiscussions = techDiscussions.length;
+      const totalClubClasses = clubClasses.length;
 
       // Helper function to build a single discussion item card HTML
       function renderDiscussionCard(item) {
@@ -435,16 +440,23 @@ document.addEventListener('DOMContentLoaded', () => {
           `;
         }
 
+        const semesterTagHtml = item.semester
+          ? `<span class="semester-tag">${escapeHTML(item.semester)}</span>`
+          : '';
+        const instructorHtml = item.instructor
+          ? `<p class="lecture-instructor">Guided by: <strong>${escapeHTML(item.instructor)}</strong></p>`
+          : '';
+
         return `
           <div class="discussion-accordion-item" id="discussion-${escapeHTML(item.discussionId)}">
             <div class="discussion-accordion-header-wrapper">
               <button class="discussion-accordion-header" aria-expanded="false" aria-controls="content-discussion-${escapeHTML(item.discussionId)}">
                 <div class="discussion-header-meta">
-                  <span class="semester-tag">${escapeHTML(item.semester)}</span>
+                  ${semesterTagHtml}
                   <span class="id-tag">${escapeHTML(item.discussionId)}</span>
                 </div>
                 <h4 class="lecture-title">${escapeHTML(item.title)}</h4>
-                <p class="lecture-instructor">Guided by: <strong>${escapeHTML(item.instructor)}</strong></p>
+                ${instructorHtml}
                 <svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                   <polyline points="6 9 12 15 18 9"></polyline>
                 </svg>
@@ -475,67 +487,79 @@ document.addEventListener('DOMContentLoaded', () => {
         `;
       }
 
-      // Build Technical Discussions HTML (Topics Accordion if topics present, else flat)
-      let techDiscussionsHtml = '';
-      if (totalTechDiscussions === 0) {
-        techDiscussionsHtml = '<p class="no-data">No technical discussions available yet.</p>';
-      } else if (techData.topics && techData.topics.length > 0) {
-        let topicItemsHtml = '';
-        topics.forEach(topic => {
-          let discussionsHtml = '';
-          const discussions = topic.discussions || [];
+      // Helper function to build Topics Accordion or flat grid HTML
+      function renderTopicsOrFlat(sectionData, flatItems, emptyMessage) {
+        if (flatItems.length === 0) {
+          return `<p class="no-data">${emptyMessage}</p>`;
+        }
+        if (sectionData.topics && sectionData.topics.length > 0) {
+          let topicItemsHtml = '';
+          sectionData.topics.forEach(topic => {
+            let discussionsHtml = '';
+            const discussions = topic.discussions || [];
 
-          if (discussions.length === 0) {
-            discussionsHtml = '<p class="no-data">No discussions in this topic.</p>';
-          } else {
-            discussions.forEach(item => {
-              discussionsHtml += renderDiscussionCard(item);
-            });
-          }
+            if (discussions.length === 0) {
+              discussionsHtml = '<p class="no-data">No discussions in this topic.</p>';
+            } else {
+              discussions.forEach(item => {
+                discussionsHtml += renderDiscussionCard(item);
+              });
+            }
 
-          topicItemsHtml += `
-            <div class="topic-accordion-item" id="topic-${escapeHTML(topic.topicId)}">
-              <div style="display: flex; align-items: center; justify-content: space-between; padding-right: 1rem; position: relative;">
-                <button class="topic-accordion-header" aria-expanded="false" aria-controls="discussions-${escapeHTML(topic.topicId)}" style="flex: 1; padding-right: 2.2rem; position: relative;">
-                  <span class="topic-title-text">${escapeHTML(topic.topicName)}</span>
-                  <svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="6 9 12 15 18 9"></polyline>
-                  </svg>
-                  <span class="lectures-count">${discussions.length}</span>
-                </button>
-                <button class="btn-copy-id" data-copy-type="topic" data-copy-id="${escapeHTML(topic.topicId)}" title="Copy Topic Link" style="flex-shrink: 0; margin-left: 0.5rem;">
-                  <svg class="copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
-                    <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
-                  </svg>
-                </button>
-              </div>
-              <div class="topic-accordion-content" id="discussions-${escapeHTML(topic.topicId)}" style="max-height: 0;">
-                <div class="lectures-grid">
-                  ${discussionsHtml}
+            topicItemsHtml += `
+              <div class="topic-accordion-item" id="topic-${escapeHTML(topic.topicId)}">
+                <div style="display: flex; align-items: center; justify-content: space-between; padding-right: 1rem; position: relative;">
+                  <button class="topic-accordion-header" aria-expanded="false" aria-controls="discussions-${escapeHTML(topic.topicId)}" style="flex: 1; padding-right: 2.2rem; position: relative;">
+                    <span class="topic-title-text">${escapeHTML(topic.topicName)}</span>
+                    <svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                    <span class="lectures-count">${discussions.length}</span>
+                  </button>
+                  <button class="btn-copy-id" data-copy-type="topic" data-copy-id="${escapeHTML(topic.topicId)}" title="Copy Topic Link" style="flex-shrink: 0; margin-left: 0.5rem;">
+                    <svg class="copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                      <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                    </svg>
+                  </button>
+                </div>
+                <div class="topic-accordion-content" id="discussions-${escapeHTML(topic.topicId)}" style="max-height: 0;">
+                  <div class="lectures-grid">
+                    ${discussionsHtml}
+                  </div>
                 </div>
               </div>
+            `;
+          });
+
+          return `
+            <div class="topics-accordion">
+              ${topicItemsHtml}
             </div>
           `;
-        });
+        }
 
-        techDiscussionsHtml = `
-          <div class="topics-accordion">
-            ${topicItemsHtml}
-          </div>
-        `;
-      } else {
         let cardsHtml = '';
-        techDiscussions.forEach(item => {
+        flatItems.forEach(item => {
           cardsHtml += renderDiscussionCard(item);
         });
-
-        techDiscussionsHtml = `
+        return `
           <div class="lectures-grid">
             ${cardsHtml}
           </div>
         `;
       }
+
+      const techDiscussionsHtml = renderTopicsOrFlat(
+        techData,
+        techDiscussions,
+        'No technical discussions available yet.'
+      );
+      const clubClassesHtml = renderTopicsOrFlat(
+        clubData,
+        clubClasses,
+        'No classes by the club available yet. Coming soon.'
+      );
 
       // Build Course Discussions Accordion HTML
       let courseAccordionHtml = '';
@@ -722,7 +746,7 @@ document.addEventListener('DOMContentLoaded', () => {
                   <svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                     <polyline points="6 9 12 15 18 9"></polyline>
                   </svg>
-                  <span class="root-count">0</span>
+                  <span class="root-count">${totalClubClasses}</span>
                 </button>
                 <button class="btn-copy-id" data-copy-type="section" data-copy-id="classes-by-the-club" title="Copy Classes by the Club Link" style="flex-shrink: 0; margin-left: 0.5rem;">
                   <svg class="copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -732,7 +756,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 </button>
               </div>
               <div class="root-accordion-content" id="classes-by-the-club-content" style="max-height: 0;">
-                <p class="no-data">No classes by the club available yet. Coming soon.</p>
+                ${clubClassesHtml}
               </div>
             </div>
           </div>
@@ -1038,6 +1062,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (cleanName === 'resource.json' && resourcesState) return resourcesState;
     if (cleanName === 'admins.json' && adminsState) return adminsState;
     if (cleanName === 'watch_party.json' && watchPartyState) return watchPartyState;
+    if (cleanName === 'club_classes.json' && clubClassesState) return clubClassesState;
     if (isDataLoading) return null;
 
     isDataLoading = true;
@@ -1056,6 +1081,7 @@ document.addEventListener('DOMContentLoaded', () => {
       else if (cleanName === 'resource.json') resourcesState = data;
       else if (cleanName === 'admins.json') adminsState = data;
       else if (cleanName === 'watch_party.json') watchPartyState = data;
+      else if (cleanName === 'club_classes.json') clubClassesState = data;
       return data;
     } catch (err) {
       console.error(`Error fetching ${fileName}:`, err);
@@ -1164,7 +1190,8 @@ document.addEventListener('DOMContentLoaded', () => {
     } else if (renderKey === 'discussions') {
       const courseData = await fetchAppData('json/course.json');
       const techData = await fetchAppData('json/technical.json');
-      data = { courseData, techData };
+      const clubData = await fetchAppData('json/club_classes.json');
+      data = { courseData, techData, clubData };
     } else if (renderKey === 'watchParty') {
       data = await fetchAppData('json/watch_party.json');
     } else if (renderKey === 'resources') {
@@ -1515,9 +1542,10 @@ document.addEventListener('DOMContentLoaded', () => {
       // 5. Handle redirect query parameters (auto-expand and scroll)
       if (queryParams) {
         if (queryParams.discussion) {
-          expandRootSection('technical');
           const discussionCard = document.getElementById(`discussion-${queryParams.discussion}`);
           if (discussionCard) {
+            const rootItem = discussionCard.closest('.root-accordion-item');
+            expandRootSection(rootItem ? rootItem.id.replace('root-section-', '') : 'technical');
             const topicItem = discussionCard.closest('.topic-accordion-item');
             if (topicItem) expandAccordionItem(topicItem);
             expandDiscussionItem(discussionCard);
@@ -1528,9 +1556,10 @@ document.addEventListener('DOMContentLoaded', () => {
             }, 150);
           }
         } else if (queryParams.topic) {
-          expandRootSection('technical');
           const topicItem = document.getElementById(`topic-${queryParams.topic}`);
           if (topicItem) {
+            const rootItem = topicItem.closest('.root-accordion-item');
+            expandRootSection(rootItem ? rootItem.id.replace('root-section-', '') : 'technical');
             expandAccordionItem(topicItem);
             setTimeout(() => {
               topicItem.scrollIntoView({ behavior: 'smooth', block: 'start' });

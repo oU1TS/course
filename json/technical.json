@@ -1,6 +1,30 @@
 {
   "topics": [
     {
+      "topicId": "tech-disc-2",
+      "topicName": "#2 — Kali Linux",
+      "discussions": [
+        {
+          "discussionId": "tech-disc-2.2",
+          "title": "Kali Linux 1st Class Part 02 002",
+          "semester": "Autumn 2026",
+          "instructor": "",
+          "description": "",
+          "videoUrl": "https://youtu.be/eeh2nRRMKLc",
+          "notesUrl": ""
+        },
+        {
+          "discussionId": "tech-disc-2.1",
+          "title": "Kali Linux 1st Class Part 01",
+          "semester": "Autumn 2026",
+          "instructor": "",
+          "description": "",
+          "videoUrl": "https://youtu.be/lKJSEcNru5Q",
+          "notesUrl": ""
+        }
+      ]
+    },
+    {
       "topicId": "tech-disc-1",
       "topicName": "#1",
       "discussions": [

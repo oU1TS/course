@@ -1,0 +1,73 @@
+{
+  "topics": [
+    {
+      "topicId": "club-cp",
+      "topicName": "CP Classes",
+      "discussions": [
+        {
+          "discussionId": "club-cp-1",
+          "title": "1st CP Class 003",
+          "semester": "",
+          "instructor": "",
+          "description": "",
+          "videoUrl": "https://youtu.be/yZUF9KuLloA",
+          "notesUrl": ""
+        },
+        {
+          "discussionId": "club-cp-2",
+          "title": "2nd CP Class 004",
+          "semester": "",
+          "instructor": "",
+          "description": "",
+          "videoUrl": "https://youtu.be/Togic2rwgQI",
+          "notesUrl": ""
+        },
+        {
+          "discussionId": "club-cp-3",
+          "title": "3rd CP Class 007",
+          "semester": "",
+          "instructor": "",
+          "description": "",
+          "videoUrl": "https://youtu.be/Qw7wgxcG-qQ",
+          "notesUrl": ""
+        },
+        {
+          "discussionId": "club-cp-4",
+          "title": "4th CP Class",
+          "semester": "",
+          "instructor": "",
+          "description": "",
+          "videoUrl": "https://youtu.be/O7OdDqQQrTY",
+          "notesUrl": ""
+        },
+        {
+          "discussionId": "club-cp-5",
+          "title": "5th CP Class",
+          "semester": "",
+          "instructor": "",
+          "description": "",
+          "videoUrl": "https://youtu.be/pQh8wb217hg",
+          "notesUrl": ""
+        },
+        {
+          "discussionId": "club-cp-6",
+          "title": "6th CP Class",
+          "semester": "",
+          "instructor": "",
+          "description": "",
+          "videoUrl": "https://youtu.be/c_5E3mc3ud4",
+          "notesUrl": ""
+        },
+        {
+          "discussionId": "club-cp-7",
+          "title": "7th CP Class",
+          "semester": "",
+          "instructor": "",
+          "description": "",
+          "videoUrl": "https://youtu.be/57c2Ga4UEfc",
+          "notesUrl": ""
+        }
+      ]
+    }
+  ]
+}

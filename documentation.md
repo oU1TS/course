@@ -21,6 +21,7 @@ c:\Users\gsmur\Documents\GitHub\[oU1TS]\course
 │   ├── course.json     # Content database for course discussions and lectures
 │   ├── lecture.json    # Synced content database for recorded peer classes and lectures
 │   ├── technical.json  # Content database for technical discussions and workshops
+│   ├── club_classes.json # Content database for Classes by the Club sessions
 │   ├── resource.json   # Content database for academic toolkits, drives, and trackers
 │   ├── obe_data.json   # Content database for CO/PO outcome mappings, K-profiles, and sandbox tasks
 │   └── admins.json     # Content database for department batchwise student admins and support links
@@ -108,7 +109,13 @@ graph TD
 
 ## 🕒 Version History
 
-### 🔗 v1.7.0 — Centralized JSON Directory & Batchwise Admins Dropdown (Current)
+### 🔗 v1.8.0 — Classes by the Club, Kali Linux Discussions & Project Guidelines (Current)
+* **Classes by the Club (`json/club_classes.json`)**: Added a dedicated JSON database for club-led sessions (starting with `club-cp` — 7 Competitive Programming classes) and wired `app.js` to lazily fetch, cache, and render it inside the `#classes-by-the-club-content` root accordion using a shared `renderTopicsOrFlat` helper.
+* **New Technical Discussions Topic (`tech-disc-2`)**: Added `#2 — Kali Linux` (`tech-disc-2.1` and `tech-disc-2.2`) to `json/technical.json`.
+* **Optional Metadata & Deep-Linking**: Made `semester` and `instructor` tags conditional in `renderDiscussionCard()`, and updated `?discussion=` / `?topic=` deep-link resolution to auto-expand whichever `.root-accordion-item` contains the target card or topic.
+* **Repository Guidelines (`AGENTS.md`)**: Added `AGENTS.md` defining documentation maintenance, serial session archiving in `doc/prompt/`, code quality/styling standards, and commit summary conventions.
+
+### 🔗 v1.7.0 — Centralized JSON Directory & Batchwise Admins Dropdown
 * **Centralized JSON Directory (`json/`)**: Moved all `.json` content databases (`course.json`, `data.json`, `lecture.json`, `technical.json`, `resource.json`, `obe_data.json`) from the root directory into a new `json/` directory to clean up the codebase root.
 * **Batchwise Admins Content Database (`json/admins.json`)**: Created `json/admins.json` to keep and maintain batchwise student support administrators categorized by department (CSE 62nd, 61st, 60th, 59th batches), roles, and contact channels.
 * **Homepage Batchwise Admins Dropdown Section**: Added a new "Our Batchwise admins" section at the bottom of the homepage (`#home-view`).
