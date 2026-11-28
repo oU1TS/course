@@ -105,8 +105,8 @@ The Hero Section is **not** defined statically in `index.html`. It is generated 
 ### Rendering & Interaction Flow
 - **Data Load**: Invoked when the hash is `#discussions` via `Render.discussions({ courseData, techData })` (fetching `course.json` and `technical.json` first if uncached).
 - **Multi-Tier Accordion Hierarchy**:
-  1. **Root Section Accordions**: Top-level dropdown containers for **Course Discussions** (`#root-section-course`) and **Technical Discussions** (`#root-section-technical`).
-  2. **Course Accordions**: Inner course panel dropdowns grouped by `courseId` inside Course Discussions.
+  1. **Root Section Accordions / Desktop Grid Boxes**: Top-level containers for **Course Discussions** (`#root-section-course`), **Technical Discussions** (`#root-section-technical`), **ECA Discussions** (`#root-section-eca`), and **Classes by the Club** (`#root-section-classes-by-the-club`). On mobile (`<= 768px`), they expand inline as vertical accordions; on desktop (`>= 769px`), `.root-discussions-container` renders them as a 2-column grid of boxes that open `#discussions-modal` via `openDiscussionsModal()` / `closeDiscussionsModal()` (temporarily mounting `.root-accordion-content` inside `#discussions-modal-body` and restoring it on close).
+  2. **Course & Topic Accordions**: Inner course/topic panel dropdowns grouped by `courseId` or `topicId` inside the root sections.
   3. **Item Parent Dropdowns (`.discussion-accordion-item`)**: Each individual lecture or technical discussion item is rendered as an expandable parent dropdown card.
 - **Item Collapsed vs Expanded View**:
   - **Collapsed View (Before Expanding)**: Each item's header (`.discussion-accordion-header`) displays `"lectureId"` / `"discussionId"` tag, `"title"`, `"semester"` tag, and `"instructor"`, along with the copy link button and dropdown arrow. It hides `"description"`, `"videoUrl"`, and `"notesUrl"`.

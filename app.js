@@ -1200,6 +1200,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!data) return; // Error or loading rendered inside fetchAppData
 
     // 3. Clear container & Dynamic Render
+    closeDiscussionsModal();
     if (contentApp) {
       contentApp.innerHTML = '';
       if (Render[renderKey]) {
@@ -1425,18 +1426,34 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       }
     } else if (viewKey === 'discussions') {
-      // 1. Bind Root Accordion Toggle Click Handlers
-      const rootHeaders = document.querySelectorAll('.root-accordion-header');
-      rootHeaders.forEach(header => {
-        header.addEventListener('click', () => {
-          const item = header.closest('.root-accordion-item');
-          const isExpanded = header.getAttribute('aria-expanded') === 'true';
+      // 1. Bind Root Accordion / Desktop Grid Box Click Handlers
+      const rootItems = document.querySelectorAll('.root-accordion-item');
+      rootItems.forEach(item => {
+        const header = item.querySelector('.root-accordion-header');
+        if (!header) return;
 
+        const handleRootActivate = () => {
+          if (isDesktopDiscussions()) {
+            openDiscussionsModal(item);
+            return;
+          }
+          const isExpanded = header.getAttribute('aria-expanded') === 'true';
           header.setAttribute('aria-expanded', !isExpanded);
           const content = item.querySelector('.root-accordion-content');
           if (content) {
             content.style.maxHeight = !isExpanded ? 'none' : '0';
           }
+        };
+
+        header.addEventListener('click', handleRootActivate);
+
+        // Allow clicking anywhere on the desktop grid box (except copy button)
+        item.addEventListener('click', (e) => {
+          if (!isDesktopDiscussions()) return;
+          if (e.target.closest('.root-accordion-header') || e.target.closest('.btn-copy-id') || e.target.closest('.root-accordion-content')) {
+            return;
+          }
+          handleRootActivate();
         });
       });
 
@@ -1507,6 +1524,10 @@ document.addEventListener('DOMContentLoaded', () => {
       function expandRootSection(sectionKey) {
         const rootItem = document.getElementById(`root-section-${sectionKey}`);
         if (rootItem) {
+          if (isDesktopDiscussions()) {
+            openDiscussionsModal(rootItem);
+            return;
+          }
           const header = rootItem.querySelector('.root-accordion-header');
           const content = rootItem.querySelector('.root-accordion-content');
           if (header && content) {
@@ -1859,10 +1880,130 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
+  /* ==========================================================================
+     5c. Discussions Desktop Grid Modal Engine
+     ========================================================================== */
+  let activeDiscussionsModalState = null;
+  const desktopDiscussionsMedia = window.matchMedia('(min-width: 769px)');
+
+  function isDesktopDiscussions() {
+    return desktopDiscussionsMedia.matches;
+  }
+
+  function openDiscussionsModal(rootItem) {
+    const modal = document.getElementById('discussions-modal');
+    const modalBody = document.getElementById('discussions-modal-body');
+    const modalTitleEl = document.getElementById('discussions-modal-title');
+    const modalTagEl = document.getElementById('discussions-modal-tag');
+    const modalCopyBtn = document.getElementById('discussions-modal-copy-btn');
+    const modalCloseBtnEl = document.getElementById('discussions-modal-close-btn');
+
+    if (!modal || !modalBody || !rootItem) return;
+
+    if (activeDiscussionsModalState && activeDiscussionsModalState.rootItem !== rootItem) {
+      closeDiscussionsModal();
+    }
+
+    const header = rootItem.querySelector('.root-accordion-header');
+    const content = rootItem.querySelector('.root-accordion-content');
+    if (!header || !content) return;
+
+    const titleEl = rootItem.querySelector('.root-title-text');
+    const countEl = rootItem.querySelector('.root-count');
+    const copyBtn = rootItem.querySelector('.btn-copy-id');
+
+    if (modalTitleEl && titleEl) {
+      modalTitleEl.textContent = titleEl.textContent.trim();
+    }
+    if (modalTagEl) {
+      const countText = countEl ? countEl.textContent.trim() : '';
+      const countNum = parseInt(countText, 10);
+      if (!Number.isNaN(countNum)) {
+        modalTagEl.textContent = `${countNum} ${countNum === 1 ? 'Entry' : 'Entries'}`;
+      } else {
+        modalTagEl.textContent = 'Discussions';
+      }
+    }
+    if (modalCopyBtn && copyBtn) {
+      modalCopyBtn.setAttribute('data-copy-type', copyBtn.getAttribute('data-copy-type') || 'section');
+      modalCopyBtn.setAttribute('data-copy-id', copyBtn.getAttribute('data-copy-id') || '');
+      modalCopyBtn.setAttribute('title', copyBtn.getAttribute('title') || 'Copy Section Link');
+    }
+
+    modalBody.innerHTML = '';
+    modalBody.appendChild(content);
+    content.style.maxHeight = 'none';
+    header.setAttribute('aria-expanded', 'true');
+    activeDiscussionsModalState = { rootItem, content, header };
+
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    modalBody.scrollTop = 0;
+
+    if (modalCloseBtnEl) {
+      modalCloseBtnEl.focus();
+    }
+  }
+
+  function closeDiscussionsModal() {
+    const modal = document.getElementById('discussions-modal');
+    if (activeDiscussionsModalState) {
+      const { rootItem, content, header } = activeDiscussionsModalState;
+      if (rootItem && content) {
+        rootItem.appendChild(content);
+        content.style.maxHeight = '0';
+      }
+      if (header) {
+        header.setAttribute('aria-expanded', 'false');
+      }
+      activeDiscussionsModalState = null;
+    }
+
+    if (modal) {
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden', 'true');
+    }
+    document.body.style.overflow = '';
+  }
+
+  const discussionsModalCloseBtn = document.getElementById('discussions-modal-close-btn');
+  if (discussionsModalCloseBtn) {
+    discussionsModalCloseBtn.addEventListener('click', closeDiscussionsModal);
+  }
+
+  const discussionsModalOverlay = document.getElementById('discussions-modal');
+  if (discussionsModalOverlay) {
+    discussionsModalOverlay.addEventListener('click', (e) => {
+      if (e.target === discussionsModalOverlay) {
+        closeDiscussionsModal();
+      }
+    });
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    if (notesModalOverlay && notesModalOverlay.classList.contains('open')) return;
+    if (selectModalOverlay && selectModalOverlay.classList.contains('open')) return;
+    if (discussionsModalOverlay && discussionsModalOverlay.classList.contains('open')) {
+      closeDiscussionsModal();
+    }
+  });
+
+  if (desktopDiscussionsMedia.addEventListener) {
+    desktopDiscussionsMedia.addEventListener('change', (e) => {
+      if (!e.matches && activeDiscussionsModalState) {
+        closeDiscussionsModal();
+      }
+    });
+  }
+
   // Link copy click handler binder
   function bindCopyButtons() {
     const copyButtons = document.querySelectorAll('.btn-copy-id');
     copyButtons.forEach(btn => {
+      if (btn.dataset.copyBound === 'true') return;
+      btn.dataset.copyBound = 'true';
       btn.addEventListener('click', (e) => {
         e.stopPropagation(); // Prevent accordion toggling or other triggers
         const type = btn.getAttribute('data-copy-type');

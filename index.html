@@ -123,6 +123,30 @@
     </div>
   </div>
 
+  <!-- Modal for expanded Discussions category (Desktop) -->
+  <div id="discussions-modal" class="modal-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="discussions-modal-title">
+    <div class="modal-wrapper discussions-modal-wrapper">
+      <div class="modal-header">
+        <div class="discussions-modal-header-info">
+          <span id="discussions-modal-tag" class="modal-tag">Discussions</span>
+          <h3 id="discussions-modal-title" class="discussions-modal-title">Category</h3>
+        </div>
+        <div class="discussions-modal-header-actions">
+          <button id="discussions-modal-copy-btn" class="btn-copy-id" data-copy-type="section" data-copy-id="" title="Copy Section Link">
+            <svg class="copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+              <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+            </svg>
+          </button>
+          <button id="discussions-modal-close-btn" class="modal-close-btn" aria-label="Close modal window">&times;</button>
+        </div>
+      </div>
+      <div id="discussions-modal-body" class="modal-body discussions-modal-body">
+        <!-- Active root discussion content is mounted here on desktop -->
+      </div>
+    </div>
+  </div>
+
   <!-- Modal for selecting notes when multiple exist -->
   <div id="notes-select-modal" class="modal-overlay" aria-hidden="true" role="dialog">
     <div class="modal-wrapper select-modal-wrapper" style="max-width: 480px;">

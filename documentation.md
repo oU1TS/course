@@ -109,7 +109,12 @@ graph TD
 
 ## 🕒 Version History
 
-### 🔗 v1.8.0 — Classes by the Club, Kali Linux Discussions & Project Guidelines (Current)
+### 🔗 v1.8.1 — Desktop Discussions Grid & Modal View (Current)
+* **Desktop-Only Discussions Grid (`@media (min-width: 769px)`)**: Converted `.root-discussions-container` on desktop viewports into a 2-column grid of interactive category boxes (`.root-accordion-item`), while preserving the inline stacked accordion layout on mobile (`<= 768px`).
+* **Discussions Modal Window (`#discussions-modal`)**: Clicking any root discussion grid box on desktop opens `#discussions-modal` in `index.html`, mounting the category's `.root-accordion-content` into `#discussions-modal-body` via `openDiscussionsModal()` / `closeDiscussionsModal()` in `app.js` and restoring it cleanly on close, Escape, route change, or viewport resize to mobile.
+* **Deep-Link & Nested Modal Support**: Updated `expandRootSection()` so `#discussions?section=...`, `?course=...`, `?topic=...`, `?lecture=...`, and `?discussion=...` deep links open `#discussions-modal` on desktop before expanding and scrolling to the target item, and layered `#notes-select-modal` / `#lecture-select-modal` (`z-index: 1010`) above `#discussions-modal`.
+
+### 🔗 v1.8.0 — Classes by the Club, Kali Linux Discussions & Project Guidelines
 * **Classes by the Club (`json/club_classes.json`)**: Added a dedicated JSON database for club-led sessions (starting with `club-cp` — 7 Competitive Programming classes) and wired `app.js` to lazily fetch, cache, and render it inside the `#classes-by-the-club-content` root accordion using a shared `renderTopicsOrFlat` helper.
 * **New Technical Discussions Topic (`tech-disc-2`)**: Added `#2 — Kali Linux` (`tech-disc-2.1` and `tech-disc-2.2`) to `json/technical.json`.
 * **Optional Metadata & Deep-Linking**: Made `semester` and `instructor` tags conditional in `renderDiscussionCard()`, and updated `?discussion=` / `?topic=` deep-link resolution to auto-expand whichever `.root-accordion-item` contains the target card or topic.

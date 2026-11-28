@@ -1033,6 +1033,60 @@ body.light-theme .modal-wrapper {
   padding: 0.6rem 1.2rem;
 }
 
+#notes-select-modal,
+#lecture-select-modal {
+  z-index: 1010;
+}
+
+.discussions-modal-wrapper {
+  max-width: min(1000px, calc(100vw - 4rem));
+  max-height: calc(100vh - 4rem);
+  display: flex;
+  flex-direction: column;
+}
+
+.discussions-modal-header-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+  flex: 1;
+}
+
+.discussions-modal-title {
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  font-weight: 800;
+  line-height: 1.25;
+  margin: 0;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.discussions-modal-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.discussions-modal-body {
+  overflow-y: auto;
+  overflow-x: hidden;
+  max-height: calc(100vh - 10rem);
+  padding: 1.5rem;
+}
+
+#discussions-modal-body .root-accordion-content {
+  max-height: none !important;
+  display: block !important;
+  overflow: visible !important;
+  padding: 0;
+  border-top: none;
+}
+
 /* Card Links (for About Features & Join Instructions) */
 .card-links {
   display: flex;
@@ -1142,6 +1196,54 @@ body.light-theme .modal-wrapper {
   border-top: 1px solid var(--border-color);
   padding: 1.5rem;
   overflow: visible !important;
+}
+
+/* Desktop Only: Root Discussion Dropdowns as Grid Boxes Opening in Modal */
+@media (min-width: 769px) {
+  .root-discussions-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    max-width: 950px;
+    margin: 0 auto;
+  }
+
+  .root-accordion-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 150px;
+    background-color: var(--bg-secondary);
+    transition: border-color var(--transition-speed) ease, transform var(--transition-speed) ease;
+    cursor: pointer;
+  }
+
+  .root-accordion-item:hover {
+    transform: translateY(-2px);
+  }
+
+  .root-accordion-item > div:first-child {
+    height: 100%;
+    padding-right: 1.25rem !important;
+  }
+
+  .root-accordion-header {
+    height: 100%;
+    padding: 2rem 2.75rem 2rem 1.75rem !important;
+    background: transparent;
+  }
+
+  .root-accordion-header .accordion-arrow {
+    transform: rotate(-90deg);
+  }
+
+  .root-accordion-header[aria-expanded="true"] .accordion-arrow {
+    transform: rotate(-90deg);
+  }
+
+  .root-discussions-container .root-accordion-content {
+    display: none !important;
+  }
 }
 
 .topics-accordion,
