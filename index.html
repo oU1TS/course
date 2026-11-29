@@ -167,6 +167,57 @@
     </div>
   </div>
 
+  <!-- Modal for Work in Progress / Contact Info -->
+  <div id="wip-info-modal" class="modal-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="wip-modal-title">
+    <div class="modal-wrapper select-modal-wrapper" style="max-width: 480px;">
+      <div class="modal-header">
+        <span id="wip-modal-tag" class="modal-tag">Work in Progress</span>
+        <button id="wip-modal-close-btn" class="modal-close-btn" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <h3 id="wip-modal-title" class="modal-title" style="font-size: 1.4rem; margin-bottom: 0.5rem;">Work in Progress</h3>
+        <p id="wip-modal-description" class="modal-description" style="margin-bottom: 1.5rem; font-size: 0.9rem;">Contact the people below for updates:</p>
+        <div id="wip-modal-links" class="modal-links"
+          style="flex-direction: column; align-items: stretch; margin-top: 0; padding-top: 0; border-top: none; gap: 0.75rem;">
+          <!-- Contact links populated dynamically -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom-to-Top Built-in Video Player Modal -->
+  <div id="video-player-modal" class="modal-overlay video-modal-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
+    <div class="modal-wrapper video-modal-wrapper">
+      <div class="modal-header video-modal-header">
+        <div class="discussions-modal-header-info">
+          <span id="video-modal-tag" class="modal-tag">Video Player</span>
+          <h3 id="video-modal-title" class="discussions-modal-title">Session Recording</h3>
+        </div>
+        <button id="video-modal-close-btn" class="modal-close-btn" aria-label="Close video player">&times;</button>
+      </div>
+      <div class="modal-body video-modal-body">
+        <div class="video-embed-container">
+          <iframe id="video-player-iframe" title="YouTube video player" src="" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="video-modal-details">
+          <p id="video-modal-description" class="video-modal-description"></p>
+          <div class="video-modal-actions">
+            <a id="video-modal-yt-link" href="#" class="card-btn video-yt-btn" target="_blank" rel="noopener noreferrer">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+              <span>Open on YouTube</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- SPA Router and Render Engines -->
   <script src="app.js"></script>
 </body>

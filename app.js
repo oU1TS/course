@@ -340,7 +340,7 @@ document.addEventListener('DOMContentLoaded', () => {
               <span class="wp-status-badge ${statusClass}">${statusLabel}</span>
             </div>
             <div class="wp-episode-row">
-              <a href="${escapeHTML(item.videoUrl)}" class="wp-thumbnail-link" target="_blank" rel="noopener noreferrer" aria-label="Watch ${escapeHTML(item.episodeTitle)}">
+              <a href="${escapeHTML(item.videoUrl)}" class="wp-thumbnail-link" data-video-title="${escapeHTML(item.episodeTitle)}" data-video-desc="${escapeHTML(item.description || '')}" data-video-tag="${escapeHTML((pl ? pl.name + ' • ' : '') + (item.episodeNum || 'Watch Party'))}" target="_blank" rel="noopener noreferrer" aria-label="Watch ${escapeHTML(item.episodeTitle)}">
                 <div class="wp-thumbnail-wrapper">
                   <img class="wp-thumbnail-img" src="${escapeHTML(item.thumbnailUrl)}" alt="${escapeHTML(item.episodeTitle)} thumbnail" loading="lazy">
                   <div class="wp-play-overlay">
@@ -358,7 +358,7 @@ document.addEventListener('DOMContentLoaded', () => {
                   <span class="wp-duration">${escapeHTML(item.duration)}</span>
                 </div>
                 <h3 class="wp-episode-title">
-                  <a href="${escapeHTML(item.videoUrl)}" target="_blank" rel="noopener noreferrer">${escapeHTML(item.episodeTitle)}</a>
+                  <a href="${escapeHTML(item.videoUrl)}" data-video-title="${escapeHTML(item.episodeTitle)}" data-video-desc="${escapeHTML(item.description || '')}" data-video-tag="${escapeHTML((pl ? pl.name + ' • ' : '') + (item.episodeNum || 'Watch Party'))}" target="_blank" rel="noopener noreferrer">${escapeHTML(item.episodeTitle)}</a>
                 </h3>
                 <p class="wp-episode-desc">${escapeHTML(item.description)}</p>
               </div>
@@ -480,7 +480,7 @@ document.addEventListener('DOMContentLoaded', () => {
               <div class="discussion-card-body">
                 ${descDropdownHtml}
                 <div class="card-actions">
-                  <a href="${escapeHTML(item.videoUrl)}" class="card-btn btn-video" target="_blank" rel="noopener noreferrer">
+                  <a href="${escapeHTML(item.videoUrl)}" class="card-btn btn-video" data-video-title="${escapeHTML(item.title)}" data-video-desc="${escapeHTML(item.description || '')}" data-video-tag="${escapeHTML(item.semester || item.discussionId || 'Video Recording')}" target="_blank" rel="noopener noreferrer">
                     <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                       <polygon points="23 7 16 12 23 17 23 7"></polygon>
                       <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
@@ -505,16 +505,36 @@ document.addEventListener('DOMContentLoaded', () => {
 
           let bodyHtml = '';
           if (Array.isArray(topic.links) && topic.links.length > 0) {
-            const linksHtml = topic.links.map(link => `
-              <a href="${escapeHTML(link.url)}" class="card-btn" target="_blank" rel="noopener noreferrer">
-                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                  <polyline points="15 3 21 3 21 9"></polyline>
-                  <line x1="10" y1="14" x2="21" y2="3"></line>
-                </svg>
-                <span>${escapeHTML(link.label)}</span>
-              </a>
-            `).join('');
+            const linksHtml = topic.links.map(link => {
+              if (link.contacts || link.modalTitle || link.modalDescription) {
+                const payload = escapeHTML(JSON.stringify({
+                  tag: link.modalTag || 'Work in Progress',
+                  title: link.modalTitle || link.label || 'Work in Progress',
+                  description: link.modalDescription || '',
+                  contacts: link.contacts || []
+                }));
+                return `
+                  <button type="button" class="card-btn btn-topic-modal" data-modal-info="${payload}">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <line x1="12" y1="16" x2="12" y2="12"></line>
+                      <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                    </svg>
+                    <span>${escapeHTML(link.label)}</span>
+                  </button>
+                `;
+              }
+              return `
+                <a href="${escapeHTML(link.url)}" class="card-btn" target="_blank" rel="noopener noreferrer">
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                  <span>${escapeHTML(link.label)}</span>
+                </a>
+              `;
+            }).join('');
             bodyHtml += `<div class="topic-links-bar">${linksHtml}</div>`;
           }
           if (subtopics.length > 0) {
@@ -661,7 +681,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     <div class="discussion-card-body">
                       ${descDropdownHtml}
                       <div class="card-actions">
-                        <a href="${escapeHTML(item.videoUrl)}" class="card-btn btn-video" target="_blank" rel="noopener noreferrer">
+                        <a href="${escapeHTML(item.videoUrl)}" class="card-btn btn-video" data-video-title="${escapeHTML(item.title)}" data-video-desc="${escapeHTML(item.description || '')}" data-video-tag="${escapeHTML(item.semester || item.lectureId || 'Video Recording')}" target="_blank" rel="noopener noreferrer">
                           <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <polygon points="23 7 16 12 23 17 23 7"></polygon>
                             <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
@@ -2048,6 +2068,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.addEventListener('keydown', (e) => {
     if (e.key !== 'Escape') return;
+    if (videoModalOverlay && videoModalOverlay.classList.contains('open')) return;
+    if (wipModalOverlay && wipModalOverlay.classList.contains('open')) return;
     if (notesModalOverlay && notesModalOverlay.classList.contains('open')) return;
     if (selectModalOverlay && selectModalOverlay.classList.contains('open')) return;
     if (discussionsModalOverlay && discussionsModalOverlay.classList.contains('open')) {
@@ -2062,6 +2084,223 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   }
+
+  /* ==========================================================================
+     5d. Bottom-to-Top Built-in Video Player Modal Engine
+     ========================================================================== */
+  const videoModalOverlay = document.getElementById('video-player-modal');
+  const videoModalCloseBtn = document.getElementById('video-modal-close-btn');
+  const videoPlayerIframe = document.getElementById('video-player-iframe');
+  const videoModalTitle = document.getElementById('video-modal-title');
+  const videoModalTag = document.getElementById('video-modal-tag');
+  const videoModalDescription = document.getElementById('video-modal-description');
+  const videoModalYtLink = document.getElementById('video-modal-yt-link');
+
+  function parseYouTubeTimestampSeconds(rawTime) {
+    if (!rawTime) return 0;
+    if (/^\d+$/.test(rawTime)) return parseInt(rawTime, 10);
+    const match = rawTime.match(/(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s)?/i);
+    if (!match) return 0;
+    const h = parseInt(match[1] || '0', 10);
+    const m = parseInt(match[2] || '0', 10);
+    const s = parseInt(match[3] || '0', 10);
+    return h * 3600 + m * 60 + s;
+  }
+
+  function parseYouTubeEmbedUrl(rawUrl) {
+    if (!rawUrl) return null;
+    try {
+      const parsed = new URL(rawUrl, window.location.origin);
+      const host = parsed.hostname.replace(/^www\./, '').toLowerCase();
+      let videoId = '';
+
+      if (host === 'youtu.be') {
+        videoId = parsed.pathname.split('/').filter(Boolean)[0] || '';
+      } else if (host === 'youtube.com' || host === 'm.youtube.com' || host === 'youtube-nocookie.com') {
+        const parts = parsed.pathname.split('/').filter(Boolean);
+        if (parsed.pathname === '/watch') {
+          videoId = parsed.searchParams.get('v') || '';
+        } else if (parts[0] === 'embed' || parts[0] === 'live' || parts[0] === 'shorts') {
+          videoId = parts[1] || '';
+        }
+      }
+
+      if (!videoId || !/^[a-zA-Z0-9_-]{6,20}$/.test(videoId)) {
+        return null;
+      }
+
+      const startSeconds = parseYouTubeTimestampSeconds(
+        parsed.searchParams.get('t') || parsed.searchParams.get('start') || ''
+      );
+      const startParam = startSeconds > 0 ? `&start=${startSeconds}` : '';
+      return `https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0${startParam}`;
+    } catch (err) {
+      return null;
+    }
+  }
+
+  function openVideoPlayerModal({ videoUrl, title, description, tag }) {
+    const embedUrl = parseYouTubeEmbedUrl(videoUrl);
+    if (!embedUrl || !videoModalOverlay || !videoPlayerIframe) return false;
+
+    if (videoModalTitle) videoModalTitle.textContent = title || 'Session Recording';
+    if (videoModalTag) videoModalTag.textContent = tag || 'Video Player';
+    if (videoModalDescription) {
+      const cleanDesc = (description || '').trim();
+      videoModalDescription.textContent = cleanDesc || 'No description provided for this session.';
+      videoModalDescription.style.opacity = cleanDesc ? '1' : '0.65';
+    }
+    if (videoModalYtLink) {
+      videoModalYtLink.href = videoUrl;
+    }
+
+    videoPlayerIframe.src = embedUrl;
+    videoModalOverlay.classList.add('open');
+    videoModalOverlay.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+
+    const bodyEl = videoModalOverlay.querySelector('.video-modal-body');
+    if (bodyEl) bodyEl.scrollTop = 0;
+    if (videoModalCloseBtn) videoModalCloseBtn.focus();
+    return true;
+  }
+
+  function closeVideoPlayerModal() {
+    if (!videoModalOverlay) return;
+    videoModalOverlay.classList.remove('open');
+    videoModalOverlay.setAttribute('aria-hidden', 'true');
+    if (videoPlayerIframe) {
+      videoPlayerIframe.src = '';
+    }
+    const anyOtherModalOpen = [discussionsModalOverlay, notesModalOverlay, selectModalOverlay, wipModalOverlay]
+      .some(m => m && m.classList.contains('open'));
+    if (!anyOtherModalOpen) {
+      document.body.style.overflow = '';
+    }
+  }
+
+  if (videoModalCloseBtn) {
+    videoModalCloseBtn.addEventListener('click', closeVideoPlayerModal);
+  }
+
+  if (videoModalOverlay) {
+    videoModalOverlay.addEventListener('click', (e) => {
+      if (e.target === videoModalOverlay) {
+        closeVideoPlayerModal();
+      }
+    });
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && videoModalOverlay && videoModalOverlay.classList.contains('open')) {
+      closeVideoPlayerModal();
+    }
+  });
+
+  window.addEventListener('hashchange', closeVideoPlayerModal);
+
+  document.addEventListener('click', (e) => {
+    const trigger = e.target.closest('a.btn-video, a.wp-thumbnail-link, .wp-episode-title a');
+    if (!trigger) return;
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+
+    const videoUrl = trigger.getAttribute('href');
+    if (!parseYouTubeEmbedUrl(videoUrl)) return;
+
+    e.preventDefault();
+    openVideoPlayerModal({
+      videoUrl,
+      title: trigger.getAttribute('data-video-title') || trigger.textContent.trim(),
+      description: trigger.getAttribute('data-video-desc') || '',
+      tag: trigger.getAttribute('data-video-tag') || 'Video Player'
+    });
+  });
+
+  /* ==========================================================================
+     5e. Work in Progress / Contact Modal Engine
+     ========================================================================== */
+  const wipModalOverlay = document.getElementById('wip-info-modal');
+  const wipModalCloseBtn = document.getElementById('wip-modal-close-btn');
+  const wipModalTag = document.getElementById('wip-modal-tag');
+  const wipModalTitle = document.getElementById('wip-modal-title');
+  const wipModalDescription = document.getElementById('wip-modal-description');
+  const wipModalLinks = document.getElementById('wip-modal-links');
+
+  function openWipInfoModal(info) {
+    if (!wipModalOverlay || !info) return;
+    if (wipModalTag) wipModalTag.textContent = info.tag || 'Work in Progress';
+    if (wipModalTitle) wipModalTitle.textContent = info.title || 'Work in Progress';
+    if (wipModalDescription) wipModalDescription.textContent = info.description || '';
+
+    if (wipModalLinks) {
+      wipModalLinks.innerHTML = '';
+      const contacts = Array.isArray(info.contacts) ? info.contacts : [];
+      contacts.forEach(contact => {
+        const a = document.createElement('a');
+        a.href = contact.url;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        a.className = 'modal-link-btn';
+        a.innerHTML = `
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 16px; height: 16px; flex-shrink: 0;">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <line x1="10" y1="14" x2="21" y2="3"></line>
+          </svg>
+          <span>${escapeHTML(contact.label || contact.url)}</span>
+        `;
+        wipModalLinks.appendChild(a);
+      });
+    }
+
+    wipModalOverlay.classList.add('open');
+    wipModalOverlay.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    if (wipModalCloseBtn) wipModalCloseBtn.focus();
+  }
+
+  function closeWipInfoModal() {
+    if (!wipModalOverlay) return;
+    wipModalOverlay.classList.remove('open');
+    wipModalOverlay.setAttribute('aria-hidden', 'true');
+    const anyOtherModalOpen = [discussionsModalOverlay, notesModalOverlay, selectModalOverlay, videoModalOverlay]
+      .some(m => m && m.classList.contains('open'));
+    if (!anyOtherModalOpen) {
+      document.body.style.overflow = '';
+    }
+  }
+
+  if (wipModalCloseBtn) {
+    wipModalCloseBtn.addEventListener('click', closeWipInfoModal);
+  }
+
+  if (wipModalOverlay) {
+    wipModalOverlay.addEventListener('click', (e) => {
+      if (e.target === wipModalOverlay) {
+        closeWipInfoModal();
+      }
+    });
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && wipModalOverlay && wipModalOverlay.classList.contains('open')) {
+      closeWipInfoModal();
+    }
+  });
+
+  window.addEventListener('hashchange', closeWipInfoModal);
+
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('.btn-topic-modal');
+    if (!btn) return;
+    e.stopPropagation();
+    try {
+      const info = JSON.parse(btn.getAttribute('data-modal-info') || '{}');
+      openWipInfoModal(info);
+    } catch (err) {
+      console.error('Error parsing topic modal info:', err);
+    }
+  });
 
   // Link copy click handler binder
   function bindCopyButtons() {

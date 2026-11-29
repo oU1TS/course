@@ -7,6 +7,22 @@
         {
           "label": "Past Contests",
           "url": "https://drive.google.com/drive/u/1/folders/1Gzgic9YQLBKISQCsipJpQopJSGtQqEn0"
+        },
+        {
+          "label": "Official Website",
+          "modalTag": "Work in Progress",
+          "modalTitle": "Official Website — Work in Progress",
+          "modalDescription": "The official website is currently under development. Contact the people below for updates:",
+          "contacts": [
+            {
+              "label": "M.A. Nasim",
+              "url": "https://www.facebook.com/manasim.bakky"
+            },
+            {
+              "label": "Mominul Islam Manik",
+              "url": "https://www.facebook.com/profile.php?id=61583455544820"
+            }
+          ]
         }
       ],
       "subtopics": [

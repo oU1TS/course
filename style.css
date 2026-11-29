@@ -1034,7 +1034,8 @@ body.light-theme .modal-wrapper {
 }
 
 #notes-select-modal,
-#lecture-select-modal {
+#lecture-select-modal,
+#wip-info-modal {
   z-index: 1010;
 }
 
@@ -1334,6 +1335,21 @@ body.light-theme .modal-wrapper {
   display: flex;
   flex-direction: column;
   gap: 1.25rem;
+}
+
+.subtopics-container {
+  padding: 1.5rem;
+}
+
+.topic-links-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding: 1.25rem 1.5rem 0 1.5rem;
+}
+
+.topic-accordion-item .topic-accordion-item {
+  background-color: var(--bg-primary);
 }
 
 .subtopics-container {
@@ -3091,5 +3107,95 @@ body.light-theme .obe-po-status-card.active .obe-po-status-indicator {
 @media (max-width: 480px) {
   .wp-playlists-grid {
     grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ==========================================================================
+   Bottom-to-Top Built-in Video Player Modal
+   ========================================================================== */
+.video-modal-overlay {
+  z-index: 1020;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0;
+}
+
+.video-modal-wrapper {
+  width: 100%;
+  max-width: 100%;
+  max-height: calc(100vh - 3.5rem);
+  max-height: calc(100dvh - 3.5rem);
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px 12px 0 0;
+  border-bottom: none;
+  transform: translateY(100%);
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.video-modal-overlay.open .video-modal-wrapper {
+  transform: translateY(0);
+}
+
+.video-modal-header {
+  flex-shrink: 0;
+}
+
+.video-modal-body {
+  padding: 1.5rem;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.video-embed-container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  aspect-ratio: 16 / 9;
+  background-color: #000000;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.video-embed-container iframe {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border: 0;
+}
+
+.video-modal-details {
+  width: 100%;
+  max-width: 960px;
+  margin: 1.25rem auto 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.video-modal-description {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  margin: 0;
+  white-space: pre-line;
+}
+
+.video-modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+@media (max-width: 600px) {
+  .video-modal-wrapper {
+    max-height: calc(100vh - 2.5rem);
+    max-height: calc(100dvh - 2.5rem);
+  }
+
+  .video-modal-body {
+    padding: 1rem;
   }
 }
