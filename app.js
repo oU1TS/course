@@ -404,12 +404,20 @@ document.addEventListener('DOMContentLoaded', () => {
       const techData = (data && data.techData) || { discussions: [] };
       const clubData = (data && data.clubData) || { discussions: [] };
 
+      function collectTopicDiscussions(topics) {
+        if (!Array.isArray(topics)) return [];
+        return topics.flatMap(t => [
+          ...(t.discussions || []),
+          ...collectTopicDiscussions(t.subtopics)
+        ]);
+      }
+
       const courses = courseData.courses || [];
       const techDiscussions = techData.topics
-        ? techData.topics.flatMap(t => t.discussions || [])
+        ? collectTopicDiscussions(techData.topics)
         : (techData.discussions || []);
       const clubClasses = clubData.topics
-        ? clubData.topics.flatMap(t => t.discussions || [])
+        ? collectTopicDiscussions(clubData.topics)
         : (clubData.discussions || []);
 
       // Calculate total counts
@@ -487,56 +495,91 @@ document.addEventListener('DOMContentLoaded', () => {
         `;
       }
 
-      // Helper function to build Topics Accordion or flat grid HTML
+      // Helper function to build Topics Accordion (with optional nested subtopics) or flat grid HTML
+      function renderTopicsList(topics) {
+        let topicItemsHtml = '';
+        topics.forEach(topic => {
+          const discussions = topic.discussions || [];
+          const subtopics = topic.subtopics || [];
+          const topicTotalCount = discussions.length + collectTopicDiscussions(subtopics).length;
+
+          let bodyHtml = '';
+          if (Array.isArray(topic.links) && topic.links.length > 0) {
+            const linksHtml = topic.links.map(link => `
+              <a href="${escapeHTML(link.url)}" class="card-btn" target="_blank" rel="noopener noreferrer">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+                <span>${escapeHTML(link.label)}</span>
+              </a>
+            `).join('');
+            bodyHtml += `<div class="topic-links-bar">${linksHtml}</div>`;
+          }
+          if (subtopics.length > 0) {
+            bodyHtml += `
+              <div class="subtopics-container">
+                ${renderTopicsList(subtopics)}
+              </div>
+            `;
+          }
+          if (discussions.length > 0) {
+            let discussionsHtml = '';
+            discussions.forEach(item => {
+              discussionsHtml += renderDiscussionCard(item);
+            });
+            bodyHtml += `
+              <div class="lectures-grid">
+                ${discussionsHtml}
+              </div>
+            `;
+          }
+          if (subtopics.length === 0 && discussions.length === 0) {
+            bodyHtml = `
+              <div class="lectures-grid">
+                <p class="no-data">No discussions in this topic.</p>
+              </div>
+            `;
+          }
+
+          topicItemsHtml += `
+            <div class="topic-accordion-item" id="topic-${escapeHTML(topic.topicId)}">
+              <div style="display: flex; align-items: center; justify-content: space-between; padding-right: 1rem; position: relative;">
+                <button class="topic-accordion-header" aria-expanded="false" aria-controls="discussions-${escapeHTML(topic.topicId)}" style="flex: 1; padding-right: 2.2rem; position: relative;">
+                  <span class="topic-title-text">${escapeHTML(topic.topicName)}</span>
+                  <svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                  <span class="lectures-count">${topicTotalCount}</span>
+                </button>
+                <button class="btn-copy-id" data-copy-type="topic" data-copy-id="${escapeHTML(topic.topicId)}" title="Copy Topic Link" style="flex-shrink: 0; margin-left: 0.5rem;">
+                  <svg class="copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                    <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                  </svg>
+                </button>
+              </div>
+              <div class="topic-accordion-content" id="discussions-${escapeHTML(topic.topicId)}" style="max-height: 0;">
+                ${bodyHtml}
+              </div>
+            </div>
+          `;
+        });
+
+        return `
+          <div class="topics-accordion">
+            ${topicItemsHtml}
+          </div>
+        `;
+      }
+
       function renderTopicsOrFlat(sectionData, flatItems, emptyMessage) {
         if (flatItems.length === 0) {
           return `<p class="no-data">${emptyMessage}</p>`;
         }
         if (sectionData.topics && sectionData.topics.length > 0) {
-          let topicItemsHtml = '';
-          sectionData.topics.forEach(topic => {
-            let discussionsHtml = '';
-            const discussions = topic.discussions || [];
-
-            if (discussions.length === 0) {
-              discussionsHtml = '<p class="no-data">No discussions in this topic.</p>';
-            } else {
-              discussions.forEach(item => {
-                discussionsHtml += renderDiscussionCard(item);
-              });
-            }
-
-            topicItemsHtml += `
-              <div class="topic-accordion-item" id="topic-${escapeHTML(topic.topicId)}">
-                <div style="display: flex; align-items: center; justify-content: space-between; padding-right: 1rem; position: relative;">
-                  <button class="topic-accordion-header" aria-expanded="false" aria-controls="discussions-${escapeHTML(topic.topicId)}" style="flex: 1; padding-right: 2.2rem; position: relative;">
-                    <span class="topic-title-text">${escapeHTML(topic.topicName)}</span>
-                    <svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                      <polyline points="6 9 12 15 18 9"></polyline>
-                    </svg>
-                    <span class="lectures-count">${discussions.length}</span>
-                  </button>
-                  <button class="btn-copy-id" data-copy-type="topic" data-copy-id="${escapeHTML(topic.topicId)}" title="Copy Topic Link" style="flex-shrink: 0; margin-left: 0.5rem;">
-                    <svg class="copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
-                      <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
-                    </svg>
-                  </button>
-                </div>
-                <div class="topic-accordion-content" id="discussions-${escapeHTML(topic.topicId)}" style="max-height: 0;">
-                  <div class="lectures-grid">
-                    ${discussionsHtml}
-                  </div>
-                </div>
-              </div>
-            `;
-          });
-
-          return `
-            <div class="topics-accordion">
-              ${topicItemsHtml}
-            </div>
-          `;
+          return renderTopicsList(sectionData.topics);
         }
 
         let cardsHtml = '';
@@ -716,29 +759,7 @@ document.addEventListener('DOMContentLoaded', () => {
               </div>
             </div>
 
-            <!-- Root Dropdown Menu 3: ECA Discussions -->
-            <div class="root-accordion-item" id="root-section-eca">
-              <div style="display: flex; align-items: center; justify-content: space-between; padding-right: 1rem; position: relative;">
-                <button class="root-accordion-header" aria-expanded="false" aria-controls="eca-discussions-content" style="flex: 1; padding-right: 2.5rem; position: relative;">
-                  <span class="root-title-text">ECA Discussions</span>
-                  <svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="6 9 12 15 18 9"></polyline>
-                  </svg>
-                  <span class="root-count">0</span>
-                </button>
-                <button class="btn-copy-id" data-copy-type="section" data-copy-id="eca" title="Copy ECA Discussions Link" style="flex-shrink: 0; margin-left: 0.5rem;">
-                  <svg class="copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
-                    <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
-                  </svg>
-                </button>
-              </div>
-              <div class="root-accordion-content" id="eca-discussions-content" style="max-height: 0;">
-                <p class="no-data">No ECA discussions available yet. Check back after community events.</p>
-              </div>
-            </div>
-
-            <!-- Root Dropdown Menu 4: Classes by the Club -->
+            <!-- Root Dropdown Menu 3: Classes by the Club -->
             <div class="root-accordion-item" id="root-section-classes-by-the-club">
               <div style="display: flex; align-items: center; justify-content: space-between; padding-right: 1rem; position: relative;">
                 <button class="root-accordion-header" aria-expanded="false" aria-controls="classes-by-the-club-content" style="flex: 1; padding-right: 2.5rem; position: relative;">
@@ -1426,6 +1447,18 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       }
     } else if (viewKey === 'discussions') {
+      function closeSiblingAccordions(item, itemSelector, headerSelector, contentSelector, expandedClass) {
+        if (!item || !item.parentElement) return;
+        Array.from(item.parentElement.children).forEach(sibling => {
+          if (sibling === item || !sibling.matches(itemSelector)) return;
+          const sibHeader = sibling.querySelector(headerSelector);
+          const sibContent = sibling.querySelector(contentSelector);
+          if (sibHeader) sibHeader.setAttribute('aria-expanded', 'false');
+          if (expandedClass) sibling.classList.remove(expandedClass);
+          if (sibContent) sibContent.style.maxHeight = '0';
+        });
+      }
+
       // 1. Bind Root Accordion / Desktop Grid Box Click Handlers
       const rootItems = document.querySelectorAll('.root-accordion-item');
       rootItems.forEach(item => {
@@ -1438,6 +1471,9 @@ document.addEventListener('DOMContentLoaded', () => {
             return;
           }
           const isExpanded = header.getAttribute('aria-expanded') === 'true';
+          if (!isExpanded) {
+            closeSiblingAccordions(item, '.root-accordion-item', '.root-accordion-header', '.root-accordion-content');
+          }
           header.setAttribute('aria-expanded', !isExpanded);
           const content = item.querySelector('.root-accordion-content');
           if (content) {
@@ -1464,6 +1500,15 @@ document.addEventListener('DOMContentLoaded', () => {
           const item = header.closest('.course-accordion-item, .topic-accordion-item');
           const isExpanded = header.getAttribute('aria-expanded') === 'true';
 
+          if (!isExpanded) {
+            closeSiblingAccordions(
+              item,
+              '.course-accordion-item, .topic-accordion-item',
+              '.course-accordion-header, .topic-accordion-header',
+              '.course-accordion-content, .topic-accordion-content'
+            );
+          }
+
           header.setAttribute('aria-expanded', !isExpanded);
           const content = item.querySelector('.course-accordion-content, .topic-accordion-content');
           if (content) {
@@ -1478,6 +1523,16 @@ document.addEventListener('DOMContentLoaded', () => {
         header.addEventListener('click', () => {
           const item = header.closest('.discussion-accordion-item');
           const isExpanded = header.getAttribute('aria-expanded') === 'true';
+
+          if (!isExpanded) {
+            closeSiblingAccordions(
+              item,
+              '.discussion-accordion-item',
+              '.discussion-accordion-header',
+              '.discussion-accordion-content',
+              'expanded'
+            );
+          }
 
           header.setAttribute('aria-expanded', !isExpanded);
           if (item) item.classList.toggle('expanded', !isExpanded);
@@ -1560,6 +1615,16 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       }
 
+      function expandAncestorTopics(el) {
+        let current = el ? el.parentElement : null;
+        while (current) {
+          const parentTopic = current.closest('.topic-accordion-item');
+          if (!parentTopic) break;
+          expandAccordionItem(parentTopic);
+          current = parentTopic.parentElement;
+        }
+      }
+
       // 5. Handle redirect query parameters (auto-expand and scroll)
       if (queryParams) {
         if (queryParams.discussion) {
@@ -1567,8 +1632,7 @@ document.addEventListener('DOMContentLoaded', () => {
           if (discussionCard) {
             const rootItem = discussionCard.closest('.root-accordion-item');
             expandRootSection(rootItem ? rootItem.id.replace('root-section-', '') : 'technical');
-            const topicItem = discussionCard.closest('.topic-accordion-item');
-            if (topicItem) expandAccordionItem(topicItem);
+            expandAncestorTopics(discussionCard);
             expandDiscussionItem(discussionCard);
             setTimeout(() => {
               discussionCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -1581,6 +1645,7 @@ document.addEventListener('DOMContentLoaded', () => {
           if (topicItem) {
             const rootItem = topicItem.closest('.root-accordion-item');
             expandRootSection(rootItem ? rootItem.id.replace('root-section-', '') : 'technical');
+            expandAncestorTopics(topicItem);
             expandAccordionItem(topicItem);
             setTimeout(() => {
               topicItem.scrollIntoView({ behavior: 'smooth', block: 'start' });

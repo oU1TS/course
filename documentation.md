@@ -109,7 +109,13 @@ graph TD
 
 ## 🕒 Version History
 
-### 🔗 v1.8.1 — Desktop Discussions Grid & Modal View (Current)
+### 🔗 v1.8.2 — Remove ECA Discussions & Nested Batch Layer in Club Classes (Current)
+* **Removed ECA Discussions**: Removed the empty `#root-section-eca` root dropdown from the Discussions view (`app.js`), leaving the three active root sections (`Course Discussions`, `Technical Discussions`, and `Classes by the Club`).
+* **Nested Subtopics Support (`subtopics`)**: Updated `renderTopicsOrFlat()` (via recursive `renderTopicsList()`) and `collectTopicDiscussions()` in `app.js` to support nested `subtopics` arrays inside topics, along with `expandAncestorTopics()` for multi-level deep-linking (`?topic=...`, `?discussion=...`).
+* **CSE-60 Batch Layer & Past Contests Link (`json/club_classes.json`)**: Restructured `CP Classes` (`club-cp`) in `json/club_classes.json` to nest the 7 existing sessions under a `CSE-60` subtopic (`club-cp-cse-60`) and added a topic-level `links` array (`Past Contests` Google Drive folder) rendered above batchwise subtopics via `.topic-links-bar`.
+* **Single-Open Same-Layer Accordions**: Added `closeSiblingAccordions()` in `app.js` so expanding any root (mobile), course, topic/subtopic, or discussion/lecture dropdown automatically closes its expanded siblings in the same layer.
+
+### 🔗 v1.8.1 — Desktop Discussions Grid & Modal View
 * **Desktop-Only Discussions Grid (`@media (min-width: 769px)`)**: Converted `.root-discussions-container` on desktop viewports into a 2-column grid of interactive category boxes (`.root-accordion-item`), while preserving the inline stacked accordion layout on mobile (`<= 768px`).
 * **Discussions Modal Window (`#discussions-modal`)**: Clicking any root discussion grid box on desktop opens `#discussions-modal` in `index.html`, mounting the category's `.root-accordion-content` into `#discussions-modal-body` via `openDiscussionsModal()` / `closeDiscussionsModal()` in `app.js` and restoring it cleanly on close, Escape, route change, or viewport resize to mobile.
 * **Deep-Link & Nested Modal Support**: Updated `expandRootSection()` so `#discussions?section=...`, `?course=...`, `?topic=...`, `?lecture=...`, and `?discussion=...` deep links open `#discussions-modal` on desktop before expanding and scrolling to the target item, and layered `#notes-select-modal` / `#lecture-select-modal` (`z-index: 1010`) above `#discussions-modal`.

@@ -1336,6 +1336,21 @@ body.light-theme .modal-wrapper {
   gap: 1.25rem;
 }
 
+.subtopics-container {
+  padding: 1.5rem;
+}
+
+.topic-links-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding: 1.25rem 1.5rem 0 1.5rem;
+}
+
+.topic-accordion-item .topic-accordion-item {
+  background-color: var(--bg-primary);
+}
+
 .discussion-accordion-item {
   border: 1px solid var(--border-color);
   background-color: var(--bg-primary);
