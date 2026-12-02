@@ -185,6 +185,35 @@
     </div>
   </div>
 
+  <!-- Bottom-to-Top Vertical Playlist Viewer Modal -->
+  <div id="playlist-viewer-modal" class="modal-overlay video-modal-overlay playlist-modal-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="playlist-modal-title">
+    <div class="modal-wrapper video-modal-wrapper playlist-modal-wrapper">
+      <div class="modal-header video-modal-header">
+        <div class="discussions-modal-header-info">
+          <span id="playlist-modal-tag" class="modal-tag">Playlist</span>
+          <h3 id="playlist-modal-title" class="discussions-modal-title">Playlist Name</h3>
+        </div>
+        <button id="playlist-modal-close-btn" class="modal-close-btn" aria-label="Close playlist viewer">&times;</button>
+      </div>
+      <div class="modal-body video-modal-body playlist-modal-body">
+        <div class="playlist-modal-top-bar">
+          <p id="playlist-modal-author" class="playlist-modal-author"></p>
+          <a id="playlist-modal-yt-link" href="#" class="card-btn" target="_blank" rel="noopener noreferrer">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+            <span>Open Playlist on YouTube</span>
+          </a>
+        </div>
+        <div id="playlist-videos-list" class="playlist-videos-list">
+          <!-- Vertical list of playlist videos populated dynamically -->
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Bottom-to-Top Built-in Video Player Modal -->
   <div id="video-player-modal" class="modal-overlay video-modal-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
     <div class="modal-wrapper video-modal-wrapper">

@@ -381,3 +381,93 @@ Layering modal behavior requires matching existing elevation indices and accessi
 
 </details>
 
+### 🤖 Assistant Response
+Added the **Official Website** button next to **Past Contests** under **CP Classes**, opening a **Work in Progress** modal with the two Facebook contact links.
+
+### Summary of Changes
+- **[json/club_classes.json](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/json/club_classes.json)**: Added an `Official Website` entry to `CP Classes` (`club-cp`) `links` with `modalTag`, `modalTitle`, `modalDescription`, and `contacts` (`https://www.facebook.com/manasim.bakky` and `https://www.facebook.com/profile.php?id=61583455544820`).
+- **[index.html](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/index.html)** & **[style.css](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/style.css)**: Added `#wip-info-modal` layered at `z-index: 1010` above `#discussions-modal`.
+- **[app.js](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/app.js)**: Updated `renderTopicsList()` to render `.btn-topic-modal` buttons for modal-backed entries in `topic.links`, and added `openWipInfoModal()` / `closeWipInfoModal()` with Escape, overlay click, and `hashchange` handling.
+- **[documentation.md](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/documentation.md)** & **[explain.md](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/explain.md)**: Documented `#wip-info-modal` and the `Official Website` button.
+- Archived the updated session transcript and `conversation.md` in `doc/prompt/13. Remove ECA Discussions & Add CSE-60 CP Classes Layer/`.
+
+### Verification
+- Validated `json/club_classes.json` with `JSON.parse` (`club_classes.json OK`) and `app.js` with `node --check app.js` (`app.js OK`).
+
+### Suggested Git Commit Message
+```text
+feat(discussions): update CP Classes structure, single-open accordions, built-in YouTube player, and Official Website WIP modal
+
+- Remove the empty #root-section-eca ("ECA Discussions") root dropdown from app.js
+- Nest CP Classes under "CSE-60" (club-cp-cse-60) in json/club_classes.json and add "Past Contests" and "Official Website" (Work in Progress + contact links) under CP Classes
+- Add recursive subtopic rendering, single-open same-layer accordions (closeSiblingAccordions), and multi-level deep-link expansion in app.js
+- Add bottom-to-top built-in YouTube player modal (#video-player-modal) and Work in Progress contact modal (#wip-info-modal) in index.html, style.css, and app.js
+- Update documentation.md, explain.md, README.md, and archive session in doc/prompt/13. Remove ECA Discussions & Add CSE-60 CP Classes Layer/
+```
+
+## Turn 8
+
+### 👤 User
+<USER_REQUEST>
+add the playlist to watch party: [How to Do Well in College - YouTube](https://www.youtube.com/playlist?list=PL7YPshZMeLIa2KksLNqmWx_SANbSjaUbU)
+
+and when clicking on playlist links, open a vertical playlist viewer in-website, similar to the YouTube video playback modal. Selecting videos from that playlist should open the video playback modal. I want to stay inside the website when watching videos.
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-12-02T20:03:14+06:00.
+
+The user's current state is as follows:
+Other open documents:
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\index.html (LANGUAGE_UNSPECIFIED)
+</ADDITIONAL_METADATA>
+
+### 🧠 AI Thinking
+<details><summary>Click to expand internal reasoning</summary>
+
+Target link represents a full playlist rather than a single video. Initial assumption was standard single-video embedding, requiring a shift toward a multi-item container component. Designing an in-site vertical sidebar layout to handle playlist indexing and trigger the video modal natively without external redirection.
+
+
+
+</details>
+
+### 🧠 AI Thinking
+<details><summary>Click to expand internal reasoning</summary>
+
+Target structure reveals five distinct playlist entries instead of the previous count. The newly appended entry targets college performance strategies, shifting the expected schema constraints. Re-evaluating validation checks to accommodate the expanded array length.
+
+
+
+</details>
+
+### 🧠 AI Thinking
+<details><summary>Click to expand internal reasoning</summary>
+
+DOM changes broke playlist parsing within the initial page data, resulting in zero items extracted. Testing the official Atom XML feed endpoint for playlists as a more robust data source.
+
+
+
+</details>
+
+### 🤖 Assistant Response
+Fetching the YouTube playlist video lists now so we can populate the in-website vertical playlist viewer.
+
+### 🧠 AI Thinking
+<details><summary>Click to expand internal reasoning</summary>
+
+Discovered multiple valid video collections including elements from educational creators and cybersecurity channels. Encountered a 404 response on the Atom feed check, suspecting an invalid playlist identifier or empty resource configuration.
+
+Target resource identifier points to specific course content requiring fallback schedule validation. Designing a vertical playlist viewer modal with bottom-to-top expansion at intermediate layering to display video lists and direct playback actions.
+
+
+
+</details>
+
+### 🧠 AI Thinking
+<details><summary>Click to expand internal reasoning</summary>
+
+Playlists verified complete in data source. Proceeding to inject the modal element into the markup, append corresponding rules to the stylesheet, and wire up the click handlers in the frontend logic.
+
+
+
+</details>
+

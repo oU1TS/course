@@ -5,28 +5,402 @@
       "name": "Essence of Calculus",
       "author": "3Blue1Brown",
       "tag": "Mathematics",
-      "url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr"
+      "url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr",
+      "videos": [
+        {
+          "videoId": "WUvTyaaNkzM",
+          "title": "The essence of calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=WUvTyaaNkzM",
+          "thumbnailUrl": "https://img.youtube.com/vi/WUvTyaaNkzM/mqdefault.jpg",
+          "description": "What might it feel like to invent calculus?\nHelp fund future projects: https://www.patreon.com/3blue1brown\nAn equally valuable form of support is to share the videos.\nSpecial thanks to these supporters: http://3b1b.co/lessons/essence-of-calculus#thanks\n\nIn this first video of the series, we see how "
+        },
+        {
+          "videoId": "9vKqVkMQHKk",
+          "title": "The paradox of the derivative | Chapter 2, Essence of calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=9vKqVkMQHKk",
+          "thumbnailUrl": "https://img.youtube.com/vi/9vKqVkMQHKk/mqdefault.jpg",
+          "description": "What is an &quot;instantaneous rate of change&quot; when change happens across time?\nHelp fund future projects: https://www.patreon.com/3blue1brown\nThis video was supported in part by Art of Problem Solving: https://aops.com/3blue1brown\nAn equally valuable form of support is to simply share some of "
+        },
+        {
+          "videoId": "S0_qX4VJhMQ",
+          "title": "Derivative formulas through geometry | Chapter 3, Essence of calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=S0_qX4VJhMQ",
+          "thumbnailUrl": "https://img.youtube.com/vi/S0_qX4VJhMQ/mqdefault.jpg",
+          "description": "Some common derivative formulas explained with geometric intuition.\nThis video was sponsored by Brilliant: https://brilliant.org/3b1b\nHelp fund future projects: https://www.patreon.com/3blue1brown\nAn equally valuable form of support is to share the videos.\nSpecial thanks to these supporters: http://"
+        },
+        {
+          "videoId": "YG15m2VwSjA",
+          "title": "Visualizing the chain rule and product rule | Chapter 4, Essence of calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=YG15m2VwSjA",
+          "thumbnailUrl": "https://img.youtube.com/vi/YG15m2VwSjA/mqdefault.jpg",
+          "description": "A visual explanation of what the chain rule and product rule are, and why they are true.\nHelp fund future projects: https://www.patreon.com/3blue1brown\nThis video was sponsored by Brilliant: https://brilliant.org/3b1b\nAn equally valuable form of support is to simply share some of the videos.\nSpecial"
+        },
+        {
+          "videoId": "m2MIpDrF7Es",
+          "title": "What's so special about Euler's number e? | Chapter 5, Essence of calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=m2MIpDrF7Es",
+          "thumbnailUrl": "https://img.youtube.com/vi/m2MIpDrF7Es/mqdefault.jpg",
+          "description": "What is e?  And why are exponentials proportional to their own derivatives?\nHelp fund future projects: https://www.patreon.com/3blue1brown\nAn equally valuable form of support is to simply share some of the videos.\nSpecial thanks to these supporters: http://3b1b.co/lessons/eulers-number#thanks\nHome p"
+        },
+        {
+          "videoId": "qb40J4N1fa4",
+          "title": "Implicit differentiation, what's going on here? | Chapter 6, Essence of calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=qb40J4N1fa4",
+          "thumbnailUrl": "https://img.youtube.com/vi/qb40J4N1fa4/mqdefault.jpg",
+          "description": "Implicit differentiation can feel strange, but thought of the right way it makes a lot of sense.\nHelp fund future projects: https://www.patreon.com/3blue1brown\nAn equally valuable form of support is to simply share some of the videos.\nSpecial thanks to these supporters: http://3b1b.co/lessons/implic"
+        },
+        {
+          "videoId": "kfF40MiS7zA",
+          "title": "Limits, L'Hôpital's rule, and epsilon delta definitions | Chapter 7, Essence of calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=kfF40MiS7zA",
+          "thumbnailUrl": "https://img.youtube.com/vi/kfF40MiS7zA/mqdefault.jpg",
+          "description": "Formal derivatives, the epsilon-delta definition, and why L'Hôpital's rule works.\nHelp fund future projects: https://www.patreon.com/3blue1brown\nAn equally valuable form of support is to simply share some of the videos.\nSpecial thanks to these supporters: http://3b1b.co/lessons/limits#thanks\nHome pa"
+        },
+        {
+          "videoId": "rfG8ce4nNh0",
+          "title": "Integration and the fundamental theorem of calculus | Chapter 8, Essence of calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=rfG8ce4nNh0",
+          "thumbnailUrl": "https://img.youtube.com/vi/rfG8ce4nNh0/mqdefault.jpg",
+          "description": "Intuition for integrals, and why they are inverses of derivatives.\nHelp fund future projects: https://www.patreon.com/3blue1brown\nAn equally valuable form of support is to simply share some of the videos.\nSpecial thanks to these supporters: http://3b1b.co/lessons/integration#thanks\nCheck out the Art"
+        },
+        {
+          "videoId": "FnJqaIESC2s",
+          "title": "What does area have to do with slope? | Chapter 9, Essence of calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=FnJqaIESC2s",
+          "thumbnailUrl": "https://img.youtube.com/vi/FnJqaIESC2s/mqdefault.jpg",
+          "description": "One view on why integrals and derivatives are inverses.\nHelp fund future projects: https://www.patreon.com/3blue1brown\nAn equally valuable form of support is to simply share some of the videos.\nSpecial thanks to these supporters: http://3b1b.co/lessons/area-and-slope#thanks\n\nFull series: http://3b1b"
+        },
+        {
+          "videoId": "BLkz5LGWihw",
+          "title": "Higher order derivatives | Chapter 10, Essence of calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=BLkz5LGWihw",
+          "thumbnailUrl": "https://img.youtube.com/vi/BLkz5LGWihw/mqdefault.jpg",
+          "description": "A very quick primer on the second derivative, third derivative, etc.\nNext chapter: https://youtu.be/3d6DsjIBzJ4\n\n\nThanks to these viewers for their contributions to translations\nHebrew: Omer Tuchfeld\nItalian: hi-anji\nVietnamese: ngvutuan2811\n\n\n------------------\n\n3blue1brown is a channel about anima"
+        },
+        {
+          "videoId": "3d6DsjIBzJ4",
+          "title": "Taylor series | Chapter 11, Essence of calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=3d6DsjIBzJ4",
+          "thumbnailUrl": "https://img.youtube.com/vi/3d6DsjIBzJ4/mqdefault.jpg",
+          "description": "Taylor polynomials are incredibly powerful for approximations and analysis.\nHelp fund future projects: https://www.patreon.com/3blue1brown\nAn equally valuable form of support is to simply share some of the videos.\nSpecial thanks to these supporters: http://3b1b.co/lessons/taylor-series#thanks\nHome p"
+        },
+        {
+          "videoId": "CfW845LNObM",
+          "title": "The other way to visualize derivatives | Chapter 12, Essence of calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=CfW845LNObM",
+          "thumbnailUrl": "https://img.youtube.com/vi/CfW845LNObM/mqdefault.jpg",
+          "description": "A visual for derivatives that generalizes more nicely to topics beyond calculus.\nHelp fund future projects: https://www.patreon.com/3blue1brown\nAn equally valuable form of support is to share the videos.\nSpecial thanks to these supporters: http://3b1b.co/alt-calc-thanks\nAnd by Brilliant: https://bri"
+        }
+      ]
     },
     {
       "id": "cs50x",
       "name": "CS50x",
       "author": "David J. Malan — Harvard",
       "tag": "Computer Science",
-      "url": "https://www.youtube.com/playlist?list=PLhQjrBAgIEJks8rHSPGcqwRLsOkU5BQFG"
+      "url": "https://www.youtube.com/playlist?list=PLhQjrBAgIEJks8rHSPGcqwRLsOkU5BQFG",
+      "videos": [
+        {
+          "videoId": "jjqgP9dpD1k",
+          "title": "Lecture 0: Scratch",
+          "videoUrl": "https://www.youtube.com/watch?v=jjqgP9dpD1k",
+          "thumbnailUrl": "https://img.youtube.com/vi/jjqgP9dpD1k/mqdefault.jpg",
+          "description": "CS50's legendary opening lecture — algorithmic thinking, Scratch programming, and the magic of representing the world in binary."
+        }
+      ]
     },
     {
       "id": "missing-semester",
       "name": "Missing Semester of Your CS Education",
       "author": "MIT CSAIL",
       "tag": "Developer Tools",
-      "url": "https://www.youtube.com/playlist?list=PLyzOVJj3bHQuloKGG59rS43e29ro7I57J"
+      "url": "https://www.youtube.com/playlist?list=PLyzOVJj3bHQuloKGG59rS43e29ro7I57J",
+      "videos": [
+        {
+          "videoId": "Z56Jmr9Z34Q",
+          "title": "Lecture 1: Course Overview + The Shell (2020)",
+          "videoUrl": "https://www.youtube.com/watch?v=Z56Jmr9Z34Q",
+          "thumbnailUrl": "https://img.youtube.com/vi/Z56Jmr9Z34Q/mqdefault.jpg",
+          "description": "You can find the lecture notes and exercises for this lecture at https://missing.csail.mit.edu/2020/course-shell/\n\nHelp us caption &amp; translate this video!\n\nhttps://amara.org/v/C1Efe/"
+        },
+        {
+          "videoId": "kgII-YWo3Zw",
+          "title": "Lecture 2: Shell Tools and Scripting (2020)",
+          "videoUrl": "https://www.youtube.com/watch?v=kgII-YWo3Zw",
+          "thumbnailUrl": "https://img.youtube.com/vi/kgII-YWo3Zw/mqdefault.jpg",
+          "description": "You can find the lecture notes and exercises for this lecture at https://missing.csail.mit.edu/2020/shell-tools/\n\nHelp us caption &amp; translate this video!\n\nhttps://amara.org/v/C1Efd/"
+        },
+        {
+          "videoId": "a6Q8Na575qc",
+          "title": "Lecture 3: Editors (Vim) (2020)",
+          "videoUrl": "https://www.youtube.com/watch?v=a6Q8Na575qc",
+          "thumbnailUrl": "https://img.youtube.com/vi/a6Q8Na575qc/mqdefault.jpg",
+          "description": "You can find the lecture notes and exercises for this lecture at https://missing.csail.mit.edu/2020/editors/\n\nHelp us caption &amp; translate this video!\n\nhttps://amara.org/v/C1Efc/"
+        },
+        {
+          "videoId": "sz_dsktIjt4",
+          "title": "Lecture 4: Data Wrangling (2020)",
+          "videoUrl": "https://www.youtube.com/watch?v=sz_dsktIjt4",
+          "thumbnailUrl": "https://img.youtube.com/vi/sz_dsktIjt4/mqdefault.jpg",
+          "description": "You can find the lecture notes and exercises for this lecture at https://missing.csail.mit.edu/2020/data-wrangling/\n\nHelp us caption &amp; translate this video!\n\nhttps://amara.org/v/C1Efb/"
+        },
+        {
+          "videoId": "e8BO_dYxk5c",
+          "title": "Lecture 5: Command-line Environment (2020)",
+          "videoUrl": "https://www.youtube.com/watch?v=e8BO_dYxk5c",
+          "thumbnailUrl": "https://img.youtube.com/vi/e8BO_dYxk5c/mqdefault.jpg",
+          "description": "You can find the lecture notes and exercises for this lecture at https://missing.csail.mit.edu/2020/command-line/\n\nHelp us caption &amp; translate this video!\n\nhttps://amara.org/v/C1Efa/"
+        },
+        {
+          "videoId": "2sjqTHE0zok",
+          "title": "Lecture 6: Version Control (git) (2020)",
+          "videoUrl": "https://www.youtube.com/watch?v=2sjqTHE0zok",
+          "thumbnailUrl": "https://img.youtube.com/vi/2sjqTHE0zok/mqdefault.jpg",
+          "description": "You can find the lecture notes and exercises for this lecture at https://missing.csail.mit.edu/2020/version-control/\n\nHelp us caption &amp; translate this video!\n\nhttps://amara.org/v/C1Ef9/"
+        },
+        {
+          "videoId": "l812pUnKxME",
+          "title": "Lecture 7: Debugging and Profiling (2020)",
+          "videoUrl": "https://www.youtube.com/watch?v=l812pUnKxME",
+          "thumbnailUrl": "https://img.youtube.com/vi/l812pUnKxME/mqdefault.jpg",
+          "description": "You can find the lecture notes and exercises for this lecture at https://missing.csail.mit.edu/2020/debugging-profiling/\n\nHelp us caption &amp; translate this video!\n\nhttps://amara.org/v/C1Ef8/"
+        },
+        {
+          "videoId": "_Ms1Z4xfqv4",
+          "title": "Lecture 8: Metaprogramming (2020)",
+          "videoUrl": "https://www.youtube.com/watch?v=_Ms1Z4xfqv4",
+          "thumbnailUrl": "https://img.youtube.com/vi/_Ms1Z4xfqv4/mqdefault.jpg",
+          "description": "You can find the lecture notes and exercises for this lecture at https://missing.csail.mit.edu/2020/metaprogramming/\n\nHelp us caption &amp; translate this video!\n\nhttps://amara.org/v/C1Ef7/"
+        },
+        {
+          "videoId": "tjwobAmnKTo",
+          "title": "Lecture 9: Security and Cryptography (2020)",
+          "videoUrl": "https://www.youtube.com/watch?v=tjwobAmnKTo",
+          "thumbnailUrl": "https://img.youtube.com/vi/tjwobAmnKTo/mqdefault.jpg",
+          "description": "You can find the lecture notes and exercises for this lecture at https://missing.csail.mit.edu/2020/security/\n\nHelp us caption &amp; translate this video!\n\nhttps://amara.org/v/C1Ef6/"
+        },
+        {
+          "videoId": "JZDt-PRq0uo",
+          "title": "Lecture 10: Potpourri (2020)",
+          "videoUrl": "https://www.youtube.com/watch?v=JZDt-PRq0uo",
+          "thumbnailUrl": "https://img.youtube.com/vi/JZDt-PRq0uo/mqdefault.jpg",
+          "description": "You can find the lecture notes and exercises for this lecture at https://missing.csail.mit.edu/2020/potpourri/\n\nHelp us caption &amp; translate this video!\n\nhttps://amara.org/v/C1Ef5/"
+        },
+        {
+          "videoId": "Wz50FvGG6xU",
+          "title": "Lecture 11: Q&A (2020)",
+          "videoUrl": "https://www.youtube.com/watch?v=Wz50FvGG6xU",
+          "thumbnailUrl": "https://img.youtube.com/vi/Wz50FvGG6xU/mqdefault.jpg",
+          "description": "You can find the lecture notes and exercises for this lecture at https://missing.csail.mit.edu/2020/qa/\n\nHelp us caption &amp; translate this video!\n\nhttps://amara.org/v/C1Ef4/"
+        }
+      ]
     },
     {
       "id": "binary-exploitation",
       "name": "Binary Exploitation / Pwn",
       "author": "LiveOverflow",
       "tag": "Security",
-      "url": "https://www.youtube.com/playlist?list=PLhixgUqwRTjxglIswKp9mpkfPNfHkzyeN"
+      "url": "https://www.youtube.com/playlist?list=PLhixgUqwRTjxglIswKp9mpkfPNfHkzyeN",
+      "videos": [
+        {
+          "videoId": "iyAyN3GFM7A",
+          "title": "LiveOverflow Channel Introduction and Backstory - bin 0x00",
+          "videoUrl": "https://www.youtube.com/watch?v=iyAyN3GFM7A",
+          "thumbnailUrl": "https://img.youtube.com/vi/iyAyN3GFM7A/mqdefault.jpg",
+          "description": "A little bit of background why I created this channel and what you can expect.\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nJoin the Hextree Discord: https://discord.gg/xgQpCQCpvy\n\nCHAPTERS\n00:00 - What You Can Expect From LiveOverflow\n00:25 - Why I Wanted to Learn Hackin"
+        },
+        {
+          "videoId": "navuBR4aJSs",
+          "title": "Introduction to Linux - Installation and the Terminal - bin 0x01",
+          "videoUrl": "https://www.youtube.com/watch?v=navuBR4aJSs",
+          "thumbnailUrl": "https://img.youtube.com/vi/navuBR4aJSs/mqdefault.jpg",
+          "description": "Installing Ubuntu Linux in a VM and introduction to the command-line.\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nWatch this video and more on Hextree: https://app.hextree.io/courses/yt-system-asm-introduction/linux-crash-course\nJoin the Hextree Discord: https://discord."
+        },
+        {
+          "videoId": "JGoUaCmMNpE",
+          "title": "Writing a simple Program in C",
+          "videoUrl": "https://www.youtube.com/watch?v=JGoUaCmMNpE",
+          "thumbnailUrl": "https://img.youtube.com/vi/JGoUaCmMNpE/mqdefault.jpg",
+          "description": "A fast introduction into programming with C.\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nWatch this video and more on Hextree: https://app.hextree.io/courses/yt-system-asm-introduction/coding-crash-course\nJoin the Hextree Discord: https://discord.gg/xgQpCQCpvy\n\nCHAPTERS\n"
+        },
+        {
+          "videoId": "ajy1PHWYeyQ",
+          "title": "Writing a simple Program in Python - bin 0x03",
+          "videoUrl": "https://www.youtube.com/watch?v=ajy1PHWYeyQ",
+          "thumbnailUrl": "https://img.youtube.com/vi/ajy1PHWYeyQ/mqdefault.jpg",
+          "description": "Just a super quick introduction into python programming.\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nWatch this video and more on Hextree: https://app.hextree.io/courses/yt-system-asm-introduction/coding-crash-course\nJoin the Hextree Discord: https://discord.gg/xgQpCQCpv"
+        },
+        {
+          "videoId": "6jSKldt7Eqs",
+          "title": "How a CPU works and Introduction to Assembler - bin 0x04",
+          "videoUrl": "https://www.youtube.com/watch?v=6jSKldt7Eqs",
+          "thumbnailUrl": "https://img.youtube.com/vi/6jSKldt7Eqs/mqdefault.jpg",
+          "description": "How a CPU works. An introduction to reading assembler instructions.\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nWatch this video and more on Hextree: https://app.hextree.io/courses/yt-system-asm-introduction/how-computers-work\nJoin the Hextree Discord: https://discord.gg"
+        },
+        {
+          "videoId": "VroEiMOJPm8",
+          "title": "Reversing and Cracking first simple Program - bin 0x05",
+          "videoUrl": "https://www.youtube.com/watch?v=VroEiMOJPm8",
+          "thumbnailUrl": "https://img.youtube.com/vi/VroEiMOJPm8/mqdefault.jpg",
+          "description": "A very simple reversing challenge for Linux\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nWatch this video and more on Hextree: https://app.hextree.io/courses/yt-reverse-engineering-x86/reversing-linux-tools\nJoin the Hextree Discord: https://discord.gg/xgQpCQCpvy\n\nGitHub: "
+        },
+        {
+          "videoId": "3NTXFUxcKPc",
+          "title": "Simple Tools and Techniques for Reversing a binary - bin 0x06",
+          "videoUrl": "https://www.youtube.com/watch?v=3NTXFUxcKPc",
+          "thumbnailUrl": "https://img.youtube.com/vi/3NTXFUxcKPc/mqdefault.jpg",
+          "description": "Exploring and comparing some common tools and techniques for reversing binaries.\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nWatch this video and more on Hextree: https://app.hextree.io/courses/yt-reverse-engineering-x86/reversing-linux-tools\nJoin the Hextree Discord: ht"
+        },
+        {
+          "videoId": "qS4VWL5R_OM",
+          "title": "Uncrackable Programs? Key validation with Algorithm and creating a Keygen - Part 1/2 - bin 0x07",
+          "videoUrl": "https://www.youtube.com/watch?v=qS4VWL5R_OM",
+          "thumbnailUrl": "https://img.youtube.com/vi/qS4VWL5R_OM/mqdefault.jpg",
+          "description": "InfoSec clickbait title by BuzzSec! Key validation with Algorithm and creating a Keygen - Part 1/2\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nWatch this video and more on Hextree: https://app.hextree.io/courses/yt-reverse-engineering-x86/reversing-linux-tools\nJoin the H"
+        },
+        {
+          "videoId": "OZvc-c1OLnM",
+          "title": "Uncrackable Program? Finding a Parser Differential in loading ELF - Part 2/2 - bin 0x08",
+          "videoUrl": "https://www.youtube.com/watch?v=OZvc-c1OLnM",
+          "thumbnailUrl": "https://img.youtube.com/vi/OZvc-c1OLnM/mqdefault.jpg",
+          "description": "Can programs be uncrackable? Let's try to find some anti-debugging tricks.\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nWatch this video and more on Hextree: https://app.hextree.io/courses/yt-reverse-engineering-x86/reversing-linux-tools\nJoin the Hextree Discord: https://"
+        },
+        {
+          "videoId": "fLS99zJDHOc",
+          "title": "Syscalls, Kernel vs. User Mode and Linux Kernel Source Code - bin 0x09",
+          "videoUrl": "https://www.youtube.com/watch?v=fLS99zJDHOc",
+          "thumbnailUrl": "https://img.youtube.com/vi/fLS99zJDHOc/mqdefault.jpg",
+          "description": "We will have a look at what syscalls are and what they have to do with kernel mode and user mode. We do this by exploring a kernel function and tracing it down to the assembly level.\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nWatch this video and more on Hextree: https:"
+        },
+        {
+          "videoId": "mT1V7IL2FHY",
+          "title": "The deal with numbers: hexadecimal, binary and decimals - bin 0x0A",
+          "videoUrl": "https://www.youtube.com/watch?v=mT1V7IL2FHY",
+          "thumbnailUrl": "https://img.youtube.com/vi/mT1V7IL2FHY/mqdefault.jpg",
+          "description": "Why hexadecimal is cool and how we can convert between number systems\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nWatch this video and more on Hextree: https://app.hextree.io/courses/yt-system-asm-introduction/coding-crash-course\nJoin the Hextree Discord: https://discord"
+        },
+        {
+          "videoId": "Y-4WHf0of6Y",
+          "title": "Smashing the Stack for Fun and Profit - setuid, ssh and exploit.education - bin 0x0B",
+          "videoUrl": "https://www.youtube.com/watch?v=Y-4WHf0of6Y",
+          "thumbnailUrl": "https://img.youtube.com/vi/Y-4WHf0of6Y/mqdefault.jpg",
+          "description": "This video introduces https://exploit.education, how to connect to the VM with ssh and explains what setuid binaries are.\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nJoin the Hextree Discord: https://discord.gg/xgQpCQCpvy\n\nPhrack: http://phrack.org/issues/49/14.html\nInte"
+        },
+        {
+          "videoId": "T03idxny9jE",
+          "title": "First Stack Buffer Overflow to modify Variable - bin 0x0C",
+          "videoUrl": "https://www.youtube.com/watch?v=T03idxny9jE",
+          "thumbnailUrl": "https://img.youtube.com/vi/T03idxny9jE/mqdefault.jpg",
+          "description": "We will write our first Buffer Overflow for the stack0 level of exploit-exercises.com.\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nWatch this video and more on Hextree: https://app.hextree.io/courses/yt-basic-buffer-overflows/32bit-buffer-overflow\nJoin the Hextree Discor"
+        },
+        {
+          "videoId": "8QzOC8HfOqU",
+          "title": "Buffer Overflows can Redirect Program Execution - bin 0x0D",
+          "videoUrl": "https://www.youtube.com/watch?v=8QzOC8HfOqU",
+          "thumbnailUrl": "https://img.youtube.com/vi/8QzOC8HfOqU/mqdefault.jpg",
+          "description": "This video shows you how to take over control of a program with a buffer overflow\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nWatch this video and more on Hextree: https://app.hextree.io/courses/yt-basic-buffer-overflows/32bit-buffer-overflow\nJoin the Hextree Discord: ht"
+        },
+        {
+          "videoId": "HSlhY4Uy8SA",
+          "title": "First Exploit! Buffer Overflow with Shellcode - bin 0x0E",
+          "videoUrl": "https://www.youtube.com/watch?v=HSlhY4Uy8SA",
+          "thumbnailUrl": "https://img.youtube.com/vi/HSlhY4Uy8SA/mqdefault.jpg",
+          "description": "We write our first real exploit to get root access. Solving stack5 from exploit-exercises.com with a simple Buffer Overflow and shellcode.\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nWatch this video and more on Hextree: https://app.hextree.io/courses/yt-basic-buffer-ove"
+        }
+      ]
+    },
+    {
+      "id": "how-to-do-well-in-college",
+      "name": "How to Do Well in College",
+      "author": "Jeffrey Kaplan",
+      "tag": "Study Skills",
+      "url": "https://www.youtube.com/playlist?list=PL7YPshZMeLIa2KksLNqmWx_SANbSjaUbU",
+      "videos": [
+        {
+          "videoId": "dcjxdcPHwoM",
+          "title": "Student Loans are Great, But Only if Used Correctly",
+          "videoUrl": "https://www.youtube.com/watch?v=dcjxdcPHwoM",
+          "thumbnailUrl": "https://img.youtube.com/vi/dcjxdcPHwoM/mqdefault.jpg",
+          "description": "This is the first lecture in a series of lectures that I am tentatively calling &quot;How to Do Well in College.&quot; This first lecture focuses on how student loans work and how they constitute a smart risk, wherein students are betting on themselves. The result is that it is incredibly important "
+        },
+        {
+          "videoId": "UY17uW7Kmqc",
+          "title": "To Do Well In College: Don't Work Hard, Work Efficiently",
+          "videoUrl": "https://www.youtube.com/watch?v=UY17uW7Kmqc",
+          "thumbnailUrl": "https://img.youtube.com/vi/UY17uW7Kmqc/mqdefault.jpg",
+          "description": "This is the third in a series of lectures that I am tentatively calling &quot;How to Do Well in College.&quot; This video introduces the central thesis of all of the upcoming videos that present tactics for college success--for getting good grades in undergraduate college courses. That central theme"
+        },
+        {
+          "videoId": "fvvX8LgNJJs",
+          "title": "How to Make College Courses Easy and How *Not* to Practice \"Self-Care\"",
+          "videoUrl": "https://www.youtube.com/watch?v=fvvX8LgNJJs",
+          "thumbnailUrl": "https://img.youtube.com/vi/fvvX8LgNJJs/mqdefault.jpg",
+          "description": "This is the fourth in a series of videos intended for first-year college students, tentatively titled &quot;How to Do Well in College.&quot; This video explains that the common question &quot;Is this course easy or hard?&quot; is misplaced. Really, what determines whether a college course is hard or"
+        },
+        {
+          "videoId": "vLgV5BvjpPI",
+          "title": "Secret to College Success #4: Actually Learn",
+          "videoUrl": "https://www.youtube.com/watch?v=vLgV5BvjpPI",
+          "thumbnailUrl": "https://img.youtube.com/vi/vLgV5BvjpPI/mqdefault.jpg",
+          "description": "This is the fourth in a series of lectures that I am tentatively calling &quot;How to Do Well in College.&quot; In this lecture video I explain the purpose of intermediate assignments (which were not graded for me at Oxford and Cambridge), such as homework, problem sets, quizzes, and essays. Their p"
+        },
+        {
+          "videoId": "mQ_Xmc_Urxw",
+          "title": "How to Read a College Syllabus - And Strategize for How to Best Approach the Course",
+          "videoUrl": "https://www.youtube.com/watch?v=mQ_Xmc_Urxw",
+          "thumbnailUrl": "https://img.youtube.com/vi/mQ_Xmc_Urxw/mqdefault.jpg",
+          "description": "I am writing a book! If you to know when it is ready (and maybe win a free copy), submit your email on my website: https://www.jeffreykaplan.org/ \nI won’t spam you or share your email address with anyone.\n\nThis is the 6th video in a series of 17 videos on How to Do Well in College. This video walks "
+        },
+        {
+          "videoId": "qo8Ok3Me_sE",
+          "title": "Keeping a Calendar in College",
+          "videoUrl": "https://www.youtube.com/watch?v=qo8Ok3Me_sE",
+          "thumbnailUrl": "https://img.youtube.com/vi/qo8Ok3Me_sE/mqdefault.jpg",
+          "description": "I am writing a book! If you to know when it is ready (and maybe win a free copy), submit your email on my website: https://www.jeffreykaplan.org/ \nI won’t spam you or share your email address with anyone.\n\nThis is the seventh in a series of 17 video lectures, tentatively titled &quot;How to do Well "
+        },
+        {
+          "videoId": "i2EEnJedcYU",
+          "title": "Lecture #7 - My Method for Defeating Procrastination",
+          "videoUrl": "https://www.youtube.com/watch?v=i2EEnJedcYU",
+          "thumbnailUrl": "https://img.youtube.com/vi/i2EEnJedcYU/mqdefault.jpg",
+          "description": "I am writing a book! If you want to know when it is ready (and maybe win a free copy), submit your email on my website: https://www.jeffreykaplan.org/ \nI won’t spam you or share your email address with anyone.\n\nThis video lecture is the 7th in a series of lectures for first-year college students, te"
+        },
+        {
+          "videoId": "BykXwKFlUDg",
+          "title": "How much of the reading do you have to do in college courses?",
+          "videoUrl": "https://www.youtube.com/watch?v=BykXwKFlUDg",
+          "thumbnailUrl": "https://img.youtube.com/vi/BykXwKFlUDg/mqdefault.jpg",
+          "description": "I am writing a book! If you to know when it is ready (and maybe win a free copy), submit your email on my website: https://www.jeffreykaplan.org/ \nI won’t spam you or share your email address with anyone.\n\nThis is another lecture that is part of a series on 'How to Do Well in College.' This series i"
+        },
+        {
+          "videoId": "uiNB-6SuqVA",
+          "title": "Lecture #9: How to Read so that you *Retain* Information",
+          "videoUrl": "https://www.youtube.com/watch?v=uiNB-6SuqVA",
+          "thumbnailUrl": "https://img.youtube.com/vi/uiNB-6SuqVA/mqdefault.jpg",
+          "description": "I am writing a book! If you want to know when it is ready (and maybe win a free copy), submit your email on my website: https://www.jeffreykaplan.org/ \nI won’t spam you or share your email address with anyone.\n\nThis is the ninth in a series of lectures, intended for first-year college students, tent"
+        },
+        {
+          "videoId": "oBUhdwTt7ow",
+          "title": "Lecture #10: How to Memorize Anything - EFFICIENTLY",
+          "videoUrl": "https://www.youtube.com/watch?v=oBUhdwTt7ow",
+          "thumbnailUrl": "https://img.youtube.com/vi/oBUhdwTt7ow/mqdefault.jpg",
+          "description": "I am writing a book! If you want to know when it is ready (and maybe win a free copy), submit your email on my website: https://www.jeffreykaplan.org/ \nI won’t spam you or share your email address with anyone.\n\nThis is the tenth lecture in a series of lectures, intended for first-year college and un"
+        },
+        {
+          "videoId": "ATmJb3bH2E0",
+          "title": "Lecture #11:  Taking Notes Effectively - which words should you write down?",
+          "videoUrl": "https://www.youtube.com/watch?v=ATmJb3bH2E0",
+          "thumbnailUrl": "https://img.youtube.com/vi/ATmJb3bH2E0/mqdefault.jpg",
+          "description": "I am writing a book! If you want to know when it is ready (and maybe win a free copy), submit your email on my website: https://www.jeffreykaplan.org/ \nI won’t spam you or share your email address with anyone.\n\nThis is part of a series of lectures, intended for first-year college students, on 'How T"
+        },
+        {
+          "videoId": "hl_EldPa2NM",
+          "title": "Rules for Interacting with College Professors - Office Hours, Email, Letters of Recommendation",
+          "videoUrl": "https://www.youtube.com/watch?v=hl_EldPa2NM",
+          "thumbnailUrl": "https://img.youtube.com/vi/hl_EldPa2NM/mqdefault.jpg",
+          "description": "This is part of a series of lectures, intended for first-year college students, on 'How To Do Well in College&quot; or university! This video covers Rules and Norms for Interacting with college professors. Topics include:\nOffice Hours\nEmail Etiquette\nLetters of Recommendation\nHow to Dress\nWhat Quest"
+        }
+      ]
     }
   ],
   "schedule": [

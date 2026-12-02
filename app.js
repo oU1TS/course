@@ -314,7 +314,7 @@ document.addEventListener('DOMContentLoaded', () => {
       let playlistCardsHtml = '';
       playlists.forEach(pl => {
         playlistCardsHtml += `
-          <a href="${escapeHTML(pl.url)}" class="wp-playlist-card" target="_blank" rel="noopener noreferrer">
+          <a href="${escapeHTML(pl.url)}" class="wp-playlist-card" data-playlist-id="${escapeHTML(pl.id)}" target="_blank" rel="noopener noreferrer">
             <span class="wp-playlist-tag">${escapeHTML(pl.tag)}</span>
             <h4 class="wp-playlist-name">${escapeHTML(pl.name)}</h4>
             <p class="wp-playlist-author">by ${escapeHTML(pl.author)}</p>
@@ -2172,7 +2172,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (videoPlayerIframe) {
       videoPlayerIframe.src = '';
     }
-    const anyOtherModalOpen = [discussionsModalOverlay, notesModalOverlay, selectModalOverlay, wipModalOverlay]
+    const anyOtherModalOpen = [discussionsModalOverlay, notesModalOverlay, selectModalOverlay, wipModalOverlay, playlistModalOverlay]
       .some(m => m && m.classList.contains('open'));
     if (!anyOtherModalOpen) {
       document.body.style.overflow = '';
@@ -2299,6 +2299,131 @@ document.addEventListener('DOMContentLoaded', () => {
       openWipInfoModal(info);
     } catch (err) {
       console.error('Error parsing topic modal info:', err);
+    }
+  });
+
+  /* ==========================================================================
+     5f. Bottom-to-Top Vertical Playlist Viewer Modal Engine
+     ========================================================================== */
+  const playlistModalOverlay = document.getElementById('playlist-viewer-modal');
+  const playlistModalCloseBtn = document.getElementById('playlist-modal-close-btn');
+  const playlistModalTag = document.getElementById('playlist-modal-tag');
+  const playlistModalTitle = document.getElementById('playlist-modal-title');
+  const playlistModalAuthor = document.getElementById('playlist-modal-author');
+  const playlistModalYtLink = document.getElementById('playlist-modal-yt-link');
+  const playlistVideosList = document.getElementById('playlist-videos-list');
+
+  function openPlaylistViewerModal(pl) {
+    if (!playlistModalOverlay || !pl) return;
+
+    const videos = Array.isArray(pl.videos) ? pl.videos : [];
+    if (playlistModalTag) {
+      playlistModalTag.textContent = `${pl.tag || 'Playlist'} • ${videos.length} ${videos.length === 1 ? 'Video' : 'Videos'}`;
+    }
+    if (playlistModalTitle) playlistModalTitle.textContent = pl.name || 'Playlist';
+    if (playlistModalAuthor) {
+      playlistModalAuthor.textContent = pl.author ? `by ${pl.author}` : '';
+    }
+    if (playlistModalYtLink) {
+      playlistModalYtLink.href = pl.url || '#';
+    }
+
+    if (playlistVideosList) {
+      if (videos.length === 0) {
+        playlistVideosList.innerHTML = '<p class="no-data">No videos listed for this playlist yet. Use the YouTube link above to view the full playlist.</p>';
+      } else {
+        playlistVideosList.innerHTML = videos.map((v, idx) => `
+          <button type="button" class="playlist-video-item"
+            data-video-url="${escapeHTML(v.videoUrl)}"
+            data-video-title="${escapeHTML(v.title)}"
+            data-video-desc="${escapeHTML(v.description || '')}"
+            data-video-tag="${escapeHTML((pl.name || 'Playlist') + ' • #' + (idx + 1))}">
+            <span class="playlist-video-index">${idx + 1}</span>
+            <div class="playlist-video-thumb-wrap">
+              <img class="playlist-video-thumb" src="${escapeHTML(v.thumbnailUrl)}" alt="${escapeHTML(v.title)}" loading="lazy">
+              <div class="playlist-video-play-badge">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+                  <circle cx="12" cy="12" r="12" fill="rgba(0,0,0,0.65)"/>
+                  <polygon points="10 8 18 12 10 16 10 8" fill="white"/>
+                </svg>
+              </div>
+            </div>
+            <div class="playlist-video-info">
+              <span class="playlist-video-title">${escapeHTML(v.title)}</span>
+              ${v.description ? `<span class="playlist-video-desc">${escapeHTML(v.description)}</span>` : ''}
+            </div>
+          </button>
+        `).join('');
+      }
+    }
+
+    playlistModalOverlay.classList.add('open');
+    playlistModalOverlay.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+
+    const bodyEl = playlistModalOverlay.querySelector('.playlist-modal-body');
+    if (bodyEl) bodyEl.scrollTop = 0;
+    if (playlistModalCloseBtn) playlistModalCloseBtn.focus();
+  }
+
+  function closePlaylistViewerModal() {
+    if (!playlistModalOverlay) return;
+    playlistModalOverlay.classList.remove('open');
+    playlistModalOverlay.setAttribute('aria-hidden', 'true');
+    const anyOtherModalOpen = [discussionsModalOverlay, notesModalOverlay, selectModalOverlay, wipModalOverlay, videoModalOverlay]
+      .some(m => m && m.classList.contains('open'));
+    if (!anyOtherModalOpen) {
+      document.body.style.overflow = '';
+    }
+  }
+
+  if (playlistModalCloseBtn) {
+    playlistModalCloseBtn.addEventListener('click', closePlaylistViewerModal);
+  }
+
+  if (playlistModalOverlay) {
+    playlistModalOverlay.addEventListener('click', (e) => {
+      if (e.target === playlistModalOverlay) {
+        closePlaylistViewerModal();
+      }
+    });
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    if (videoModalOverlay && videoModalOverlay.classList.contains('open')) return;
+    if (playlistModalOverlay && playlistModalOverlay.classList.contains('open')) {
+      closePlaylistViewerModal();
+    }
+  });
+
+  window.addEventListener('hashchange', closePlaylistViewerModal);
+
+  document.addEventListener('click', (e) => {
+    const card = e.target.closest('a.wp-playlist-card[data-playlist-id]');
+    if (card) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const playlistId = card.getAttribute('data-playlist-id');
+      const playlists = (watchPartyState && watchPartyState.playlists) || [];
+      const pl = playlists.find(p => p.id === playlistId);
+      if (pl) {
+        e.preventDefault();
+        openPlaylistViewerModal(pl);
+      }
+      return;
+    }
+
+    const videoItemBtn = e.target.closest('.playlist-video-item');
+    if (videoItemBtn) {
+      const videoUrl = videoItemBtn.getAttribute('data-video-url');
+      if (parseYouTubeEmbedUrl(videoUrl)) {
+        openVideoPlayerModal({
+          videoUrl,
+          title: videoItemBtn.getAttribute('data-video-title') || 'Playlist Video',
+          description: videoItemBtn.getAttribute('data-video-desc') || '',
+          tag: videoItemBtn.getAttribute('data-video-tag') || 'Watch Party'
+        });
+      }
     }
   });
 

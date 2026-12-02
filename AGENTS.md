@@ -1,4 +1,4 @@
-# Repository Rules & Guidelines
+-# Repository Rules & Guidelines
 
 ## 1. Documentation & Reference Maintenance
 - **Automatic Documentation Updates**: Whenever adding new features, fixing bugs, refactoring components, or altering UI/styles in this codebase:
