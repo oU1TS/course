@@ -6,7 +6,23 @@
       "links": [
         {
           "label": "Past Contests",
-          "url": "https://drive.google.com/drive/u/1/folders/1Gzgic9YQLBKISQCsipJpQopJSGtQqEn0"
+          "modalTag": "Contest Archives",
+          "modalTitle": "Past Contests",
+          "modalDescription": "Browse past contest archives or view categorized contest lists by platform:",
+          "modalLinks": [
+            {
+              "label": "Archives",
+              "url": "https://drive.google.com/drive/u/1/folders/1Gzgic9YQLBKISQCsipJpQopJSGtQqEn0"
+            },
+            {
+              "label": "VJudge Contests",
+              "url": "render.html?file=note/links/vjudge_contests.md"
+            },
+            {
+              "label": "Toph Contests",
+              "url": "render.html?file=note/links/toph_contests.md"
+            }
+          ]
         },
         {
           "label": "Official Website",

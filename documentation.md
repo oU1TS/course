@@ -109,7 +109,11 @@ graph TD
 
 ## 🕒 Version History
 
-### 🔗 v1.8.2 — Remove ECA Discussions & Nested Batch Layer in Club Classes (Current)
+### 🔗 v1.8.3 — Past Contests Modal & Platform-Categorized Contest Links (Current)
+* **Past Contests Modal (`json/club_classes.json`, `app.js`)**: Converted `Past Contests` under `Classes by the Club > CP Classes` from a direct link into a `#wip-info-modal` trigger (`modalLinks`) presenting `Archives` (Google Drive folder) at the top, followed by `VJudge Contests` and `Toph Contests` rendered via `render.html`.
+* **Platform-Categorized Contest Tables (`note/links/`)**: Added `note/links/vjudge_contests.md` (20 VJudge contests) and `note/links/toph_contests.md` (6 Toph contests) formatted as Markdown tables for viewing in `render.html`.
+
+### 🔗 v1.8.2 — Remove ECA Discussions & Nested Batch Layer in Club Classes
 * **Removed ECA Discussions**: Removed the empty `#root-section-eca` root dropdown from the Discussions view (`app.js`), leaving the three active root sections (`Course Discussions`, `Technical Discussions`, and `Classes by the Club`).
 * **Nested Subtopics Support (`subtopics`)**: Updated `renderTopicsOrFlat()` (via recursive `renderTopicsList()`) and `collectTopicDiscussions()` in `app.js` to support nested `subtopics` arrays inside topics, along with `expandAncestorTopics()` for multi-level deep-linking (`?topic=...`, `?discussion=...`).
 * **CSE-60 Batch Layer, Past Contests & Official Website Modal (`json/club_classes.json`)**: Restructured `CP Classes` (`club-cp`) in `json/club_classes.json` to nest the 7 existing sessions under a `CSE-60` subtopic (`club-cp-cse-60`), added a `Past Contests` Google Drive link, and added an `Official Website` button opening `#wip-info-modal` ("Work in Progress" with contact links for updates) above batchwise subtopics via `.topic-links-bar`.

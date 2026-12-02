@@ -506,12 +506,12 @@ document.addEventListener('DOMContentLoaded', () => {
           let bodyHtml = '';
           if (Array.isArray(topic.links) && topic.links.length > 0) {
             const linksHtml = topic.links.map(link => {
-              if (link.contacts || link.modalTitle || link.modalDescription) {
+              if (link.modalLinks || link.contacts || link.modalTitle || link.modalDescription) {
                 const payload = escapeHTML(JSON.stringify({
                   tag: link.modalTag || 'Work in Progress',
                   title: link.modalTitle || link.label || 'Work in Progress',
                   description: link.modalDescription || '',
-                  contacts: link.contacts || []
+                  contacts: link.modalLinks || link.contacts || []
                 }));
                 return `
                   <button type="button" class="card-btn btn-topic-modal" data-modal-info="${payload}">
