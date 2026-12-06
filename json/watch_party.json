@@ -491,7 +491,7 @@
     {
       "week": 1,
       "date": "Week of Dec 2, 2026",
-      "status": "upcoming",
+      "status": "past",
       "playlist": "eoc",
       "episodeTitle": "Chapter 1: The Essence of Calculus",
       "episodeNum": "Ep. 1",
@@ -505,11 +505,11 @@
       "date": "Week of Dec 9, 2026",
       "status": "upcoming",
       "playlist": "cs50x",
-      "episodeTitle": "Lecture 0: Scratch",
+      "episodeTitle": "CS50x - Lecture 0 - Scratch",
       "episodeNum": "Ep. 1",
       "duration": "~2 hr",
-      "videoUrl": "https://www.youtube.com/watch?v=jjqgP9dpD1k",
-      "thumbnailUrl": "https://img.youtube.com/vi/jjqgP9dpD1k/mqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=UuIEbpQms8o",
+      "thumbnailUrl": "https://img.youtube.com/vi/UuIEbpQms8o/mqdefault.jpg",
       "description": "CS50's legendary opening lecture — algorithmic thinking, Scratch programming, and the magic of representing the world in binary."
     },
     {
@@ -529,12 +529,24 @@
       "date": "Week of Dec 23, 2026",
       "status": "upcoming",
       "playlist": "binary-exploitation",
-      "episodeTitle": "Introduction to Binary Exploitation",
+      "episodeTitle": "LiveOverflow Channel Introduction and Backstory - bin 0x00",
       "episodeNum": "Ep. 1",
-      "duration": "~30 min",
-      "videoUrl": "https://www.youtube.com/watch?v=-I_SP-od_MQ",
-      "thumbnailUrl": "https://img.youtube.com/vi/-I_SP-od_MQ/mqdefault.jpg",
-      "description": "LiveOverflow kicks off one of the best security series on YouTube — covering what binary exploitation is and why it matters for every systems programmer."
+      "duration": "3 min",
+      "videoUrl": "https://www.youtube.com/watch?v=iyAyN3GFM7A",
+      "thumbnailUrl": "https://img.youtube.com/vi/iyAyN3GFM7A/mqdefault.jpg",
+      "description": "LiveOverflow kicks off one of the best security series on YouTube — introducing the channel, backstory, and what to expect in Binary Exploitation / Pwn."
+    },
+    {
+      "week": 5,
+      "date": "Week of Dec 30, 2026",
+      "status": "upcoming",
+      "playlist": "how-to-do-well-in-college",
+      "episodeTitle": "To Do Well In College: Don't Work Hard, Work Efficiently",
+      "episodeNum": "Ep. 1",
+      "duration": "15 min",
+      "videoUrl": "https://www.youtube.com/watch?v=UY17uW7Kmqc",
+      "thumbnailUrl": "https://img.youtube.com/vi/UY17uW7Kmqc/mqdefault.jpg",
+      "description": "Jeffrey Kaplan introduces the central thesis of his How to Do Well in College series — practical tactics for learning efficiently and succeeding in undergraduate courses."
     }
   ],
   "channels": [

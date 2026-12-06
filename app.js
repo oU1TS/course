@@ -1171,7 +1171,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     try {
       const fetchPath = fileName.startsWith('json/') ? fileName : `json/${fileName}`;
-      const response = await fetch(fetchPath);
+      const response = await fetch(fetchPath, { cache: 'no-cache' });
       if (!response.ok) {
         throw new Error(`Failed to load ${fetchPath} (HTTP ${response.status})`);
       }

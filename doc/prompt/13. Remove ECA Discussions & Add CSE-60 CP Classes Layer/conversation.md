@@ -608,3 +608,122 @@ Other open documents:
 - c:\Users\gsmur\OneDrive\Documents\GitHub\course\index.html (LANGUAGE_UNSPECIFIED)
 </ADDITIONAL_METADATA>
 
+### 🤖 Assistant Response
+Validated `json/resource.json` and waiting for the archive task to complete.
+
+### 🤖 Assistant Response
+Replaced the placeholder categories in **[json/resource.json](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/json/resource.json)** with **b1t Academics** and **Extra Curricular Activities (ECA) - b1t Academics** under a new **Academic & ECA Hubs** category, while keeping **Reading Resources** (`howtocode.dev`) intact.
+
+### Summary of Changes
+- **[json/resource.json](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/json/resource.json)**: Replaced `Academic Toolkit` and `Skill Development & Trackers` with `Academic & ECA Hubs` containing:
+  - **b1t Academics** (`https://b1tacad.netlify.app/`)
+  - **Extra Curricular Activities (ECA) - b1t Academics** (`https://b1tacad.netlify.app/#ECA`)
+- Archived the updated session transcript and `conversation.md` in `doc/prompt/13. Remove ECA Discussions & Add CSE-60 CP Classes Layer/`.
+
+### Verification
+- Validated `json/resource.json` with `JSON.parse` (`resource.json OK`).
+
+### Suggested Git Commit Message
+```text
+feat(resources,watch-party,discussions): update resources with b1t Academics, Watch Party playlists/channels, and in-app video/playlist modals
+
+- Replace placeholder categories in json/resource.json with "Academic & ECA Hubs" (b1t Academics and ECA - b1t Academics) and add "Reading Resources" (howtocode.dev, credited to Zobayer Hasan (CSE-51))
+- Update cs50x in json/watch_party.json with PLhQjrBD2T380hlTqAU8HfvVepCcjCqTg6 (13 lectures), add "How to Do Well in College" playlist, and add Giraffe Academy & freeCodeCamp channels (credited to Zobayer Hasan (CSE-51))
+- Add bottom-to-top vertical playlist viewer (#playlist-viewer-modal), built-in YouTube player (#video-player-modal), and Official Website WIP modal (#wip-info-modal)
+- Remove #root-section-eca, nest CP Classes under "CSE-60" with "Past Contests" & "Official Website" links, and enforce single-open same-layer accordions
+- Update documentation.md, explain.md, README.md, and archive session in doc/prompt/13. Remove ECA Discussions & Add CSE-60 CP Classes Layer/
+```
+
+## Turn 11
+
+### 👤 User
+<USER_REQUEST>
+some courses in "Weekly Schedule" are showing as unavailable. please fix them
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-12-07T01:45:57+06:00.
+
+The user's current state is as follows:
+Active Document: c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\watch_party.json (LANGUAGE_UNSPECIFIED)
+Cursor is on line: 101
+Other open documents:
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\resource.json (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\index.html (LANGUAGE_UNSPECIFIED)
+</ADDITIONAL_METADATA>
+
+### 🧠 AI Thinking
+<details><summary>Click to expand internal reasoning</summary>
+
+Initial review confirms successful status returns for the initial weeks, but Week 4 yields a 404 error on the binary exploitation video. Need to verify whether Week 2 should transition to the new playlist structure while concurrently replacing the broken reference in Week 4.
+
+
+
+</details>
+
+### 🧠 AI Thinking
+<details><summary>Click to expand internal reasoning</summary>
+
+Initial ID `-I_SP-od_MQ` references a nonexistent video, requiring replacement with the verified playlist entry `iyAyN3GFM7A`. Verification needed for both `iyAyN3GFM7A` and `UuIEbpQms8o` to confirm HTTP status codes and embedding permissions via oEmbed.
+
+
+
+</details>
+
+### 🤖 Assistant Response
+Fixed the unavailable video in **Weekly Schedule** and aligned Week 2 with the updated **CS50x** playlist.
+
+### Summary of Changes
+- **[json/watch_party.json](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/json/watch_party.json)**:
+  - **Week 4 (`binary-exploitation`)**: Replaced the broken `404` video URL (`-I_SP-od_MQ`) with `https://www.youtube.com/watch?v=iyAyN3GFM7A` (*LiveOverflow Channel Introduction and Backstory - bin 0x00*), the opening video from the Binary Exploitation playlist.
+  - **Week 2 (`cs50x`)**: Updated to `https://www.youtube.com/watch?v=UuIEbpQms8o` (*CS50x - Lecture 0 - Scratch*) from the updated CS50x playlist.
+- Archived the updated session transcript and `conversation.md` in `doc/prompt/13. Remove ECA Discussions & Add CSE-60 CP Classes Layer/`.
+
+### Verification
+- Verified all 4 Weekly Schedule video URLs via YouTube oEmbed (`status=200` for Week 1 `WUvTyaaNkzM`, Week 2 `UuIEbpQms8o`, Week 3 `Z56Jmr9Z34Q`, and Week 4 `iyAyN3GFM7A`).
+- Validated `json/watch_party.json` with `JSON.parse` (`watch_party.json OK`).
+
+### Suggested Git Commit Message
+```text
+fix(watch-party): replace unavailable Weekly Schedule video and align CS50x Week 2
+
+- Replace unavailable Week 4 Binary Exploitation video (-I_SP-od_MQ) with valid opening video (iyAyN3GFM7A) in json/watch_party.json
+- Update Week 2 CS50x episode to UuIEbpQms8o from the updated CS50x playlist
+- Update session archive in doc/prompt/13. Remove ECA Discussions & Add CSE-60 CP Classes Layer/
+```
+
+## Turn 12
+
+### 👤 User
+<USER_REQUEST>
+the "Weekly Schedule" is not updated
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-12-07T01:53:16+06:00.
+
+The user's current state is as follows:
+Active Document: c:\Users\gsmur\OneDrive\Documents\GitHub\course\app.js (LANGUAGE_UNSPECIFIED)
+Cursor is on line: 965
+Other open documents:
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\watch_party.json (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\resource.json (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\index.html (LANGUAGE_UNSPECIFIED)
+</ADDITIONAL_METADATA>
+
+### 🧠 AI Thinking
+<details><summary>Click to expand internal reasoning</summary>
+
+Initial assumption assumed updating the playlist entries automatically populated the weekly schedule. Traces reveal that while the content definitions were modified, the weekly timeline structure itself lacks the new playlist references, causing the schedule view to remain unchanged.
+
+
+
+</details>
+
+### 🧠 AI Thinking
+<details><summary>Click to expand internal reasoning</summary>
+
+Targeting the college efficiency and student loan identifiers for the curriculum update. Verifying the video resource availability before replacing the placeholder asset.
+
+
+
+</details>
+
