@@ -471,3 +471,140 @@ Playlists verified complete in data source. Proceeding to inject the modal eleme
 
 </details>
 
+### 🤖 Assistant Response
+Validated `json/watch_party.json` and `app.js`; waiting for the session archive script to finish.
+
+### 🤖 Assistant Response
+Added **How to Do Well in College** to Watch Party and built a vertical, bottom-to-top playlist viewer modal so students can browse and watch playlist videos without leaving the website.
+
+### Summary of Changes
+- **[json/watch_party.json](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/json/watch_party.json)**:
+  - Added the **How to Do Well in College** playlist (`how-to-do-well-in-college`, by Jeffrey Kaplan, `https://www.youtube.com/playlist?list=PL7YPshZMeLIa2KksLNqmWx_SANbSjaUbU`).
+  - Populated `videos` arrays for the Watch Party playlists (`eoc`: 12, `cs50x`: 1 fallback from schedule, `missing-semester`: 11, `binary-exploitation`: 15, `how-to-do-well-in-college`: 12).
+- **[index.html](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/index.html)** & **[style.css](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/style.css)**: Added `#playlist-viewer-modal` (100% width, top margin, bottom-to-top slide animation, `z-index: 1015`) with a vertical list of playlist videos (`.playlist-videos-list`, `.playlist-video-item`) and an **Open Playlist on YouTube** link.
+- **[app.js](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/app.js)**:
+  - Tagged `.wp-playlist-card` elements with `data-playlist-id` and added `openPlaylistViewerModal()` / `closePlaylistViewerModal()` with Escape, overlay click, and `hashchange` handling.
+  - Clicking any playlist card opens `#playlist-viewer-modal`; clicking any video in that vertical list opens `#video-player-modal` (`z-index: 1020`) on top of it, and closing the video player returns to the open playlist viewer.
+- **[documentation.md](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/documentation.md)**: Documented the Watch Party vertical playlist viewer (`#playlist-viewer-modal`) and new playlist.
+- Archived the updated session transcript and `conversation.md` in `doc/prompt/13. Remove ECA Discussions & Add CSE-60 CP Classes Layer/`.
+
+### Verification
+- Validated `json/watch_party.json` with `JSON.parse` (`watch_party.json OK`) and `app.js` with `node --check app.js` (`app.js OK`).
+
+### Suggested Git Commit Message
+```text
+feat(watch-party,discussions): add How to Do Well in College playlist, vertical playlist viewer, built-in YouTube player, and CP Classes updates
+
+- Add "How to Do Well in College" playlist and video lists to json/watch_party.json
+- Add bottom-to-top vertical playlist viewer modal (#playlist-viewer-modal) in index.html, style.css, and app.js that opens videos in #video-player-modal
+- Add bottom-to-top built-in YouTube player modal (#video-player-modal) and Work in Progress contact modal (#wip-info-modal)
+- Remove #root-section-eca ("ECA Discussions"), nest CP Classes under "CSE-60" with "Past Contests" and "Official Website" links in json/club_classes.json, and enforce single-open same-layer accordions
+- Update documentation.md, explain.md, README.md, and archive session in doc/prompt/13. Remove ECA Discussions & Add CSE-60 CP Classes Layer/
+```
+
+## Turn 9
+
+### 👤 User
+<USER_REQUEST>
+update CS50 details with https://www.youtube.com/playlist?list=PLhQjrBD2T380hlTqAU8HfvVepCcjCqTg6 from @[c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\watch_party.json:L96-L111] 
+
+list the following to the watch party:
+• Giraffe Academy. Watch beginner video tutorials on the Giraffe Academy YouTube Channel or browse written guides on the Giraffe Academy Website.
+• freeCodeCamp. Start interactive, self-paced coding lessons on the freeCodeCamp Website or stream full-length courses on the freeCodeCamp YouTube Channel.
+
+also add reading resources in @[c:\Users\gsmur\OneDrive\Documents\GitHub\course\app.js:L809-L905] :
+[সবার জন্য প্রোগ্রামিং :: বাংলায় প্রোগ্রামিং ও সফটওয়্যার ডেভেলপমেন্ট শেখার ওপেনসোর্স কোর্স](https://www.howtocode.dev/) 
+
+add credits to who suggested. for the last 3 add "Zobayer Hasan (CSE-51)" as the credit.
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-12-07T01:28:47+06:00.
+
+The user's current state is as follows:
+Active Document: c:\Users\gsmur\OneDrive\Documents\GitHub\course\app.js (LANGUAGE_UNSPECIFIED)
+Cursor is on line: 809
+Other open documents:
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\index.html (LANGUAGE_UNSPECIFIED)
+</ADDITIONAL_METADATA>
+
+### 🧠 AI Thinking
+<details><summary>Click to expand internal reasoning</summary>
+
+Target playlist URL identified for the CS50 resource. Fetching the corresponding feed data to extract individual video entries before updating the target configuration structure.
+
+Target structures within application logic and resource records require inspection to determine how external channel links, website references, and attribution metadata integrate into the existing layout. Assigning the specified contributor credit to the newly added external entries ensures proper attribution across the updated data sets.
+
+
+
+</details>
+
+### 🧠 AI Thinking
+<details><summary>Click to expand internal reasoning</summary>
+
+Initial target metadata lacks specific author details and full video scope. Adjusting title to match explicit resource data while linking the verified playlist URL and expanding the video array to thirteen entries.
+
+Requested watch party additions require structuring new channel entries with explicit platform links and contributor credits. Designing a dedicated recommendation section in the data schema to cleanly integrate these resources alongside existing playlists.
+
+Contributor attribution needs extension beyond channel elements to playlist structures. Integrating optional attribution fields requires conditional UI rendering across both component types. Additional academic material demands a dedicated resource category to maintain structural consistency within the existing schema.
+
+
+
+</details>
+
+### 🧠 AI Thinking
+<details><summary>Click to expand internal reasoning</summary>
+
+Resource metadata updates require a new "Reading Resources" category featuring `howtocode.dev` alongside contributor attributions. Application logic must be adapted to conditionally render optional suggestion metadata on playlist cards and introduce a dedicated channel recommendation section backed by dedicated view templates.
+
+
+
+</details>
+
+### 🤖 Assistant Response
+Updated CS50x with the new playlist, added **Giraffe Academy** and **freeCodeCamp** to Watch Party, added the Bangla programming course to **Reading Resources**, and added `Suggested by: Zobayer Hasan (CSE-51)` credits.
+
+### Summary of Changes
+- **[json/watch_party.json](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/json/watch_party.json)**:
+  - Updated `cs50x` (`CS50x Lectures`) to `https://www.youtube.com/playlist?list=PLhQjrBD2T380hlTqAU8HfvVepCcjCqTg6` and populated its `videos` array with all 13 lectures.
+  - Added a `channels` array with **Giraffe Academy** (`youtube.com/@GiraffeAcademy`, `giraffeacademy.com`) and **freeCodeCamp** (`youtube.com/@freecodecamp`, `freecodecamp.org`), each credited with `suggestedBy: "Zobayer Hasan (CSE-51)"`.
+- **[json/resource.json](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/json/resource.json)**: Added a **Reading Resources** category containing **সবার জন্য প্রোগ্রামিং :: বাংলায় প্রোগ্রামিং ও সফটওয়্যার ডেভেলপমেন্ট শেখার ওপেনসোর্স কোর্স** (`https://www.howtocode.dev/`) with `suggestedBy: "Zobayer Hasan (CSE-51)"`.
+- **[app.js](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/app.js)** & **[style.css](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/style.css)**:
+  - Updated `views.watchParty()` to render the **Recommended Channels & Platforms** section (`.wp-channels-section`, `.wp-channels-grid`, `.wp-channel-card`) with **YouTube Channel** and **Website** buttons, and to display optional `suggestedBy` credits on both playlists and channels.
+  - Updated `views.resources()` to display optional `suggestedBy` credits (`.suggested-credit`) on resource cards.
+- **[documentation.md](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/documentation.md)**: Updated `v1.8.2` notes and archived the session in `doc/prompt/13. Remove ECA Discussions & Add CSE-60 CP Classes Layer/`.
+
+### Verification
+- Validated `json/watch_party.json` and `json/resource.json` with `JSON.parse` (`watch_party.json OK`, `resource.json OK`), and `app.js` with `node --check app.js` (`app.js OK`).
+
+### Suggested Git Commit Message
+```text
+feat(watch-party,resources,discussions): update CS50x playlist, add channels & reading resources with credits, and add in-app video/playlist modals
+
+- Update cs50x in json/watch_party.json with PLhQjrBD2T380hlTqAU8HfvVepCcjCqTg6 (13 lectures) and add "How to Do Well in College" playlist
+- Add Giraffe Academy and freeCodeCamp to Watch Party channels with YouTube/Website buttons and "Zobayer Hasan (CSE-51)" credit
+- Add "Reading Resources" category with howtocode.dev and "Zobayer Hasan (CSE-51)" credit in json/resource.json
+- Add bottom-to-top vertical playlist viewer (#playlist-viewer-modal), built-in YouTube player (#video-player-modal), and Official Website WIP modal (#wip-info-modal)
+- Remove #root-section-eca, nest CP Classes under "CSE-60" with "Past Contests" & "Official Website" links, and enforce single-open same-layer accordions
+- Update documentation.md, explain.md, README.md, and archive session in doc/prompt/13. Remove ECA Discussions & Add CSE-60 CP Classes Layer/
+```
+
+## Turn 10
+
+### 👤 User
+<USER_REQUEST>
+replace @[c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\resource.json:L3-L41] with:
+[b1t Academics](https://b1tacad.netlify.app/)
+[Extra Curricular Activities (ECA) - b1t Academics](https://b1tacad.netlify.app/#ECA)
+
+with relevant contexts
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-12-07T01:35:43+06:00.
+
+The user's current state is as follows:
+Active Document: c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\resource.json (LANGUAGE_UNSPECIFIED)
+Cursor is on line: 3
+Other open documents:
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\index.html (LANGUAGE_UNSPECIFIED)
+</ADDITIONAL_METADATA>
+

@@ -95,17 +95,101 @@
     },
     {
       "id": "cs50x",
-      "name": "CS50x",
-      "author": "David J. Malan — Harvard",
+      "name": "CS50x Lectures",
+      "author": "David J. Malan — Harvard (CS50)",
       "tag": "Computer Science",
-      "url": "https://www.youtube.com/playlist?list=PLhQjrBAgIEJks8rHSPGcqwRLsOkU5BQFG",
+      "url": "https://www.youtube.com/playlist?list=PLhQjrBD2T380hlTqAU8HfvVepCcjCqTg6",
       "videos": [
         {
-          "videoId": "jjqgP9dpD1k",
-          "title": "Lecture 0: Scratch",
-          "videoUrl": "https://www.youtube.com/watch?v=jjqgP9dpD1k",
-          "thumbnailUrl": "https://img.youtube.com/vi/jjqgP9dpD1k/mqdefault.jpg",
-          "description": "CS50's legendary opening lecture — algorithmic thinking, Scratch programming, and the magic of representing the world in binary."
+          "videoId": "HJP0a6vKvlo",
+          "title": "CS50x - Introduction",
+          "videoUrl": "https://www.youtube.com/watch?v=HJP0a6vKvlo",
+          "thumbnailUrl": "https://img.youtube.com/vi/HJP0a6vKvlo/mqdefault.jpg",
+          "description": "Assista a esta palestra em português em https://youtu.be/fVTtTKRuiik, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/hKpAHgT9VxM, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art "
+        },
+        {
+          "videoId": "UuIEbpQms8o",
+          "title": "CS50x - Lecture 0 - Scratch",
+          "videoUrl": "https://www.youtube.com/watch?v=UuIEbpQms8o",
+          "thumbnailUrl": "https://img.youtube.com/vi/UuIEbpQms8o/mqdefault.jpg",
+          "description": "Assista a esta palestra em português em https://youtu.be/GHZzYAy4NKA, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/nfYOp3_SyqM, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art "
+        },
+        {
+          "videoId": "SlqjA04_dpk",
+          "title": "CS50x - Lecture 1 - C",
+          "videoUrl": "https://www.youtube.com/watch?v=SlqjA04_dpk",
+          "thumbnailUrl": "https://img.youtube.com/vi/SlqjA04_dpk/mqdefault.jpg",
+          "description": "Assista a esta palestra em português em https://youtu.be/eepzDoovmAw, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/7hxVvUoo-PI, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art "
+        },
+        {
+          "videoId": "h5Gc1n8ZuU8",
+          "title": "CS50x - Lecture 2 - Arrays",
+          "videoUrl": "https://www.youtube.com/watch?v=h5Gc1n8ZuU8",
+          "thumbnailUrl": "https://img.youtube.com/vi/h5Gc1n8ZuU8/mqdefault.jpg",
+          "description": "Assista a esta palestra em português em https://youtu.be/vdCJU-1mB-A, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/G7erq8mRYdk, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art "
+        },
+        {
+          "videoId": "6Svu_ae5ebk",
+          "title": "CS50x - Lecture 3 - Algorithms",
+          "videoUrl": "https://www.youtube.com/watch?v=6Svu_ae5ebk",
+          "thumbnailUrl": "https://img.youtube.com/vi/6Svu_ae5ebk/mqdefault.jpg",
+          "description": "Assista a esta palestra em português em https://youtu.be/1dV61IMUwIc, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/zU0DbilHvYM, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art "
+        },
+        {
+          "videoId": "db0H0U13YsA",
+          "title": "CS50x - Lecture 4 - Memory",
+          "videoUrl": "https://www.youtube.com/watch?v=db0H0U13YsA",
+          "thumbnailUrl": "https://img.youtube.com/vi/db0H0U13YsA/mqdefault.jpg",
+          "description": "Assista a esta palestra em português em https://youtu.be/DweS4KseeDE, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/xRW70LgrEho, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art "
+        },
+        {
+          "videoId": "PmAI76OGE_E",
+          "title": "CS50x - Lecture 5 - Data Structures",
+          "videoUrl": "https://www.youtube.com/watch?v=PmAI76OGE_E",
+          "thumbnailUrl": "https://img.youtube.com/vi/PmAI76OGE_E/mqdefault.jpg",
+          "description": "Assista a esta palestra em português em https://youtu.be/pttqNxchp9k, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/Q0xvQT87ekA, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art "
+        },
+        {
+          "videoId": "Rl0ludWTLxs",
+          "title": "CS50x - Lecture 6 - Python",
+          "videoUrl": "https://www.youtube.com/watch?v=Rl0ludWTLxs",
+          "thumbnailUrl": "https://img.youtube.com/vi/Rl0ludWTLxs/mqdefault.jpg",
+          "description": "Assista a esta palestra em português em https://youtu.be/iIG8j9kWlIY, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/N3zVFYQu3bU, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art "
+        },
+        {
+          "videoId": "oqRU2So6Z2Y",
+          "title": "CS50x - Lecture 7 - SQL",
+          "videoUrl": "https://www.youtube.com/watch?v=oqRU2So6Z2Y",
+          "thumbnailUrl": "https://img.youtube.com/vi/oqRU2So6Z2Y/mqdefault.jpg",
+          "description": "Assista a esta palestra em português em https://youtu.be/Samqz7iHwPM, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/VnfMRaZUSrc, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art "
+        },
+        {
+          "videoId": "-9bo8HlSxwQ",
+          "title": "CS50x - Artificial Intelligence",
+          "videoUrl": "https://www.youtube.com/watch?v=-9bo8HlSxwQ",
+          "thumbnailUrl": "https://img.youtube.com/vi/-9bo8HlSxwQ/mqdefault.jpg",
+          "description": "Assista a esta palestra em português em https://youtu.be/YFzkVvjiPmM, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/MTSE0ZOpyDc, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art "
+        },
+        {
+          "videoId": "yYst7puZXjw",
+          "title": "CS50x - Lecture 8 - HTML, CSS, JavaScript",
+          "videoUrl": "https://www.youtube.com/watch?v=yYst7puZXjw",
+          "thumbnailUrl": "https://img.youtube.com/vi/yYst7puZXjw/mqdefault.jpg",
+          "description": "Assista a esta palestra em português em https://youtu.be/i_GmZgveqpw, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/3Ph5G_sfrFM, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art "
+        },
+        {
+          "videoId": "am7POvSZ4GE",
+          "title": "CS50x - Lecture 9 - Flask",
+          "videoUrl": "https://www.youtube.com/watch?v=am7POvSZ4GE",
+          "thumbnailUrl": "https://img.youtube.com/vi/am7POvSZ4GE/mqdefault.jpg",
+          "description": "Assista a esta palestra em português em https://youtu.be/Uddye35TNp4, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/7Yd_xMuzPHE, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art "
+        },
+        {
+          "videoId": "ApQTgFkf8TU",
+          "title": "CS50x - Lecture 10 - The End",
+          "videoUrl": "https://www.youtube.com/watch?v=ApQTgFkf8TU",
+          "thumbnailUrl": "https://img.youtube.com/vi/ApQTgFkf8TU/mqdefault.jpg",
+          "description": "Assista a esta palestra em português em https://youtu.be/sQBEFAwdvxc, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/0IjFxHxs88c, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art "
         }
       ]
     },
@@ -451,6 +535,26 @@
       "videoUrl": "https://www.youtube.com/watch?v=-I_SP-od_MQ",
       "thumbnailUrl": "https://img.youtube.com/vi/-I_SP-od_MQ/mqdefault.jpg",
       "description": "LiveOverflow kicks off one of the best security series on YouTube — covering what binary exploitation is and why it matters for every systems programmer."
+    }
+  ],
+  "channels": [
+    {
+      "id": "giraffe-academy",
+      "name": "Giraffe Academy",
+      "tag": "Beginner Tutorials",
+      "description": "Watch beginner video tutorials on the Giraffe Academy YouTube Channel or browse written guides on the Giraffe Academy Website.",
+      "youtubeUrl": "https://www.youtube.com/@GiraffeAcademy",
+      "websiteUrl": "https://www.giraffeacademy.com/",
+      "suggestedBy": "Zobayer Hasan (CSE-51)"
+    },
+    {
+      "id": "freecodecamp",
+      "name": "freeCodeCamp",
+      "tag": "Interactive Coding",
+      "description": "Start interactive, self-paced coding lessons on the freeCodeCamp Website or stream full-length courses on the freeCodeCamp YouTube Channel.",
+      "youtubeUrl": "https://www.youtube.com/@freecodecamp",
+      "websiteUrl": "https://www.freecodecamp.org/",
+      "suggestedBy": "Zobayer Hasan (CSE-51)"
     }
   ]
 }

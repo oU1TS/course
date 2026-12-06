@@ -304,6 +304,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Render Watch Party Page
     watchParty(data) {
       const playlists = (data && data.playlists) || [];
+      const channels = (data && data.channels) || [];
       const schedule = (data && data.schedule) || [];
 
       // Map playlists for quick lookup
@@ -313,11 +314,15 @@ document.addEventListener('DOMContentLoaded', () => {
       // Build playlist cards HTML
       let playlistCardsHtml = '';
       playlists.forEach(pl => {
+        const creditHtml = pl.suggestedBy
+          ? `<p class="suggested-credit">Suggested by: <strong>${escapeHTML(pl.suggestedBy)}</strong></p>`
+          : '';
         playlistCardsHtml += `
           <a href="${escapeHTML(pl.url)}" class="wp-playlist-card" data-playlist-id="${escapeHTML(pl.id)}" target="_blank" rel="noopener noreferrer">
             <span class="wp-playlist-tag">${escapeHTML(pl.tag)}</span>
             <h4 class="wp-playlist-name">${escapeHTML(pl.name)}</h4>
             <p class="wp-playlist-author">by ${escapeHTML(pl.author)}</p>
+            ${creditHtml}
             <svg class="wp-playlist-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <line x1="7" y1="17" x2="17" y2="7"></line>
               <polyline points="7 7 17 7 17 17"></polyline>
@@ -325,6 +330,58 @@ document.addEventListener('DOMContentLoaded', () => {
           </a>
         `;
       });
+
+      // Build recommended channels & platforms HTML
+      let channelsSectionHtml = '';
+      if (channels.length > 0) {
+        let channelCardsHtml = '';
+        channels.forEach(ch => {
+          const creditHtml = ch.suggestedBy
+            ? `<p class="suggested-credit">Suggested by: <strong>${escapeHTML(ch.suggestedBy)}</strong></p>`
+            : '';
+          channelCardsHtml += `
+            <div class="wp-channel-card">
+              <span class="wp-playlist-tag">${escapeHTML(ch.tag)}</span>
+              <h4 class="wp-playlist-name">${escapeHTML(ch.name)}</h4>
+              <p class="wp-channel-desc">${escapeHTML(ch.description)}</p>
+              ${creditHtml}
+              <div class="wp-channel-actions">
+                ${ch.youtubeUrl ? `
+                  <a href="${escapeHTML(ch.youtubeUrl)}" class="card-btn" target="_blank" rel="noopener noreferrer">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                      <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+                    </svg>
+                    <span>YouTube Channel</span>
+                  </a>
+                ` : ''}
+                ${ch.websiteUrl ? `
+                  <a href="${escapeHTML(ch.websiteUrl)}" class="card-btn" target="_blank" rel="noopener noreferrer">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                    <span>Website</span>
+                  </a>
+                ` : ''}
+              </div>
+            </div>
+          `;
+        });
+
+        channelsSectionHtml = `
+          <div class="section-divider"></div>
+
+          <!-- Recommended Channels & Platforms -->
+          <div class="wp-channels-section">
+            <h3 class="wp-section-heading">Recommended Channels &amp; Platforms</h3>
+            <div class="wp-channels-grid">
+              ${channelCardsHtml}
+            </div>
+          </div>
+        `;
+      }
 
       // Build schedule items (displayed bottom-to-top via CSS flex-column-reverse)
       let scheduleItemsHtml = '';
@@ -382,6 +439,8 @@ document.addEventListener('DOMContentLoaded', () => {
               ${playlistCardsHtml}
             </div>
           </div>
+
+          ${channelsSectionHtml}
 
           <div class="section-divider"></div>
 
@@ -864,6 +923,7 @@ document.addEventListener('DOMContentLoaded', () => {
                   </button>
                 </div>
                 <p class="resource-desc">${escapeHTML(item.description)}</p>
+                ${item.suggestedBy ? `<p class="suggested-credit">Suggested by: <strong>${escapeHTML(item.suggestedBy)}</strong></p>` : ''}
                 <div style="display: flex; flex-direction: column; gap: 0.5rem; margin-top: auto;">
                   <a href="${escapeHTML(item.url)}" class="resource-link" target="_blank" rel="noopener noreferrer">
                     <span>Access Resource</span>

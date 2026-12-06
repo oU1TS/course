@@ -3341,3 +3341,57 @@ body.light-theme .obe-po-status-card.active .obe-po-status-indicator {
     font-size: 0.9rem;
   }
 }
+
+/* ==========================================================================
+   Watch Party Channels & Suggested Credits
+   ========================================================================== */
+.wp-channels-section {
+  margin-bottom: 1rem;
+}
+
+.wp-channels-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.wp-channel-card {
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  background-color: var(--bg-secondary);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: border-color var(--transition-speed) ease;
+}
+
+.wp-channel-card:hover {
+  border-color: var(--border-hover);
+}
+
+.wp-channel-desc {
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.wp-channel-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+
+.suggested-credit {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin: 0.25rem 0 0 0;
+}
+
+.suggested-credit strong {
+  color: var(--text-secondary);
+  font-weight: 600;
+}
