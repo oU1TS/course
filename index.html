@@ -35,9 +35,20 @@
         <a href="#watch-party" class="nav-link" data-section="watch-party">Watch Party</a>
         <a href="obe_cracked.html" class="nav-link">OBE Cracked</a>
         <a href="#resources" class="nav-link" data-section="resources">Resources</a>
-        <a href="#about" class="nav-link" data-section="about">About Us</a>
-        <a href="#join" class="nav-link" data-section="join">Join Us</a>
+        <a href="#about" class="nav-link" data-section="about" data-nav-overflow="always">About Us</a>
+        <a href="#join" class="nav-link" data-section="join" data-nav-overflow="always">Join Us</a>
+        <a href="#auth" class="nav-link" id="nav-auth-link" data-section="auth" data-nav-priority="keep">Login</a>
       </nav>
+
+      <!-- Desktop Priority+ Overflow Hamburger Dropdown -->
+      <div class="nav-more-wrap" id="nav-more-wrap">
+        <button type="button" id="nav-more-btn" class="nav-more-btn" aria-label="More navigation links" aria-expanded="false" aria-controls="nav-more-menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <div class="nav-more-menu" id="nav-more-menu" role="menu"></div>
+      </div>
 
       <!-- Theme Switcher Control -->
       <button id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Toggle Theme">
@@ -70,6 +81,14 @@
       </button>
     </div>
   </header>
+
+  <!-- Watch Party Room Quick-Open Curved Right-Border Protrusion Button (visible only on Watch Party page) -->
+  <button id="nav-watch-room-btn" class="nav-watch-room-btn" aria-label="Open Watch Party Rooms" title="Watch Party Rooms" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <polygon points="6 3 21 12 6 21 6 3"></polygon>
+    </svg>
+    <span class="watch-room-live-dot" id="watch-room-live-dot" style="display: none;"></span>
+  </button>
 
   <!-- Main SPA Rendering Container -->
   <main class="main-content" id="content-app">
@@ -226,11 +245,18 @@
       </div>
       <div class="modal-body video-modal-body">
         <div class="video-embed-container">
-          <iframe id="video-player-iframe" title="YouTube video player" src="" frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <div id="video-player-mount"></div>
         </div>
         <div class="video-modal-details">
+          <div id="video-progress-bar-wrap" class="video-progress-bar-wrap" style="display: none;">
+            <div class="video-progress-meta">
+              <span id="video-progress-label">Progress: 0%</span>
+              <span id="video-progress-status" class="progress-pill">Tracking</span>
+            </div>
+            <div class="video-progress-track">
+              <div id="video-progress-fill" class="video-progress-fill" style="width: 0%;"></div>
+            </div>
+          </div>
           <p id="video-modal-description" class="video-modal-description"></p>
           <div class="video-modal-actions">
             <a id="video-modal-yt-link" href="#" class="card-btn video-yt-btn" target="_blank" rel="noopener noreferrer">
@@ -241,8 +267,30 @@
               </svg>
               <span>Open on YouTube</span>
             </a>
+            <button type="button" id="video-modal-room-btn" class="card-btn">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="8 5 19 12 8 19 8 5"></polygon>
+              </svg>
+              <span>Watch Party Room</span>
+            </button>
           </div>
         </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Watch Party Rooms Modal -->
+  <div id="watch-room-modal" class="modal-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="watch-room-modal-title">
+    <div class="modal-wrapper watch-room-modal-wrapper">
+      <div class="modal-header">
+        <div class="discussions-modal-header-info">
+          <span id="watch-room-modal-tag" class="modal-tag">Watch Party Rooms</span>
+          <h3 id="watch-room-modal-title" class="discussions-modal-title">Watch Together at Your Own Pace</h3>
+        </div>
+        <button id="watch-room-close-btn" class="modal-close-btn" aria-label="Close Watch Party Rooms modal">&times;</button>
+      </div>
+      <div id="watch-room-modal-body" class="modal-body watch-room-modal-body">
+        <!-- Populated dynamically by Watch Party Room Engine -->
       </div>
     </div>
   </div>

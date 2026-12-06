@@ -281,3 +281,19 @@ The Hero Section is **not** defined statically in `index.html`. It is generated 
 - **Action-to-Outcome Interactive Sandbox**:
   - `initOBESandbox()` renders practical developer action checkboxes from `obe_data.json`.
   - `updateOBESandbox()` calculates checked task satisfied POs, activates status cards (`.obe-po-status-card.active`), and renders live outcome proof log entries.
+
+---
+
+## 🔐 8. Central Database, Authentication & Course Progress (`#auth`, `#profile`)
+
+### Data & Auth Architecture
+- **Shared Supabase Project**: Reads `window.__ENV.SUPABASE_URL` and `window.__ENV.SUPABASE_ANON_KEY` from `env-config.js` (generated at build time by `scripts/build-env.js`), dynamically loads `@supabase/supabase-js@2`, and initializes PKCE auth (`persistSession: true`, `autoRefreshToken: true`, `flowType: 'pkce'`).
+- **Central Identity (`public.profiles`)**:
+  - `getCurrentUser()` fetches the user's central `public.profiles` record and calls `supabaseClient.rpc('add_project_tag', { tag: 'course' })` via `ensureCourseProjectTag()` so Course Mastery membership is reflected in the main oU1TS ecosystem.
+  - `isProfileComplete()` checks for a numeric `student_id` (not `'OAUTH_USER'`), `department`, `batch`, valid `blood_group`, and at least one social handle.
+- **Course Progress Table (`public.course_progress`)**:
+  - Stores per-user bookmarks (`is_bookmarked`) and completion flags (`is_completed`) keyed by `(user_id, item_type, item_id)` (`lecture`, `discussion`, `resource`, `watch_party`) with strict RLS (`auth.uid() = user_id`).
+  - `toggleCourseProgress()`, `setCourseProgress()`, and `syncProgressButtonsUI()` synchronize `.btn-progress-toggle` buttons and Watch Party `.wp-watch-checkbox` controls (in both `#playlist-viewer-modal` and the sorted Weekly Schedule) with the `#profile` **Course Mastery Activity** feed.
+  - `#video-player-modal` uses `YT.Player` (`loadYouTubeIframeAPI()`, `persistActiveVideoPlayback()`) to track per-user `watched_seconds` / `duration_seconds`, resume playback, and auto-complete videos when watched >= 90% or ended.
+  - `#watch-room-modal` (opened from the top-right `#nav-watch-room-btn` red playback button) uses `public.watch_party_rooms` and Supabase Realtime (`postgres_changes` + Presence) so hosts can broadcast what they are watching while joined students watch at their own pace.
+  - Watch Party uses `expandVideoToSegments()` (splitting `> 2h` videos into `<= 2h` timestamped parts), `groupSegmentsIntoDaySessions()` (coupling `< 40m` videos near `2h`), and `buildWatchPartyWeeks()` (sorting Weeks 1–5 ascending and shuffling unchecked videos per user into Weeks 6–10+ until semester end).
