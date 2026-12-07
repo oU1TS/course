@@ -1544,6 +1544,263 @@ Target element lookup fails due to scope ordering where the button reference is 
 
 </details>
 
+### 🤖 Assistant Response
+Updated the Watch Party Room button to a curved right-border protrusion that animates in on the Watch Party page and slides away on all other pages:
+
+### Changes Made
+1. **Curved Right-Border Protrusion & Slide Animation** — [`style.css`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/style.css), [`index.html`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/index.html)
+   - Anchored `.nav-watch-room-btn` flush to the right viewport edge (`right: 0`, `top: 84px`) with a curved left protrusion (`border-radius: 999px 0 0 999px`, `border-right: none`) and moved `.watch-room-live-dot` to `top: 3px; left: 6px;` so it stays visible on the curved edge.
+   - Added default hidden state (`transform: translateX(100%)`, `opacity: 0`, `visibility: hidden`, `aria-hidden="true"`) and `.nav-watch-room-btn.is-visible` smooth slide-in transition (`cubic-bezier(0.22, 1, 0.36, 1)`), with subtle left expansion on hover.
+
+2. **Route-Synced Visibility** — [`app.js`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/app.js)
+   - Updated the SPA router so `#nav-watch-room-btn` receives `.is-visible` (via `requestAnimationFrame`) when `#watch-party` finishes rendering, and removes `.is-visible` (setting `aria-hidden="true"`) whenever any other route is accessed.
+
+3. **Documentation** — [`documentation.md`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/documentation.md)
+   - Updated the `v1.9.1` changelog entry to document the curved right-border protrusion and page-scoped animation.
+
+### Verification
+- `node --check app.js` passed with exit code `0`.
+- `validate_all.js` confirmed all 9 `json/*.json` files and `style.css` (balanced braces/comments) passed.
+
+### Session Summary & Suggested Commit Message
+Session archived in [`doc/prompt/13. Remove ECA Discussions & Add CSE-60 CP Classes Layer/`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/doc/prompt/13.%20Remove%20ECA%20Discussions%20%26%20Add%20CSE-60%20CP%20Classes%20Layer/).
+
+```text
+feat(watch-party): make room button a curved right-border protrusion
+
+- Style #nav-watch-room-btn in style.css as a flush right-edge pill protrusion
+  (border-radius: 999px 0 0 999px) with slide-in/out transform animation
+- Toggle .is-visible and aria-hidden in app.js so the button animates in when
+  Watch Party loads and slides away on all other pages
+- Update v1.9.1 changelog in documentation.md
+```
+
+## Turn 22
+
+### 👤 User
+<USER_REQUEST>
+guide me for "Central Supabase database credentials (env-config.js) are not configured in this environment. Configure SUPABASE_URL, SUPABASE_ANON_KEY, and run doc/db/course_schema.sql to create and join live rooms."
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-12-07T04:05:14+06:00.
+
+The user's current state is as follows:
+Active Document: c:\Users\gsmur\OneDrive\Documents\GitHub\course\doc\prompt\13. Remove ECA Discussions & Add CSE-60 CP Classes Layer\conversation.md (LANGUAGE_UNSPECIFIED)
+Cursor is on line: 1
+Other open documents:
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\index.html (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\resource.json (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\watch_party.json (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\app.js (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\doc\db\course_schema.sql (LANGUAGE_UNSPECIFIED)
+</ADDITIONAL_METADATA>
+
+### 🧠 AI Thinking
+<details><summary>Click to expand internal reasoning</summary>
+
+Missing database configuration error traces back to absent environment parameters. Reviewing setup documentation and build scripts to formulate precise instructions for environment variable mapping and schema initialization.
+
+</details>
+
+### 🧠 AI Thinking
+<details><summary>Click to expand internal reasoning</summary>
+
+Local existence check confirms `env-config.js` is missing from the repository root, explaining the warning message. Initial assumption of a configuration parsing error is incorrect; the file is simply absent because it remains ungenerated or excluded from version control. Formulating instructions to direct credential retrieval from the central project settings to resolve the generation failure.
+
+Target deployment requires injecting environment variables via build scripts. Database initialization depends on executing schema definitions within the control panel.
+
+</details>
+
+### 🤖 Assistant Response
+That message appears because [`env-config.js`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/env-config.js) does not exist in the repository root yet (it is gitignored so credentials are never committed).
+
+Follow these steps to enable Authentication, Course Progress Sync, and Live Watch Party Rooms (also documented in [`doc/db/supabase_setup_guide.md`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/doc/db/supabase_setup_guide.md)):
+
+### 1. Get Your Central Supabase Credentials
+1. Open your **oU1TS Central** project in the [Supabase Dashboard](https://supabase.com/dashboard).
+2. Go to **Project Settings → API**.
+3. Copy:
+   - **Project URL** (`SUPABASE_URL`)
+   - **anon public** key (`SUPABASE_ANON_KEY`)
+
+### 2. Configure `env-config.js`
+- **For Local Development:**
+  Create `env-config.js` in the repository root (`c:\Users\gsmur\OneDrive\Documents\GitHub\course\env-config.js`) with:
+  ```js
+  window.__ENV = {
+    SUPABASE_URL: "https://your-project-ref.supabase.co",
+    SUPABASE_ANON_KEY: "your-supabase-anon-key"
+  };
+  ```
+  *(Do not commit this file — it is ignored by `.gitignore`. Serve the site via a local server like VS Code Live Server or `npx serve` rather than `file://`.)*
+
+- **For GitHub Pages / Netlify Deployment:**
+  Add `SUPABASE_URL` and `SUPABASE_ANON_KEY` in:
+  - **GitHub**: **Settings → Secrets and variables → Actions → New repository secret**
+  - **Netlify**: **Site configuration → Environment variables**
+  
+  [`scripts/build-env.js`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/scripts/build-env.js) will automatically generate `env-config.js` during deployment.
+
+### 3. Run the Database Schema in Supabase
+1. In the Supabase Dashboard, open **SQL Editor → New query**.
+2. Copy the contents of [`doc/db/course_schema.sql`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/doc/db/course_schema.sql) and click **Run**.
+   - This creates `public.course_progress`, `public.watch_party_rooms`, their Row-Level Security (RLS) policies, and enables Realtime on `watch_party_rooms`.
+   - *(Note: Only if you are using a brand-new Supabase project instead of the existing `oU1TS-Central` project, run [`doc/db/user_profile_schema.sql`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/doc/db/user_profile_schema.sql) first.)*
+
+### 4. Verify Redirect URLs (For Login / OAuth)
+In **Supabase Dashboard → Authentication → URL Configuration → Redirect URLs**, ensure your URLs are listed:
+- `https://ou1ts.github.io/course/`
+- `https://ou1ts.github.io/course/index.html`
+- `http://localhost:5500/` *(or whichever local dev port you use)*
+
+Once `env-config.js` is in place and `course_schema.sql` has been executed, reload the page and you will be able to sign in, create rooms, and join live Watch Party rooms.
+
+## Turn 23
+
+### 👤 User
+<USER_REQUEST>
+I think I ran both @[c:\Users\gsmur\OneDrive\Documents\GitHub\course\doc\db\course_schema.sql] @[c:\Users\gsmur\OneDrive\Documents\GitHub\course\doc\db\user_profile_schema.sql] 
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-12-07T04:11:49+06:00.
+
+The user's current state is as follows:
+Active Document: c:\Users\gsmur\OneDrive\Documents\GitHub\course\doc\db\course_schema.sql (LANGUAGE_UNSPECIFIED)
+Cursor is on line: 1
+Other open documents:
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\doc\prompt\13. Remove ECA Discussions & Add CSE-60 CP Classes Layer\conversation.md (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\index.html (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\resource.json (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\watch_party.json (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\app.js (LANGUAGE_UNSPECIFIED)
+
+The user has mentioned some items in the form @[ITEM]. Here is extra information about the items that were mentioned by the user, in the order that they appear:
+
+@[c:\Users\gsmur\OneDrive\Documents\GitHub\course\doc\db\course_schema.sql] is a [File]:
+c:\Users\gsmur\OneDrive\Documents\GitHub\course\doc\db\course_schema.sql
+@[c:\Users\gsmur\OneDrive\Documents\GitHub\course\doc\db\user_profile_schema.sql] is a [File]:
+c:\Users\gsmur\OneDrive\Documents\GitHub\course\doc\db\user_profile_schema.sql
+</ADDITIONAL_METADATA>
+
+### 🧠 AI Thinking
+<details><summary>Click to expand internal reasoning</summary>
+
+Database schemas for courses and user profiles are idempotent and safe to deploy. The core missing configuration centers entirely on environment variables and authentication keys within the deployment target.
+
+</details>
+
+### 🤖 Assistant Response
+If you already ran both [`doc/db/user_profile_schema.sql`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/doc/db/user_profile_schema.sql) and [`doc/db/course_schema.sql`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/doc/db/course_schema.sql) in Supabase, your database is already set up (both scripts use `IF NOT EXISTS` and guarded `DO $$` blocks, so running both is safe).
+
+The error message is only because **`env-config.js` is missing in the frontend**:
+
+1. **If testing locally:**
+   `env-config.js` does not currently exist in `c:\Users\gsmur\OneDrive\Documents\GitHub\course\`. Create `env-config.js` in that root folder with your Supabase **Project URL** and **anon public key**:
+   ```js
+   window.__ENV = {
+     SUPABASE_URL: "https://your-project-ref.supabase.co",
+     SUPABASE_ANON_KEY: "your-supabase-anon-key"
+   };
+   ```
+   Then reload the site via a local server (e.g., VS Code Live Server or `npx serve`), not `file://`.
+
+2. **If testing on your deployed site (GitHub Pages / Netlify):**
+   Add `SUPABASE_URL` and `SUPABASE_ANON_KEY` in **GitHub Repository Settings → Secrets and variables → Actions** (or Netlify Environment Variables) and re-run the deploy workflow so [`scripts/build-env.js`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/scripts/build-env.js) generates `env-config.js` in the build.
+
+## Turn 24
+
+### 👤 User
+<USER_REQUEST>
+@[c:\Users\gsmur\OneDrive\Documents\GitHub\course\app.js:L1588-L1726] login with google is not working: "Central database credentials (env-config.js) are not configured in this environment. Set SUPABASE_URL and SUPABASE_ANON_KEY to enable live sign-in." 
+
+Yet I already set those repository secrets
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-12-07T07:59:32+06:00.
+
+The user's current state is as follows:
+Active Document: c:\Users\gsmur\OneDrive\Documents\GitHub\course\app.js (LANGUAGE_UNSPECIFIED)
+Cursor is on line: 1588
+Other open documents:
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\index.html (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\doc\db\course_schema.sql (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\resource.json (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\watch_party.json (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\doc\prompt\13. Remove ECA Discussions & Add CSE-60 CP Classes Layer\conversation.md (LANGUAGE_UNSPECIFIED)
+</ADDITIONAL_METADATA>
+
+### 🧠 AI Thinking
+<details><summary>Click to expand internal reasoning</summary>
+
+Initialization sequence in application entry points loads environment configurations before synchronizing authentication states and rendering UI components. Reviewing workflow configurations alongside application scripts to isolate the exact sequence triggering the failure.
+
+Environment warning persists despite configured secrets, indicating potential workflow deployment disconnects. Suspecting the hosting platform source configuration serves raw repository branches while ignoring built artifacts, or the deployment pipeline failed to trigger after updating secret parameters.
+
+</details>
+
+### 🧠 AI Thinking
+<details><summary>Click to expand internal reasoning</summary>
+
+Configuration files appear correctly tracked, yet credential injection fails during pipeline execution. Initial assumption implicates repository secret linkage, but missing build artifacts point directly toward repository hosting configuration. Verifying whether the deployment source targets branch publishing instead of workflow automation.
+
+Branch publishing configuration bypasses workflow execution entirely, meaning generated build artifacts never reach the hosting environment. Directing deployment source to workflow automation resolves missing environment scripts, provided repository secrets match expected runtime identifiers.
+
+</details>
+
+### 🤖 Assistant Response
+Even with `SUPABASE_URL` and `SUPABASE_ANON_KEY` added to GitHub Repository Secrets, [`app.js`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/app.js#L1596-L1598) shows that warning whenever `window.__ENV.SUPABASE_URL` or `window.__ENV.SUPABASE_ANON_KEY` is missing or empty at runtime.
+
+Check these 4 things in order:
+
+1. **GitHub Pages Source Must Be Set to "GitHub Actions"** *(Most Common)*
+   - Go to **GitHub Repository → Settings → Pages → Build and deployment → Source**.
+   - Change **Source** from **Deploy from a branch** (`main`) to **GitHub Actions**.
+   - If it is set to *Deploy from a branch*, GitHub Pages serves the raw repository (which does not include the gitignored `env-config.js`) and skips [`.github/workflows/deploy.yml`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/.github/workflows/deploy.yml).
+
+2. **Re-run the Workflow After Adding the Secrets**
+   - Saving secrets does not automatically trigger a rebuild.
+   - Go to **GitHub Repository → Actions → Deploy to GitHub Pages with Env Injection → Run workflow** (or push a new commit to `main`).
+   - Check the **"Inject Dynamic env-config.js from GitHub Secrets"** step in the run log:
+     - Expected: `[build-env] Successfully generated env-config.js with Supabase credentials.`
+     - If it says `SUPABASE_URL or SUPABASE_ANON_KEY was not found`, verify the exact secret names (`SUPABASE_URL`, `SUPABASE_ANON_KEY`) under **Settings → Secrets and variables → Actions → Repository secrets**.
+
+3. **Verify `env-config.js` on the Live URL**
+   - Open `https://ou1ts.github.io/course/env-config.js` in your browser:
+     - **404 Not Found**: Pages is still deploying from a branch, or the Actions deployment hasn't finished yet.
+     - **Empty strings (`""`)**: The workflow ran without reading the secrets.
+     - *(Note: If you are testing on `localhost` / Live Server, GitHub Secrets do not apply locally — you still need a local `env-config.js` in the repo root.)*
+
+4. **After `env-config.js` Loads — Google OAuth Checklist**
+   - In **Supabase Dashboard → Authentication → Providers**, confirm **Google** is enabled.
+   - In **Supabase Dashboard → Authentication → URL Configuration → Redirect URLs**, ensure `https://ou1ts.github.io/course/` and `https://ou1ts.github.io/course/index.html` are listed.
+
+## Turn 25
+
+### 👤 User
+<USER_REQUEST>
+what does the supabase url look like
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-12-07T08:16:24+06:00.
+
+The user's current state is as follows:
+Active Document: c:\Users\gsmur\OneDrive\Documents\GitHub\course\app.js (LANGUAGE_UNSPECIFIED)
+Cursor is on line: 1588
+Other open documents:
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\index.html (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\resource.json (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\watch_party.json (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\doc\db\course_schema.sql (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\doc\prompt\13. Remove ECA Discussions & Add CSE-60 CP Classes Layer\conversation.md (LANGUAGE_UNSPECIFIED)
+</ADDITIONAL_METADATA>
+
+### 🧠 AI Thinking
+<details><summary>Click to expand internal reasoning</summary>
+
+Initial parsing assumes a standard project domain structure, but dashboard navigation paths need verification. Dashboard UI terminology varies between API and general settings sections, risking user confusion. Standardizing the format definition alongside specific menu locations ensures accurate identification.
+
+</details>
+
 ### 🤖 Assistant Response (Pre-Commit)
 _(Note: will be replaced verbatim from `transcript_full.jsonl` on the next sync)_
 
