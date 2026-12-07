@@ -1801,35 +1801,182 @@ Initial parsing assumes a standard project domain structure, but dashboard navig
 
 </details>
 
-### 🤖 Assistant Response (Pre-Commit)
-_(Note: will be replaced verbatim from `transcript_full.jsonl` on the next sync)_
+### 🤖 Assistant Response
+A `SUPABASE_URL` looks like this:
 
-Updated the Watch Party Room button to a curved right-border protrusion that animates in on the Watch Party page and slides away on all other pages:
+```text
+https://<project-ref>.supabase.co
+```
+
+For example: `https://abcdefghijklmnopqrst.supabase.co` (where the subdomain is your 20-character project reference ID).
+
+### Where to find it
+1. Open your project in the **Supabase Dashboard**.
+2. Go to **Project Settings → Data API** *(or **Project Settings → API**)* and copy **Project URL**.
+   - You can also see `<project-ref>` in the dashboard URL itself: `https://supabase.com/dashboard/project/<project-ref>`.
+
+### Common mistakes to avoid
+- **No trailing slash or path**: use `https://<project-ref>.supabase.co` (not `.../rest/v1` or `.../`).
+- **Not the Postgres connection string**: do not use `postgresql://postgres:...` — that is for direct database connections, not `SUPABASE_URL`.
+- **Key pairing**: `SUPABASE_ANON_KEY` should be the **anon / public** key (either `sb_publishable_...` or a JWT starting with `eyJ...`) from **Project Settings → API Keys**, never the `service_role` / secret key.
+
+## Turn 26
+
+### 👤 User
+<USER_REQUEST>
+add the following playlist to @[c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\watch_party.json] 
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-12-07T20:12:39+06:00.
+
+The user's current state is as follows:
+Active Document: c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\watch_party.json (LANGUAGE_UNSPECIFIED)
+Cursor is on line: 1010
+Other open documents:
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\admins.json (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\index.html (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\resource.json (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\app.js (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\doc\db\course_schema.sql (LANGUAGE_UNSPECIFIED)
+
+The user has mentioned some items in the form @[ITEM]. Here is extra information about the items that were mentioned by the user, in the order that they appear:
+
+@[c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\watch_party.json] is a [File]:
+c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\watch_party.json
+</ADDITIONAL_METADATA>
+
+### 🤖 Assistant Response
+It looks like the playlist link or details didn't come through in your message. Could you please share the YouTube playlist URL (and optionally who it's suggested by or any specific category/notes) so I can add it to [`json/watch_party.json`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/json/watch_party.json)?
+
+## Turn 27
+
+### 👤 User
+<USER_REQUEST>
+https://www.youtube.com/playlist?list=PLm2VEQtiYjhrZz-k1HnnOe0C8TS46WbXm
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-12-07T20:13:14+06:00.
+
+The user's current state is as follows:
+Active Document: c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\watch_party.json (LANGUAGE_UNSPECIFIED)
+Cursor is on line: 1010
+Other open documents:
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\admins.json (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\index.html (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\resource.json (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\app.js (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\doc\db\course_schema.sql (LANGUAGE_UNSPECIFIED)
+</ADDITIONAL_METADATA>
+
+### 🧠 AI Thinking
+<details><summary>Click to expand internal reasoning</summary>
+
+Target playlist structure appears straightforward, yet Atom feeds restrict entries to fifteen items. HTML parsing is necessary to extract complete video listings beyond this threshold. Reviewing existing comprehensive extraction scripts to verify pagination handling for larger playlists.
+
+</details>
+
+### 🧠 AI Thinking
+<details><summary>Click to expand internal reasoning</summary>
+
+Atom feed contains 15 entries, but HTML parsing missed expected video renderers. Alternative components like lockup or panel renderers might structure the playlist data. Inspecting total video count via metadata properties to reconcile feed discrepancies.
+
+</details>
+
+### 🤖 Assistant Response
+Fetching the **Calculus I Course** playlist (`PLm2VEQtiYjhrZz-k1HnnOe0C8TS46WbXm`, 53 videos) and their durations; waiting for the fetch task to finish.
+
+### 🧠 AI Thinking
+<details><summary>Click to expand internal reasoning</summary>
+
+Inspecting the schema of `playlists` in the configuration structure to verify the expected fields (`id`, `name`, `author`, `tag`, `url`, and nested `videos`). The array structure contains video identifiers and URLs, confirming the expected shape for playlist records.
+
+</details>
+
+### 🧠 AI Thinking
+<details><summary>Click to expand internal reasoning</summary>
+
+Playlist inventory expanded with calculus content and persistence layer verified successfully. Documentation requires synchronization to reflect the active playlist count update, targeting the specific entry block previously located during initial file inspection.
+
+</details>
+
+### 🤖 Assistant Response
+Added the **Calculus I Course** playlist to [`json/watch_party.json`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/json/watch_party.json):
 
 ### Changes Made
-1. **Curved Right-Border Protrusion & Slide Animation** — [`style.css`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/style.css), [`index.html`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/index.html)
-   - Anchored `.nav-watch-room-btn` flush to the right viewport edge (`right: 0`, `top: 84px`) with a curved left protrusion (`border-radius: 999px 0 0 999px`, `border-right: none`) and moved `.watch-room-live-dot` to `top: 3px; left: 6px;` so it stays visible on the curved edge.
-   - Added default hidden state (`transform: translateX(100%)`, `opacity: 0`, `visibility: hidden`, `aria-hidden="true"`) and `.nav-watch-room-btn.is-visible` smooth slide-in transition (`cubic-bezier(0.22, 1, 0.36, 1)`), with subtle left expansion on hover.
+1. **Added Playlist (`calculus-i-course`)** — [`json/watch_party.json`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/json/watch_party.json)
+   - **Title**: `Calculus I Course`
+   - **Author**: `The College Prep School`
+   - **Tag**: `Mathematics`
+   - **URL**: `https://www.youtube.com/playlist?list=PLm2VEQtiYjhrZz-k1HnnOe0C8TS46WbXm`
+   - **Videos**: All **53 videos** fetched with `videoId`, `title`, `videoUrl`, `thumbnailUrl`, `durationSeconds`, and `duration`. Total Active Playlists: **10**.
 
-2. **Route-Synced Visibility** — [`app.js`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/app.js)
-   - Updated the SPA router so `#nav-watch-room-btn` receives `.is-visible` (via `requestAnimationFrame`) when `#watch-party` finishes rendering, and removes `.is-visible` (setting `aria-hidden="true"`) whenever any other route is accessed.
-
-3. **Documentation** — [`documentation.md`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/documentation.md)
-   - Updated the `v1.9.1` changelog entry to document the curved right-border protrusion and page-scoped animation.
+2. **Documentation** — [`documentation.md`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/documentation.md)
+   - Updated the `v1.9.1` changelog entry from 9 to 10 Active Playlists, including `Calculus I Course`.
 
 ### Verification
-- `node --check app.js` passed with exit code `0`.
-- `validate_all.js` confirmed all 9 `json/*.json` files and `style.css` (balanced braces/comments) passed.
+- `validate_all.js` passed: all 9 `json/*.json` files (including `watch_party.json`) and `style.css` validated cleanly.
 
 ### Session Summary & Suggested Commit Message
 Session archived in [`doc/prompt/13. Remove ECA Discussions & Add CSE-60 CP Classes Layer/`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/doc/prompt/13.%20Remove%20ECA%20Discussions%20%26%20Add%20CSE-60%20CP%20Classes%20Layer/).
 
 ```text
-feat(watch-party): make room button a curved right-border protrusion
+feat(watch-party): add Calculus I Course playlist (53 videos)
 
-- Style #nav-watch-room-btn in style.css as a flush right-edge pill protrusion
-  (border-radius: 999px 0 0 999px) with slide-in/out transform animation
-- Toggle .is-visible and aria-hidden in app.js so the button animates in when
-  Watch Party loads and slides away on all other pages
-- Update v1.9.1 changelog in documentation.md
+- Add "Calculus I Course" by The College Prep School (PLm2VEQtiYjhrZz-k1HnnOe0C8TS46WbXm)
+  with all 53 videos and exact durations to json/watch_party.json
+- Update v1.9.1 Active Playlists count in documentation.md
+```
+
+## Turn 28
+
+### 👤 User
+<USER_REQUEST>
+"Our Batchwise admins" section is not correctly minimizing
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-12-07T20:14:54+06:00.
+
+The user's current state is as follows:
+Other open documents:
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\watch_party.json (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\admins.json (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\index.html (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\json\resource.json (LANGUAGE_UNSPECIFIED)
+- c:\Users\gsmur\OneDrive\Documents\GitHub\course\app.js (LANGUAGE_UNSPECIFIED)
+</ADDITIONAL_METADATA>
+
+### 🧠 AI Thinking
+<details><summary>Click to expand internal reasoning</summary>
+
+DOM traversal assumes the accordion header's sibling is the content container, but a newly inserted wrapper element places a copy button directly between them. This breaks the expected structural relationship and prevents the content panel from toggling correctly. Adjusting the navigation logic to target the correct sibling node or removing the wrapper resolves the collapse failure.
+
+Targeting the next sibling directly hits the injected copy button rather than the content panel, corrupting element height transitions. Querying the specific content container via parent context or ID attributes avoids reliance on fragile DOM adjacency.
+
+</details>
+
+### 🤖 Assistant Response (Pre-Commit)
+_(Note: will be replaced verbatim from `transcript_full.jsonl` on the next sync)_
+
+Fixed the **"Our Batchwise admins"** accordion minimize/expand bug in [`app.js`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/app.js#L2370-L2402):
+
+### Root Cause
+In the department accordion click handler, `header.nextElementSibling` resolved to the adjacent `.btn-copy-id` button inside the header flex wrapper rather than the `.dept-accordion-content` panel, leaving `max-height: none` untouched when collapsing.
+
+### Fix Applied
+- Updated both collapse and expand branches in [`app.js`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/app.js#L2370-L2402) to target `.dept-accordion-content` via `item.querySelector('.dept-accordion-content')`.
+- Added a pixel-height reflow step when collapsing from `max-height: none` so the initially expanded department animates closed smoothly.
+
+### Verification
+- `node --check app.js` passed with exit code `0`.
+- `validate_all.js` confirmed all 9 `json/*.json` files and `style.css` passed.
+
+### Session Summary & Suggested Commit Message
+Session archived in [`doc/prompt/13. Remove ECA Discussions & Add CSE-60 CP Classes Layer/`](file:///c:/Users/gsmur/OneDrive/Documents/GitHub/course/doc/prompt/13.%20Remove%20ECA%20Discussions%20%26%20Add%20CSE-60%20CP%20Classes%20Layer/).
+
+```text
+fix(admins): target .dept-accordion-content when toggling batchwise admins
+
+- Replace header.nextElementSibling with item.querySelector('.dept-accordion-content')
+  so clicking a department header properly collapses and expands its content
+- Normalize initial max-height: none before collapsing for smooth transition
 ```

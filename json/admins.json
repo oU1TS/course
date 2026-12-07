@@ -17,6 +17,12 @@
               "id": "04326205101051",
               "contact": "https://www.facebook.com/Ownerdied.jar",
               "contactType": "Facebook"
+            },
+            {
+              "name": "Md. Ashrafur Rahman",
+              "id": "04326205101037",
+              "contact": "https://www.facebook.com/mdashrafur.rahman.524",
+              "contactType": "Facebook"
             }
           ]
         },
@@ -28,6 +34,12 @@
               "name": "Saif Ahmed Joy",
               "id": "04326105101025",
               "contact": "https://www.facebook.com/BlackHatT.Saif",
+              "contactType": "Facebook"
+            },
+            {
+              "name": "S.M. Shawok Rahman",
+              "id": "04326105101022",
+              "contact": "https://www.facebook.com/shawok19",
               "contactType": "Facebook"
             }
           ]
@@ -45,11 +57,41 @@
           ]
         },
         {
+          "batchId": "cse-57",
+          "batchName": "57th Batch",
+          "admins": [
+            {
+              "name": "Mahjabin Afroze Mahira",
+              "id": "04325105101007",
+              "contact": "https://www.facebook.com/mahjabin.afroze.2025",
+              "contactType": "Facebook"
+            },
+            {
+              "name": "Sabbirul Islam",
+              "id": "04325105101056",
+              "contact": "https://www.facebook.com/share/1AGfCu2bkN/",
+              "contactType": "Facebook"
+            }
+          ]
+        },
+        {
+          "batchId": "cse-56",
+          "batchName": "56th Batch",
+          "admins": [
+            {
+              "name": "Mazharul Islam Amit",
+              "id": "04324205101078",
+              "contact": "https://www.facebook.com/mazharul.islam.amit",
+              "contactType": "Facebook"
+            }
+          ]
+        },
+        {
           "batchId": "cse-55",
           "batchName": "55th Batch",
           "admins": [
             {
-              "name": "b1tranger",
+              "name": "Gaus Saraf Murady",
               "id": "0432410005101088",
               "contact": "https://www.facebook.com/b1tranger",
               "contactType": "Facebook"

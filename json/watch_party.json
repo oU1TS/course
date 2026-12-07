@@ -965,6 +965,493 @@
           "duration": "4:20:39"
         }
       ]
+    },
+    {
+      "id": "calculus-i-course",
+      "name": "Calculus I Course",
+      "author": "The College Prep School",
+      "tag": "Mathematics",
+      "url": "https://www.youtube.com/playlist?list=PLm2VEQtiYjhrZz-k1HnnOe0C8TS46WbXm",
+      "suggestedBy": "Prottoy U (NDC-22)",
+      "videos": [
+        {
+          "videoId": "6f_eUMJxEI8",
+          "title": "Calculus I Course --Class 2: Precalculus Review",
+          "videoUrl": "https://www.youtube.com/watch?v=6f_eUMJxEI8",
+          "thumbnailUrl": "https://img.youtube.com/vi/6f_eUMJxEI8/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5160,
+          "duration": "1:26:00"
+        },
+        {
+          "videoId": "-JSD58dOZaY",
+          "title": "Calculus I Course--Class 3: Precalculus Review (Part II)",
+          "videoUrl": "https://www.youtube.com/watch?v=-JSD58dOZaY",
+          "thumbnailUrl": "https://img.youtube.com/vi/-JSD58dOZaY/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5547,
+          "duration": "1:32:27"
+        },
+        {
+          "videoId": "_CGg6Q1FjI0",
+          "title": "Calculus I Course--Class 4: Limits (Part I)",
+          "videoUrl": "https://www.youtube.com/watch?v=_CGg6Q1FjI0",
+          "thumbnailUrl": "https://img.youtube.com/vi/_CGg6Q1FjI0/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6532,
+          "duration": "1:48:52"
+        },
+        {
+          "videoId": "se7DJu8cXi8",
+          "title": "Calculus I Course--Class 5: Limits (Part II)",
+          "videoUrl": "https://www.youtube.com/watch?v=se7DJu8cXi8",
+          "thumbnailUrl": "https://img.youtube.com/vi/se7DJu8cXi8/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5597,
+          "duration": "1:33:17"
+        },
+        {
+          "videoId": "NSoOaspqNTI",
+          "title": "Calculus I Course--Class 6: Limits (Part III)",
+          "videoUrl": "https://www.youtube.com/watch?v=NSoOaspqNTI",
+          "thumbnailUrl": "https://img.youtube.com/vi/NSoOaspqNTI/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 4977,
+          "duration": "1:22:57"
+        },
+        {
+          "videoId": "PzNUXdrK-rs",
+          "title": "Calculus I Course--Class 7: Limits (Part IV)",
+          "videoUrl": "https://www.youtube.com/watch?v=PzNUXdrK-rs",
+          "thumbnailUrl": "https://img.youtube.com/vi/PzNUXdrK-rs/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 4615,
+          "duration": "1:16:55"
+        },
+        {
+          "videoId": "hlwdkD3r2UI",
+          "title": "Calculus I Course--Class 8: The Derivative (An Introduction to Differential Calculus)",
+          "videoUrl": "https://www.youtube.com/watch?v=hlwdkD3r2UI",
+          "thumbnailUrl": "https://img.youtube.com/vi/hlwdkD3r2UI/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5717,
+          "duration": "1:35:17"
+        },
+        {
+          "videoId": "CTjfllh_IyY",
+          "title": "Calculus I Course--Class 9: Formulas for Calculating Derivatives",
+          "videoUrl": "https://www.youtube.com/watch?v=CTjfllh_IyY",
+          "thumbnailUrl": "https://img.youtube.com/vi/CTjfllh_IyY/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5315,
+          "duration": "1:28:35"
+        },
+        {
+          "videoId": "ni929ESUM4M",
+          "title": "Calculus I Course--Class 10: Formulas for Calculating Derivatives (Part II)",
+          "videoUrl": "https://www.youtube.com/watch?v=ni929ESUM4M",
+          "thumbnailUrl": "https://img.youtube.com/vi/ni929ESUM4M/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5491,
+          "duration": "1:31:31"
+        },
+        {
+          "videoId": "m2CxvA_-qic",
+          "title": "Calculus I Course--Class 11: Review for Test I",
+          "videoUrl": "https://www.youtube.com/watch?v=m2CxvA_-qic",
+          "thumbnailUrl": "https://img.youtube.com/vi/m2CxvA_-qic/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 8103,
+          "duration": "2:15:03"
+        },
+        {
+          "videoId": "YByADjIBTpU",
+          "title": "Calculus I Course--Class 12: Test I",
+          "videoUrl": "https://www.youtube.com/watch?v=YByADjIBTpU",
+          "thumbnailUrl": "https://img.youtube.com/vi/YByADjIBTpU/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 752,
+          "duration": "12:32"
+        },
+        {
+          "videoId": "aQp9cCGx9cE",
+          "title": "Calculus I Course--Class 13: The Chain Rule",
+          "videoUrl": "https://www.youtube.com/watch?v=aQp9cCGx9cE",
+          "thumbnailUrl": "https://img.youtube.com/vi/aQp9cCGx9cE/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 4893,
+          "duration": "1:21:33"
+        },
+        {
+          "videoId": "LKdjC_sY2Gk",
+          "title": "Calculus I Course--Class 14: Using the Chain Rule with the Product Rule and the Quotient Rule",
+          "videoUrl": "https://www.youtube.com/watch?v=LKdjC_sY2Gk",
+          "thumbnailUrl": "https://img.youtube.com/vi/LKdjC_sY2Gk/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 4697,
+          "duration": "1:18:17"
+        },
+        {
+          "videoId": "ffO6W81DyRs",
+          "title": "Calculus I Course--Class 15: Derivatives of Exponential or Logarithmic Functions and More Practice",
+          "videoUrl": "https://www.youtube.com/watch?v=ffO6W81DyRs",
+          "thumbnailUrl": "https://img.youtube.com/vi/ffO6W81DyRs/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5524,
+          "duration": "1:32:04"
+        },
+        {
+          "videoId": "yIgaaHFf2Hw",
+          "title": "Calculus I Course--Class 16: Implicit Differentiation",
+          "videoUrl": "https://www.youtube.com/watch?v=yIgaaHFf2Hw",
+          "thumbnailUrl": "https://img.youtube.com/vi/yIgaaHFf2Hw/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 4894,
+          "duration": "1:21:34"
+        },
+        {
+          "videoId": "L85Al5MlxMg",
+          "title": "Calculus I Course--Class 17: Applications of Differential Calculus (Related Rates)",
+          "videoUrl": "https://www.youtube.com/watch?v=L85Al5MlxMg",
+          "thumbnailUrl": "https://img.youtube.com/vi/L85Al5MlxMg/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5459,
+          "duration": "1:30:59"
+        },
+        {
+          "videoId": "7zl_b1Y-t2o",
+          "title": "Calculus I Course--Class 18: Applications of Differential Calculus (Related Rates Part II)",
+          "videoUrl": "https://www.youtube.com/watch?v=7zl_b1Y-t2o",
+          "thumbnailUrl": "https://img.youtube.com/vi/7zl_b1Y-t2o/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5249,
+          "duration": "1:27:29"
+        },
+        {
+          "videoId": "h12sdtP7bmQ",
+          "title": "Calculus I Course--Class 19: Finding the Equation of a Tangent Line",
+          "videoUrl": "https://www.youtube.com/watch?v=h12sdtP7bmQ",
+          "thumbnailUrl": "https://img.youtube.com/vi/h12sdtP7bmQ/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 4539,
+          "duration": "1:15:39"
+        },
+        {
+          "videoId": "4kETDHKDinM",
+          "title": "Calculus I Course--Class 20: Differentiability and Review on Domain and Interval Notation",
+          "videoUrl": "https://www.youtube.com/watch?v=4kETDHKDinM",
+          "thumbnailUrl": "https://img.youtube.com/vi/4kETDHKDinM/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6279,
+          "duration": "1:44:39"
+        },
+        {
+          "videoId": "Mh_dC6dekkQ",
+          "title": "Calculus I Course--Class 21: Applications of Differential Calculus (Maximum and Minimum Values)",
+          "videoUrl": "https://www.youtube.com/watch?v=Mh_dC6dekkQ",
+          "thumbnailUrl": "https://img.youtube.com/vi/Mh_dC6dekkQ/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6605,
+          "duration": "1:50:05"
+        },
+        {
+          "videoId": "jJ7GYRAKRgI",
+          "title": "Calculus I Course--Class 22: The First Derivative Test",
+          "videoUrl": "https://www.youtube.com/watch?v=jJ7GYRAKRgI",
+          "thumbnailUrl": "https://img.youtube.com/vi/jJ7GYRAKRgI/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 4945,
+          "duration": "1:22:25"
+        },
+        {
+          "videoId": "0YiGLSZ5Huw",
+          "title": "Calculus I Course--Class 23: Higher Derivatives, the 2nd Derivative Test, Concavity, Inflection Pts.",
+          "videoUrl": "https://www.youtube.com/watch?v=0YiGLSZ5Huw",
+          "thumbnailUrl": "https://img.youtube.com/vi/0YiGLSZ5Huw/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5989,
+          "duration": "1:39:49"
+        },
+        {
+          "videoId": "WsZZmehrCDI",
+          "title": "Calculus I Course--Class 24: Applications of Differential Calculus (Optimization Problems)",
+          "videoUrl": "https://www.youtube.com/watch?v=WsZZmehrCDI",
+          "thumbnailUrl": "https://img.youtube.com/vi/WsZZmehrCDI/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6280,
+          "duration": "1:44:40"
+        },
+        {
+          "videoId": "-8WN4v7VUqM",
+          "title": "Calculus I Course--Class 25: Applications of Differential Calculus (Optimization Problems-Part II)",
+          "videoUrl": "https://www.youtube.com/watch?v=-8WN4v7VUqM",
+          "thumbnailUrl": "https://img.youtube.com/vi/-8WN4v7VUqM/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5927,
+          "duration": "1:38:47"
+        },
+        {
+          "videoId": "891Idu2At7A",
+          "title": "Calculus I Course--Class 26: Precalculus Review (Part III) and Limits at Infinity",
+          "videoUrl": "https://www.youtube.com/watch?v=891Idu2At7A",
+          "thumbnailUrl": "https://img.youtube.com/vi/891Idu2At7A/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6096,
+          "duration": "1:41:36"
+        },
+        {
+          "videoId": "TxR_F6Uynmo",
+          "title": "Calculus I Course--Class 27: An Introduction to Integral Calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=TxR_F6Uynmo",
+          "thumbnailUrl": "https://img.youtube.com/vi/TxR_F6Uynmo/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 4944,
+          "duration": "1:22:24"
+        },
+        {
+          "videoId": "UFSs6qlr6S4",
+          "title": "Calculus I Course--Class 28: An Introduction to Integral Calculus (Part II)",
+          "videoUrl": "https://www.youtube.com/watch?v=UFSs6qlr6S4",
+          "thumbnailUrl": "https://img.youtube.com/vi/UFSs6qlr6S4/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6436,
+          "duration": "1:47:16"
+        },
+        {
+          "videoId": "LYPkuEsCjmY",
+          "title": "Calculus I Course--Class 29: Antiderivatives and Indefinite Integrals",
+          "videoUrl": "https://www.youtube.com/watch?v=LYPkuEsCjmY",
+          "thumbnailUrl": "https://img.youtube.com/vi/LYPkuEsCjmY/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5267,
+          "duration": "1:27:47"
+        },
+        {
+          "videoId": "2TPiXhKjrss",
+          "title": "Calculus I Course--Class 30: Definite Integrals and the Fundamental Theorem of Calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=2TPiXhKjrss",
+          "thumbnailUrl": "https://img.youtube.com/vi/2TPiXhKjrss/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6704,
+          "duration": "1:51:44"
+        },
+        {
+          "videoId": "FFmTAQ7YcmI",
+          "title": "A Proof of the Fundamental Theorem of Calculus (not a required class)",
+          "videoUrl": "https://www.youtube.com/watch?v=FFmTAQ7YcmI",
+          "thumbnailUrl": "https://img.youtube.com/vi/FFmTAQ7YcmI/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 1742,
+          "duration": "29:02"
+        },
+        {
+          "videoId": "J-BJwp9bKEA",
+          "title": "Calculus I Course--Class 31: Properties of Definite Integrals and the Substitution Rule",
+          "videoUrl": "https://www.youtube.com/watch?v=J-BJwp9bKEA",
+          "thumbnailUrl": "https://img.youtube.com/vi/J-BJwp9bKEA/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6609,
+          "duration": "1:50:09"
+        },
+        {
+          "videoId": "W2ivuAlmbeI",
+          "title": "Calculus I Course--Class 32: The Substitution Rule (Continued)",
+          "videoUrl": "https://www.youtube.com/watch?v=W2ivuAlmbeI",
+          "thumbnailUrl": "https://img.youtube.com/vi/W2ivuAlmbeI/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5290,
+          "duration": "1:28:10"
+        },
+        {
+          "videoId": "CmaYkkyXeU4",
+          "title": "Calculus I Course--Class 33: Calculating the Area Enclosed by Two or More Graphs",
+          "videoUrl": "https://www.youtube.com/watch?v=CmaYkkyXeU4",
+          "thumbnailUrl": "https://img.youtube.com/vi/CmaYkkyXeU4/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 4982,
+          "duration": "1:23:02"
+        },
+        {
+          "videoId": "M6THqOXZIf0",
+          "title": "Calculus I Course--Class 34: Volumes of Solids of Revolution",
+          "videoUrl": "https://www.youtube.com/watch?v=M6THqOXZIf0",
+          "thumbnailUrl": "https://img.youtube.com/vi/M6THqOXZIf0/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5237,
+          "duration": "1:27:17"
+        },
+        {
+          "videoId": "O4FT3Oj4dqk",
+          "title": "Calculus I Course--Class 35: Volumes of Solids of Revolution (Part II)",
+          "videoUrl": "https://www.youtube.com/watch?v=O4FT3Oj4dqk",
+          "thumbnailUrl": "https://img.youtube.com/vi/O4FT3Oj4dqk/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 4878,
+          "duration": "1:21:18"
+        },
+        {
+          "videoId": "Eg2XyT6stJs",
+          "title": "Calculus I Course--Class 36: Volumes of Solids of Revolution (Part III)",
+          "videoUrl": "https://www.youtube.com/watch?v=Eg2XyT6stJs",
+          "thumbnailUrl": "https://img.youtube.com/vi/Eg2XyT6stJs/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5673,
+          "duration": "1:34:33"
+        },
+        {
+          "videoId": "BQ_P2GSU5K0",
+          "title": "Calculus I Course--Class 37: More Volume and Area Problems",
+          "videoUrl": "https://www.youtube.com/watch?v=BQ_P2GSU5K0",
+          "thumbnailUrl": "https://img.youtube.com/vi/BQ_P2GSU5K0/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6399,
+          "duration": "1:46:39"
+        },
+        {
+          "videoId": "JMyI3Yc9v7U",
+          "title": "Calculus I Course--Class 38: Differential Equations",
+          "videoUrl": "https://www.youtube.com/watch?v=JMyI3Yc9v7U",
+          "thumbnailUrl": "https://img.youtube.com/vi/JMyI3Yc9v7U/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5277,
+          "duration": "1:27:57"
+        },
+        {
+          "videoId": "p0N3m8ltwD4",
+          "title": "Calculus I Course--Class 39: Differential Equations (Part II)",
+          "videoUrl": "https://www.youtube.com/watch?v=p0N3m8ltwD4",
+          "thumbnailUrl": "https://img.youtube.com/vi/p0N3m8ltwD4/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6302,
+          "duration": "1:45:02"
+        },
+        {
+          "videoId": "Uz7wDCM4ScU",
+          "title": "Calculus I Course--Class 40: More Limits at Infinity",
+          "videoUrl": "https://www.youtube.com/watch?v=Uz7wDCM4ScU",
+          "thumbnailUrl": "https://img.youtube.com/vi/Uz7wDCM4ScU/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5155,
+          "duration": "1:25:55"
+        },
+        {
+          "videoId": "UZEhRb_dVUU",
+          "title": "Calculus I Course--Class 41: The Squeeze Theorem",
+          "videoUrl": "https://www.youtube.com/watch?v=UZEhRb_dVUU",
+          "thumbnailUrl": "https://img.youtube.com/vi/UZEhRb_dVUU/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 4784,
+          "duration": "1:19:44"
+        },
+        {
+          "videoId": "iEWGltZN3eg",
+          "title": "Calculus I Course--Class 42: Using Tables with Calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=iEWGltZN3eg",
+          "thumbnailUrl": "https://img.youtube.com/vi/iEWGltZN3eg/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6375,
+          "duration": "1:46:15"
+        },
+        {
+          "videoId": "8Rp6zSjYgmQ",
+          "title": "Calculus I Course--Class 43: L'Hopital's Rule",
+          "videoUrl": "https://www.youtube.com/watch?v=8Rp6zSjYgmQ",
+          "thumbnailUrl": "https://img.youtube.com/vi/8Rp6zSjYgmQ/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6206,
+          "duration": "1:43:26"
+        },
+        {
+          "videoId": "fBdNMel-4Fw",
+          "title": "Calculus I Course-Class 44: L'Hopital's Rule (cont.) and an Alternative Definition of the Derivative",
+          "videoUrl": "https://www.youtube.com/watch?v=fBdNMel-4Fw",
+          "thumbnailUrl": "https://img.youtube.com/vi/fBdNMel-4Fw/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6662,
+          "duration": "1:51:02"
+        },
+        {
+          "videoId": "kq6oDxF2itU",
+          "title": "Calculus I Course--Class 45: Continuity of Piecewise Functions",
+          "videoUrl": "https://www.youtube.com/watch?v=kq6oDxF2itU",
+          "thumbnailUrl": "https://img.youtube.com/vi/kq6oDxF2itU/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6470,
+          "duration": "1:47:50"
+        },
+        {
+          "videoId": "RYy6YZqqe8Q",
+          "title": "Calculus I Course--Class 46: Differentiability of Piecewise Functions",
+          "videoUrl": "https://www.youtube.com/watch?v=RYy6YZqqe8Q",
+          "thumbnailUrl": "https://img.youtube.com/vi/RYy6YZqqe8Q/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5078,
+          "duration": "1:24:38"
+        },
+        {
+          "videoId": "HKxI2kGzx14",
+          "title": "Calculus I Course--Class 47: Derivatives of Inverse Functions and Review",
+          "videoUrl": "https://www.youtube.com/watch?v=HKxI2kGzx14",
+          "thumbnailUrl": "https://img.youtube.com/vi/HKxI2kGzx14/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5220,
+          "duration": "1:27:00"
+        },
+        {
+          "videoId": "ijwdkCHZwk8",
+          "title": "Calculus I Course--Class 48: Linear Approximation, the Midpoint Rule, and the Trapezoid Rule",
+          "videoUrl": "https://www.youtube.com/watch?v=ijwdkCHZwk8",
+          "thumbnailUrl": "https://img.youtube.com/vi/ijwdkCHZwk8/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6862,
+          "duration": "1:54:22"
+        },
+        {
+          "videoId": "YNfifZqihzo",
+          "title": "Calculus I Course--Class 49: Other Important Theorems",
+          "videoUrl": "https://www.youtube.com/watch?v=YNfifZqihzo",
+          "thumbnailUrl": "https://img.youtube.com/vi/YNfifZqihzo/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6361,
+          "duration": "1:46:01"
+        },
+        {
+          "videoId": "ef4I3AxZSiM",
+          "title": "Calculus I Course--Class 50: The Net Change Theorem & Part 1 of the Fundamental Theorem of Calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=ef4I3AxZSiM",
+          "thumbnailUrl": "https://img.youtube.com/vi/ef4I3AxZSiM/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5882,
+          "duration": "1:38:02"
+        },
+        {
+          "videoId": "bA1747MBAUc",
+          "title": "Calculus I Course--Class 51: Position, Velocity, and Acceleration in One Dimension",
+          "videoUrl": "https://www.youtube.com/watch?v=bA1747MBAUc",
+          "thumbnailUrl": "https://img.youtube.com/vi/bA1747MBAUc/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5155,
+          "duration": "1:25:55"
+        },
+        {
+          "videoId": "3DHr-lqlgS8",
+          "title": "Calculus I Course: Class 52--Position, Velocity, and Acceleration in One Dimension (Part II)",
+          "videoUrl": "https://www.youtube.com/watch?v=3DHr-lqlgS8",
+          "thumbnailUrl": "https://img.youtube.com/vi/3DHr-lqlgS8/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6251,
+          "duration": "1:44:11"
+        },
+        {
+          "videoId": "M7P304jF9-E",
+          "title": "Calculus I Course--Class 53: Using Long Division and Completing the Square to Integrate",
+          "videoUrl": "https://www.youtube.com/watch?v=M7P304jF9-E",
+          "thumbnailUrl": "https://img.youtube.com/vi/M7P304jF9-E/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6309,
+          "duration": "1:45:09"
+        }
+      ]
     }
   ],
   "schedule": [

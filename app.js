@@ -2378,8 +2378,14 @@ document.addEventListener('DOMContentLoaded', () => {
             otherHeader.setAttribute('aria-expanded', 'false');
             const otherItem = otherHeader.closest('.dept-accordion-item');
             if (otherItem) otherItem.classList.remove('expanded');
-            const otherContent = otherHeader.nextElementSibling;
-            if (otherContent) otherContent.style.maxHeight = '0';
+            const otherContent = otherItem ? otherItem.querySelector('.dept-accordion-content') : null;
+            if (otherContent) {
+              if (otherContent.style.maxHeight === 'none') {
+                otherContent.style.maxHeight = otherContent.scrollHeight + 'px';
+                void otherContent.offsetHeight;
+              }
+              otherContent.style.maxHeight = '0';
+            }
           });
 
           // Expand current if it was closed
@@ -2387,7 +2393,7 @@ document.addEventListener('DOMContentLoaded', () => {
             header.setAttribute('aria-expanded', 'true');
             const currentItem = header.closest('.dept-accordion-item');
             if (currentItem) currentItem.classList.add('expanded');
-            const currentContent = header.nextElementSibling;
+            const currentContent = currentItem ? currentItem.querySelector('.dept-accordion-content') : null;
             if (currentContent) {
               currentContent.style.maxHeight = currentContent.scrollHeight + 'px';
             }
