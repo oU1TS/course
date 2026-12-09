@@ -1,82 +1,1499 @@
 {
+  "scheduleConfig": {
+    "startDate": "2026-12-02",
+    "baseWeeks": 5,
+    "semesterEndDate": "2027-03-31",
+    "daysPerWeek": 7,
+    "maxSessionSeconds": 7200,
+    "coupleThresholdSeconds": 2400
+  },
   "playlists": [
     {
       "id": "eoc",
       "name": "Essence of Calculus",
       "author": "3Blue1Brown",
       "tag": "Mathematics",
-      "url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr"
+      "url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr",
+      "videos": [
+        {
+          "videoId": "WUvTyaaNkzM",
+          "title": "The essence of calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=WUvTyaaNkzM",
+          "thumbnailUrl": "https://img.youtube.com/vi/WUvTyaaNkzM/mqdefault.jpg",
+          "description": "What might it feel like to invent calculus?\nHelp fund future projects: https://www.patreon.com/3blue1brown\nAn equally valuable form of support is to share the videos.\nSpecial thanks to these supporters: http://3b1b.co/lessons/essence-of-calculus#thanks\n\nIn this first video of the series, we see how ",
+          "durationSeconds": 1024,
+          "duration": "17:04"
+        },
+        {
+          "videoId": "9vKqVkMQHKk",
+          "title": "The paradox of the derivative | Chapter 2, Essence of calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=9vKqVkMQHKk",
+          "thumbnailUrl": "https://img.youtube.com/vi/9vKqVkMQHKk/mqdefault.jpg",
+          "description": "What is an &quot;instantaneous rate of change&quot; when change happens across time?\nHelp fund future projects: https://www.patreon.com/3blue1brown\nThis video was supported in part by Art of Problem Solving: https://aops.com/3blue1brown\nAn equally valuable form of support is to simply share some of ",
+          "durationSeconds": 1010,
+          "duration": "16:50"
+        },
+        {
+          "videoId": "S0_qX4VJhMQ",
+          "title": "Derivative formulas through geometry | Chapter 3, Essence of calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=S0_qX4VJhMQ",
+          "thumbnailUrl": "https://img.youtube.com/vi/S0_qX4VJhMQ/mqdefault.jpg",
+          "description": "Some common derivative formulas explained with geometric intuition.\nThis video was sponsored by Brilliant: https://brilliant.org/3b1b\nHelp fund future projects: https://www.patreon.com/3blue1brown\nAn equally valuable form of support is to share the videos.\nSpecial thanks to these supporters: http://",
+          "durationSeconds": 1053,
+          "duration": "17:33"
+        },
+        {
+          "videoId": "YG15m2VwSjA",
+          "title": "Visualizing the chain rule and product rule | Chapter 4, Essence of calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=YG15m2VwSjA",
+          "thumbnailUrl": "https://img.youtube.com/vi/YG15m2VwSjA/mqdefault.jpg",
+          "description": "A visual explanation of what the chain rule and product rule are, and why they are true.\nHelp fund future projects: https://www.patreon.com/3blue1brown\nThis video was sponsored by Brilliant: https://brilliant.org/3b1b\nAn equally valuable form of support is to simply share some of the videos.\nSpecial",
+          "durationSeconds": 956,
+          "duration": "15:56"
+        },
+        {
+          "videoId": "m2MIpDrF7Es",
+          "title": "What's so special about Euler's number e? | Chapter 5, Essence of calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=m2MIpDrF7Es",
+          "thumbnailUrl": "https://img.youtube.com/vi/m2MIpDrF7Es/mqdefault.jpg",
+          "description": "What is e?  And why are exponentials proportional to their own derivatives?\nHelp fund future projects: https://www.patreon.com/3blue1brown\nAn equally valuable form of support is to simply share some of the videos.\nSpecial thanks to these supporters: http://3b1b.co/lessons/eulers-number#thanks\nHome p",
+          "durationSeconds": 830,
+          "duration": "13:50"
+        },
+        {
+          "videoId": "qb40J4N1fa4",
+          "title": "Implicit differentiation, what's going on here? | Chapter 6, Essence of calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=qb40J4N1fa4",
+          "thumbnailUrl": "https://img.youtube.com/vi/qb40J4N1fa4/mqdefault.jpg",
+          "description": "Implicit differentiation can feel strange, but thought of the right way it makes a lot of sense.\nHelp fund future projects: https://www.patreon.com/3blue1brown\nAn equally valuable form of support is to simply share some of the videos.\nSpecial thanks to these supporters: http://3b1b.co/lessons/implic",
+          "durationSeconds": 933,
+          "duration": "15:33"
+        },
+        {
+          "videoId": "kfF40MiS7zA",
+          "title": "Limits, L'Hôpital's rule, and epsilon delta definitions | Chapter 7, Essence of calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=kfF40MiS7zA",
+          "thumbnailUrl": "https://img.youtube.com/vi/kfF40MiS7zA/mqdefault.jpg",
+          "description": "Formal derivatives, the epsilon-delta definition, and why L'Hôpital's rule works.\nHelp fund future projects: https://www.patreon.com/3blue1brown\nAn equally valuable form of support is to simply share some of the videos.\nSpecial thanks to these supporters: http://3b1b.co/lessons/limits#thanks\nHome pa",
+          "durationSeconds": 1106,
+          "duration": "18:26"
+        },
+        {
+          "videoId": "rfG8ce4nNh0",
+          "title": "Integration and the fundamental theorem of calculus | Chapter 8, Essence of calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=rfG8ce4nNh0",
+          "thumbnailUrl": "https://img.youtube.com/vi/rfG8ce4nNh0/mqdefault.jpg",
+          "description": "Intuition for integrals, and why they are inverses of derivatives.\nHelp fund future projects: https://www.patreon.com/3blue1brown\nAn equally valuable form of support is to simply share some of the videos.\nSpecial thanks to these supporters: http://3b1b.co/lessons/integration#thanks\nCheck out the Art",
+          "durationSeconds": 1246,
+          "duration": "20:46"
+        },
+        {
+          "videoId": "FnJqaIESC2s",
+          "title": "What does area have to do with slope? | Chapter 9, Essence of calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=FnJqaIESC2s",
+          "thumbnailUrl": "https://img.youtube.com/vi/FnJqaIESC2s/mqdefault.jpg",
+          "description": "One view on why integrals and derivatives are inverses.\nHelp fund future projects: https://www.patreon.com/3blue1brown\nAn equally valuable form of support is to simply share some of the videos.\nSpecial thanks to these supporters: http://3b1b.co/lessons/area-and-slope#thanks\n\nFull series: http://3b1b",
+          "durationSeconds": 759,
+          "duration": "12:39"
+        },
+        {
+          "videoId": "BLkz5LGWihw",
+          "title": "Higher order derivatives | Chapter 10, Essence of calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=BLkz5LGWihw",
+          "thumbnailUrl": "https://img.youtube.com/vi/BLkz5LGWihw/mqdefault.jpg",
+          "description": "A very quick primer on the second derivative, third derivative, etc.\nNext chapter: https://youtu.be/3d6DsjIBzJ4\n\n\nThanks to these viewers for their contributions to translations\nHebrew: Omer Tuchfeld\nItalian: hi-anji\nVietnamese: ngvutuan2811\n\n\n------------------\n\n3blue1brown is a channel about anima",
+          "durationSeconds": 338,
+          "duration": "5:38"
+        },
+        {
+          "videoId": "3d6DsjIBzJ4",
+          "title": "Taylor series | Chapter 11, Essence of calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=3d6DsjIBzJ4",
+          "thumbnailUrl": "https://img.youtube.com/vi/3d6DsjIBzJ4/mqdefault.jpg",
+          "description": "Taylor polynomials are incredibly powerful for approximations and analysis.\nHelp fund future projects: https://www.patreon.com/3blue1brown\nAn equally valuable form of support is to simply share some of the videos.\nSpecial thanks to these supporters: http://3b1b.co/lessons/taylor-series#thanks\nHome p",
+          "durationSeconds": 1339,
+          "duration": "22:19"
+        },
+        {
+          "videoId": "CfW845LNObM",
+          "title": "The other way to visualize derivatives | Chapter 12, Essence of calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=CfW845LNObM",
+          "thumbnailUrl": "https://img.youtube.com/vi/CfW845LNObM/mqdefault.jpg",
+          "description": "A visual for derivatives that generalizes more nicely to topics beyond calculus.\nHelp fund future projects: https://www.patreon.com/3blue1brown\nAn equally valuable form of support is to share the videos.\nSpecial thanks to these supporters: http://3b1b.co/alt-calc-thanks\nAnd by Brilliant: https://bri",
+          "durationSeconds": 866,
+          "duration": "14:26"
+        }
+      ]
     },
     {
       "id": "cs50x",
-      "name": "CS50x",
-      "author": "David J. Malan — Harvard",
+      "name": "CS50x Lectures",
+      "author": "David J. Malan — Harvard (CS50)",
       "tag": "Computer Science",
-      "url": "https://www.youtube.com/playlist?list=PLhQjrBAgIEJks8rHSPGcqwRLsOkU5BQFG"
+      "url": "https://www.youtube.com/playlist?list=PLhQjrBD2T380hlTqAU8HfvVepCcjCqTg6",
+      "videos": [
+        {
+          "videoId": "HJP0a6vKvlo",
+          "title": "CS50x - Introduction",
+          "videoUrl": "https://www.youtube.com/watch?v=HJP0a6vKvlo",
+          "thumbnailUrl": "https://img.youtube.com/vi/HJP0a6vKvlo/mqdefault.jpg",
+          "description": "Assista a esta palestra em português em https://youtu.be/fVTtTKRuiik, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/hKpAHgT9VxM, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art ",
+          "durationSeconds": 103,
+          "duration": "1:43"
+        },
+        {
+          "videoId": "UuIEbpQms8o",
+          "title": "CS50x - Lecture 0 - Scratch",
+          "videoUrl": "https://www.youtube.com/watch?v=UuIEbpQms8o",
+          "thumbnailUrl": "https://img.youtube.com/vi/UuIEbpQms8o/mqdefault.jpg",
+          "description": "Assista a esta palestra em português em https://youtu.be/GHZzYAy4NKA, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/nfYOp3_SyqM, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art ",
+          "durationSeconds": 7253,
+          "duration": "2:00:53"
+        },
+        {
+          "videoId": "SlqjA04_dpk",
+          "title": "CS50x - Lecture 1 - C",
+          "videoUrl": "https://www.youtube.com/watch?v=SlqjA04_dpk",
+          "thumbnailUrl": "https://img.youtube.com/vi/SlqjA04_dpk/mqdefault.jpg",
+          "description": "Assista a esta palestra em português em https://youtu.be/eepzDoovmAw, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/7hxVvUoo-PI, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art ",
+          "durationSeconds": 9018,
+          "duration": "2:30:18"
+        },
+        {
+          "videoId": "h5Gc1n8ZuU8",
+          "title": "CS50x - Lecture 2 - Arrays",
+          "videoUrl": "https://www.youtube.com/watch?v=h5Gc1n8ZuU8",
+          "thumbnailUrl": "https://img.youtube.com/vi/h5Gc1n8ZuU8/mqdefault.jpg",
+          "description": "Assista a esta palestra em português em https://youtu.be/vdCJU-1mB-A, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/G7erq8mRYdk, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art ",
+          "durationSeconds": 8734,
+          "duration": "2:25:34"
+        },
+        {
+          "videoId": "6Svu_ae5ebk",
+          "title": "CS50x - Lecture 3 - Algorithms",
+          "videoUrl": "https://www.youtube.com/watch?v=6Svu_ae5ebk",
+          "thumbnailUrl": "https://img.youtube.com/vi/6Svu_ae5ebk/mqdefault.jpg",
+          "description": "Assista a esta palestra em português em https://youtu.be/1dV61IMUwIc, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/zU0DbilHvYM, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art ",
+          "durationSeconds": 7175,
+          "duration": "1:59:35"
+        },
+        {
+          "videoId": "db0H0U13YsA",
+          "title": "CS50x - Lecture 4 - Memory",
+          "videoUrl": "https://www.youtube.com/watch?v=db0H0U13YsA",
+          "thumbnailUrl": "https://img.youtube.com/vi/db0H0U13YsA/mqdefault.jpg",
+          "description": "Assista a esta palestra em português em https://youtu.be/DweS4KseeDE, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/xRW70LgrEho, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art ",
+          "durationSeconds": 8394,
+          "duration": "2:19:54"
+        },
+        {
+          "videoId": "PmAI76OGE_E",
+          "title": "CS50x - Lecture 5 - Data Structures",
+          "videoUrl": "https://www.youtube.com/watch?v=PmAI76OGE_E",
+          "thumbnailUrl": "https://img.youtube.com/vi/PmAI76OGE_E/mqdefault.jpg",
+          "description": "Assista a esta palestra em português em https://youtu.be/pttqNxchp9k, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/Q0xvQT87ekA, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art ",
+          "durationSeconds": 7430,
+          "duration": "2:03:50"
+        },
+        {
+          "videoId": "Rl0ludWTLxs",
+          "title": "CS50x - Lecture 6 - Python",
+          "videoUrl": "https://www.youtube.com/watch?v=Rl0ludWTLxs",
+          "thumbnailUrl": "https://img.youtube.com/vi/Rl0ludWTLxs/mqdefault.jpg",
+          "description": "Assista a esta palestra em português em https://youtu.be/iIG8j9kWlIY, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/N3zVFYQu3bU, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art ",
+          "durationSeconds": 8971,
+          "duration": "2:29:31"
+        },
+        {
+          "videoId": "oqRU2So6Z2Y",
+          "title": "CS50x - Lecture 7 - SQL",
+          "videoUrl": "https://www.youtube.com/watch?v=oqRU2So6Z2Y",
+          "thumbnailUrl": "https://img.youtube.com/vi/oqRU2So6Z2Y/mqdefault.jpg",
+          "description": "Assista a esta palestra em português em https://youtu.be/Samqz7iHwPM, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/VnfMRaZUSrc, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art ",
+          "durationSeconds": 8133,
+          "duration": "2:15:33"
+        },
+        {
+          "videoId": "-9bo8HlSxwQ",
+          "title": "CS50x - Artificial Intelligence",
+          "videoUrl": "https://www.youtube.com/watch?v=-9bo8HlSxwQ",
+          "thumbnailUrl": "https://img.youtube.com/vi/-9bo8HlSxwQ/mqdefault.jpg",
+          "description": "Assista a esta palestra em português em https://youtu.be/YFzkVvjiPmM, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/MTSE0ZOpyDc, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art ",
+          "durationSeconds": 2868,
+          "duration": "47:48"
+        },
+        {
+          "videoId": "yYst7puZXjw",
+          "title": "CS50x - Lecture 8 - HTML, CSS, JavaScript",
+          "videoUrl": "https://www.youtube.com/watch?v=yYst7puZXjw",
+          "thumbnailUrl": "https://img.youtube.com/vi/yYst7puZXjw/mqdefault.jpg",
+          "description": "Assista a esta palestra em português em https://youtu.be/i_GmZgveqpw, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/3Ph5G_sfrFM, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art ",
+          "durationSeconds": 8532,
+          "duration": "2:22:12"
+        },
+        {
+          "videoId": "am7POvSZ4GE",
+          "title": "CS50x - Lecture 9 - Flask",
+          "videoUrl": "https://www.youtube.com/watch?v=am7POvSZ4GE",
+          "thumbnailUrl": "https://img.youtube.com/vi/am7POvSZ4GE/mqdefault.jpg",
+          "description": "Assista a esta palestra em português em https://youtu.be/Uddye35TNp4, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/7Yd_xMuzPHE, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art ",
+          "durationSeconds": 8796,
+          "duration": "2:26:36"
+        },
+        {
+          "videoId": "ApQTgFkf8TU",
+          "title": "CS50x - Lecture 10 - The End",
+          "videoUrl": "https://www.youtube.com/watch?v=ApQTgFkf8TU",
+          "thumbnailUrl": "https://img.youtube.com/vi/ApQTgFkf8TU/mqdefault.jpg",
+          "description": "Assista a esta palestra em português em https://youtu.be/sQBEFAwdvxc, graças ao lingopal.ai.\nMira esta conferencia en español en https://youtu.be/0IjFxHxs88c, gracias a lingopal.ai.\n\n***\n\nThis is CS50, Harvard University's introduction to the intellectual enterprises of computer science and the art ",
+          "durationSeconds": 3125,
+          "duration": "52:05"
+        }
+      ]
     },
     {
       "id": "missing-semester",
       "name": "Missing Semester of Your CS Education",
       "author": "MIT CSAIL",
       "tag": "Developer Tools",
-      "url": "https://www.youtube.com/playlist?list=PLyzOVJj3bHQuloKGG59rS43e29ro7I57J"
+      "url": "https://www.youtube.com/playlist?list=PLyzOVJj3bHQuloKGG59rS43e29ro7I57J",
+      "videos": [
+        {
+          "videoId": "Z56Jmr9Z34Q",
+          "title": "Lecture 1: Course Overview + The Shell (2020)",
+          "videoUrl": "https://www.youtube.com/watch?v=Z56Jmr9Z34Q",
+          "thumbnailUrl": "https://img.youtube.com/vi/Z56Jmr9Z34Q/mqdefault.jpg",
+          "description": "You can find the lecture notes and exercises for this lecture at https://missing.csail.mit.edu/2020/course-shell/\n\nHelp us caption &amp; translate this video!\n\nhttps://amara.org/v/C1Efe/",
+          "durationSeconds": 2896,
+          "duration": "48:16"
+        },
+        {
+          "videoId": "kgII-YWo3Zw",
+          "title": "Lecture 2: Shell Tools and Scripting (2020)",
+          "videoUrl": "https://www.youtube.com/watch?v=kgII-YWo3Zw",
+          "thumbnailUrl": "https://img.youtube.com/vi/kgII-YWo3Zw/mqdefault.jpg",
+          "description": "You can find the lecture notes and exercises for this lecture at https://missing.csail.mit.edu/2020/shell-tools/\n\nHelp us caption &amp; translate this video!\n\nhttps://amara.org/v/C1Efd/",
+          "durationSeconds": 2935,
+          "duration": "48:55"
+        },
+        {
+          "videoId": "a6Q8Na575qc",
+          "title": "Lecture 3: Editors (Vim) (2020)",
+          "videoUrl": "https://www.youtube.com/watch?v=a6Q8Na575qc",
+          "thumbnailUrl": "https://img.youtube.com/vi/a6Q8Na575qc/mqdefault.jpg",
+          "description": "You can find the lecture notes and exercises for this lecture at https://missing.csail.mit.edu/2020/editors/\n\nHelp us caption &amp; translate this video!\n\nhttps://amara.org/v/C1Efc/",
+          "durationSeconds": 2906,
+          "duration": "48:26"
+        },
+        {
+          "videoId": "sz_dsktIjt4",
+          "title": "Lecture 4: Data Wrangling (2020)",
+          "videoUrl": "https://www.youtube.com/watch?v=sz_dsktIjt4",
+          "thumbnailUrl": "https://img.youtube.com/vi/sz_dsktIjt4/mqdefault.jpg",
+          "description": "You can find the lecture notes and exercises for this lecture at https://missing.csail.mit.edu/2020/data-wrangling/\n\nHelp us caption &amp; translate this video!\n\nhttps://amara.org/v/C1Efb/",
+          "durationSeconds": 3003,
+          "duration": "50:03"
+        },
+        {
+          "videoId": "e8BO_dYxk5c",
+          "title": "Lecture 5: Command-line Environment (2020)",
+          "videoUrl": "https://www.youtube.com/watch?v=e8BO_dYxk5c",
+          "thumbnailUrl": "https://img.youtube.com/vi/e8BO_dYxk5c/mqdefault.jpg",
+          "description": "You can find the lecture notes and exercises for this lecture at https://missing.csail.mit.edu/2020/command-line/\n\nHelp us caption &amp; translate this video!\n\nhttps://amara.org/v/C1Efa/",
+          "durationSeconds": 3366,
+          "duration": "56:06"
+        },
+        {
+          "videoId": "2sjqTHE0zok",
+          "title": "Lecture 6: Version Control (git) (2020)",
+          "videoUrl": "https://www.youtube.com/watch?v=2sjqTHE0zok",
+          "thumbnailUrl": "https://img.youtube.com/vi/2sjqTHE0zok/mqdefault.jpg",
+          "description": "You can find the lecture notes and exercises for this lecture at https://missing.csail.mit.edu/2020/version-control/\n\nHelp us caption &amp; translate this video!\n\nhttps://amara.org/v/C1Ef9/",
+          "durationSeconds": 5099,
+          "duration": "1:24:59"
+        },
+        {
+          "videoId": "l812pUnKxME",
+          "title": "Lecture 7: Debugging and Profiling (2020)",
+          "videoUrl": "https://www.youtube.com/watch?v=l812pUnKxME",
+          "thumbnailUrl": "https://img.youtube.com/vi/l812pUnKxME/mqdefault.jpg",
+          "description": "You can find the lecture notes and exercises for this lecture at https://missing.csail.mit.edu/2020/debugging-profiling/\n\nHelp us caption &amp; translate this video!\n\nhttps://amara.org/v/C1Ef8/",
+          "durationSeconds": 3253,
+          "duration": "54:13"
+        },
+        {
+          "videoId": "_Ms1Z4xfqv4",
+          "title": "Lecture 8: Metaprogramming (2020)",
+          "videoUrl": "https://www.youtube.com/watch?v=_Ms1Z4xfqv4",
+          "thumbnailUrl": "https://img.youtube.com/vi/_Ms1Z4xfqv4/mqdefault.jpg",
+          "description": "You can find the lecture notes and exercises for this lecture at https://missing.csail.mit.edu/2020/metaprogramming/\n\nHelp us caption &amp; translate this video!\n\nhttps://amara.org/v/C1Ef7/",
+          "durationSeconds": 2992,
+          "duration": "49:52"
+        },
+        {
+          "videoId": "tjwobAmnKTo",
+          "title": "Lecture 9: Security and Cryptography (2020)",
+          "videoUrl": "https://www.youtube.com/watch?v=tjwobAmnKTo",
+          "thumbnailUrl": "https://img.youtube.com/vi/tjwobAmnKTo/mqdefault.jpg",
+          "description": "You can find the lecture notes and exercises for this lecture at https://missing.csail.mit.edu/2020/security/\n\nHelp us caption &amp; translate this video!\n\nhttps://amara.org/v/C1Ef6/",
+          "durationSeconds": 3659,
+          "duration": "1:00:59"
+        },
+        {
+          "videoId": "JZDt-PRq0uo",
+          "title": "Lecture 10: Potpourri (2020)",
+          "videoUrl": "https://www.youtube.com/watch?v=JZDt-PRq0uo",
+          "thumbnailUrl": "https://img.youtube.com/vi/JZDt-PRq0uo/mqdefault.jpg",
+          "description": "You can find the lecture notes and exercises for this lecture at https://missing.csail.mit.edu/2020/potpourri/\n\nHelp us caption &amp; translate this video!\n\nhttps://amara.org/v/C1Ef5/",
+          "durationSeconds": 3474,
+          "duration": "57:54"
+        },
+        {
+          "videoId": "Wz50FvGG6xU",
+          "title": "Lecture 11: Q&A (2020)",
+          "videoUrl": "https://www.youtube.com/watch?v=Wz50FvGG6xU",
+          "thumbnailUrl": "https://img.youtube.com/vi/Wz50FvGG6xU/mqdefault.jpg",
+          "description": "You can find the lecture notes and exercises for this lecture at https://missing.csail.mit.edu/2020/qa/\n\nHelp us caption &amp; translate this video!\n\nhttps://amara.org/v/C1Ef4/",
+          "durationSeconds": 3232,
+          "duration": "53:52"
+        }
+      ]
     },
     {
       "id": "binary-exploitation",
       "name": "Binary Exploitation / Pwn",
       "author": "LiveOverflow",
       "tag": "Security",
-      "url": "https://www.youtube.com/playlist?list=PLhixgUqwRTjxglIswKp9mpkfPNfHkzyeN"
+      "url": "https://www.youtube.com/playlist?list=PLhixgUqwRTjxglIswKp9mpkfPNfHkzyeN",
+      "videos": [
+        {
+          "videoId": "iyAyN3GFM7A",
+          "title": "LiveOverflow Channel Introduction and Backstory - bin 0x00",
+          "videoUrl": "https://www.youtube.com/watch?v=iyAyN3GFM7A",
+          "thumbnailUrl": "https://img.youtube.com/vi/iyAyN3GFM7A/mqdefault.jpg",
+          "description": "A little bit of background why I created this channel and what you can expect.\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nJoin the Hextree Discord: https://discord.gg/xgQpCQCpvy\n\nCHAPTERS\n00:00 - What You Can Expect From LiveOverflow\n00:25 - Why I Wanted to Learn Hackin",
+          "durationSeconds": 194,
+          "duration": "3:14"
+        },
+        {
+          "videoId": "navuBR4aJSs",
+          "title": "Introduction to Linux - Installation and the Terminal - bin 0x01",
+          "videoUrl": "https://www.youtube.com/watch?v=navuBR4aJSs",
+          "thumbnailUrl": "https://img.youtube.com/vi/navuBR4aJSs/mqdefault.jpg",
+          "description": "Installing Ubuntu Linux in a VM and introduction to the command-line.\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nWatch this video and more on Hextree: https://app.hextree.io/courses/yt-system-asm-introduction/linux-crash-course\nJoin the Hextree Discord: https://discord.",
+          "durationSeconds": 739,
+          "duration": "12:19"
+        },
+        {
+          "videoId": "JGoUaCmMNpE",
+          "title": "Writing a simple Program in C",
+          "videoUrl": "https://www.youtube.com/watch?v=JGoUaCmMNpE",
+          "thumbnailUrl": "https://img.youtube.com/vi/JGoUaCmMNpE/mqdefault.jpg",
+          "description": "A fast introduction into programming with C.\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nWatch this video and more on Hextree: https://app.hextree.io/courses/yt-system-asm-introduction/coding-crash-course\nJoin the Hextree Discord: https://discord.gg/xgQpCQCpvy\n\nCHAPTERS\n",
+          "durationSeconds": 746,
+          "duration": "12:26"
+        },
+        {
+          "videoId": "ajy1PHWYeyQ",
+          "title": "Writing a simple Program in Python - bin 0x03",
+          "videoUrl": "https://www.youtube.com/watch?v=ajy1PHWYeyQ",
+          "thumbnailUrl": "https://img.youtube.com/vi/ajy1PHWYeyQ/mqdefault.jpg",
+          "description": "Just a super quick introduction into python programming.\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nWatch this video and more on Hextree: https://app.hextree.io/courses/yt-system-asm-introduction/coding-crash-course\nJoin the Hextree Discord: https://discord.gg/xgQpCQCpv",
+          "durationSeconds": 587,
+          "duration": "9:47"
+        },
+        {
+          "videoId": "6jSKldt7Eqs",
+          "title": "How a CPU works and Introduction to Assembler - bin 0x04",
+          "videoUrl": "https://www.youtube.com/watch?v=6jSKldt7Eqs",
+          "thumbnailUrl": "https://img.youtube.com/vi/6jSKldt7Eqs/mqdefault.jpg",
+          "description": "How a CPU works. An introduction to reading assembler instructions.\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nWatch this video and more on Hextree: https://app.hextree.io/courses/yt-system-asm-introduction/how-computers-work\nJoin the Hextree Discord: https://discord.gg",
+          "durationSeconds": 712,
+          "duration": "11:52"
+        },
+        {
+          "videoId": "VroEiMOJPm8",
+          "title": "Reversing and Cracking first simple Program - bin 0x05",
+          "videoUrl": "https://www.youtube.com/watch?v=VroEiMOJPm8",
+          "thumbnailUrl": "https://img.youtube.com/vi/VroEiMOJPm8/mqdefault.jpg",
+          "description": "A very simple reversing challenge for Linux\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nWatch this video and more on Hextree: https://app.hextree.io/courses/yt-reverse-engineering-x86/reversing-linux-tools\nJoin the Hextree Discord: https://discord.gg/xgQpCQCpvy\n\nGitHub: ",
+          "durationSeconds": 543,
+          "duration": "9:03"
+        },
+        {
+          "videoId": "3NTXFUxcKPc",
+          "title": "Simple Tools and Techniques for Reversing a binary - bin 0x06",
+          "videoUrl": "https://www.youtube.com/watch?v=3NTXFUxcKPc",
+          "thumbnailUrl": "https://img.youtube.com/vi/3NTXFUxcKPc/mqdefault.jpg",
+          "description": "Exploring and comparing some common tools and techniques for reversing binaries.\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nWatch this video and more on Hextree: https://app.hextree.io/courses/yt-reverse-engineering-x86/reversing-linux-tools\nJoin the Hextree Discord: ht",
+          "durationSeconds": 729,
+          "duration": "12:09"
+        },
+        {
+          "videoId": "qS4VWL5R_OM",
+          "title": "Uncrackable Programs? Key validation with Algorithm and creating a Keygen - Part 1/2 - bin 0x07",
+          "videoUrl": "https://www.youtube.com/watch?v=qS4VWL5R_OM",
+          "thumbnailUrl": "https://img.youtube.com/vi/qS4VWL5R_OM/mqdefault.jpg",
+          "description": "InfoSec clickbait title by BuzzSec! Key validation with Algorithm and creating a Keygen - Part 1/2\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nWatch this video and more on Hextree: https://app.hextree.io/courses/yt-reverse-engineering-x86/reversing-linux-tools\nJoin the H",
+          "durationSeconds": 795,
+          "duration": "13:15"
+        },
+        {
+          "videoId": "OZvc-c1OLnM",
+          "title": "Uncrackable Program? Finding a Parser Differential in loading ELF - Part 2/2 - bin 0x08",
+          "videoUrl": "https://www.youtube.com/watch?v=OZvc-c1OLnM",
+          "thumbnailUrl": "https://img.youtube.com/vi/OZvc-c1OLnM/mqdefault.jpg",
+          "description": "Can programs be uncrackable? Let's try to find some anti-debugging tricks.\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nWatch this video and more on Hextree: https://app.hextree.io/courses/yt-reverse-engineering-x86/reversing-linux-tools\nJoin the Hextree Discord: https://",
+          "durationSeconds": 483,
+          "duration": "8:03"
+        },
+        {
+          "videoId": "fLS99zJDHOc",
+          "title": "Syscalls, Kernel vs. User Mode and Linux Kernel Source Code - bin 0x09",
+          "videoUrl": "https://www.youtube.com/watch?v=fLS99zJDHOc",
+          "thumbnailUrl": "https://img.youtube.com/vi/fLS99zJDHOc/mqdefault.jpg",
+          "description": "We will have a look at what syscalls are and what they have to do with kernel mode and user mode. We do this by exploring a kernel function and tracing it down to the assembly level.\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nWatch this video and more on Hextree: https:",
+          "durationSeconds": 804,
+          "duration": "13:24"
+        },
+        {
+          "videoId": "mT1V7IL2FHY",
+          "title": "The deal with numbers: hexadecimal, binary and decimals - bin 0x0A",
+          "videoUrl": "https://www.youtube.com/watch?v=mT1V7IL2FHY",
+          "thumbnailUrl": "https://img.youtube.com/vi/mT1V7IL2FHY/mqdefault.jpg",
+          "description": "Why hexadecimal is cool and how we can convert between number systems\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nWatch this video and more on Hextree: https://app.hextree.io/courses/yt-system-asm-introduction/coding-crash-course\nJoin the Hextree Discord: https://discord",
+          "durationSeconds": 506,
+          "duration": "8:26"
+        },
+        {
+          "videoId": "Y-4WHf0of6Y",
+          "title": "Smashing the Stack for Fun and Profit - setuid, ssh and exploit.education - bin 0x0B",
+          "videoUrl": "https://www.youtube.com/watch?v=Y-4WHf0of6Y",
+          "thumbnailUrl": "https://img.youtube.com/vi/Y-4WHf0of6Y/mqdefault.jpg",
+          "description": "This video introduces https://exploit.education, how to connect to the VM with ssh and explains what setuid binaries are.\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nJoin the Hextree Discord: https://discord.gg/xgQpCQCpvy\n\nPhrack: http://phrack.org/issues/49/14.html\nInte",
+          "durationSeconds": 580,
+          "duration": "9:40"
+        },
+        {
+          "videoId": "T03idxny9jE",
+          "title": "First Stack Buffer Overflow to modify Variable - bin 0x0C",
+          "videoUrl": "https://www.youtube.com/watch?v=T03idxny9jE",
+          "thumbnailUrl": "https://img.youtube.com/vi/T03idxny9jE/mqdefault.jpg",
+          "description": "We will write our first Buffer Overflow for the stack0 level of exploit-exercises.com.\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nWatch this video and more on Hextree: https://app.hextree.io/courses/yt-basic-buffer-overflows/32bit-buffer-overflow\nJoin the Hextree Discor",
+          "durationSeconds": 681,
+          "duration": "11:21"
+        },
+        {
+          "videoId": "8QzOC8HfOqU",
+          "title": "Buffer Overflows can Redirect Program Execution - bin 0x0D",
+          "videoUrl": "https://www.youtube.com/watch?v=8QzOC8HfOqU",
+          "thumbnailUrl": "https://img.youtube.com/vi/8QzOC8HfOqU/mqdefault.jpg",
+          "description": "This video shows you how to take over control of a program with a buffer overflow\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nWatch this video and more on Hextree: https://app.hextree.io/courses/yt-basic-buffer-overflows/32bit-buffer-overflow\nJoin the Hextree Discord: ht",
+          "durationSeconds": 442,
+          "duration": "7:22"
+        },
+        {
+          "videoId": "HSlhY4Uy8SA",
+          "title": "First Exploit! Buffer Overflow with Shellcode - bin 0x0E",
+          "videoUrl": "https://www.youtube.com/watch?v=HSlhY4Uy8SA",
+          "thumbnailUrl": "https://img.youtube.com/vi/HSlhY4Uy8SA/mqdefault.jpg",
+          "description": "We write our first real exploit to get root access. Solving stack5 from exploit-exercises.com with a simple Buffer Overflow and shellcode.\n\nLEARN ON HEXTREE (ad)\nLearn hacking on Hextree: https://www.hextree.io/\nWatch this video and more on Hextree: https://app.hextree.io/courses/yt-basic-buffer-ove",
+          "durationSeconds": 743,
+          "duration": "12:23"
+        }
+      ]
+    },
+    {
+      "id": "how-to-do-well-in-college",
+      "name": "How to Do Well in College",
+      "author": "Jeffrey Kaplan",
+      "tag": "Study Skills",
+      "url": "https://www.youtube.com/playlist?list=PL7YPshZMeLIa2KksLNqmWx_SANbSjaUbU",
+      "videos": [
+        {
+          "videoId": "dcjxdcPHwoM",
+          "title": "Student Loans are Great, But Only if Used Correctly",
+          "videoUrl": "https://www.youtube.com/watch?v=dcjxdcPHwoM",
+          "thumbnailUrl": "https://img.youtube.com/vi/dcjxdcPHwoM/mqdefault.jpg",
+          "description": "This is the first lecture in a series of lectures that I am tentatively calling &quot;How to Do Well in College.&quot; This first lecture focuses on how student loans work and how they constitute a smart risk, wherein students are betting on themselves. The result is that it is incredibly important ",
+          "durationSeconds": 1420,
+          "duration": "23:40"
+        },
+        {
+          "videoId": "UY17uW7Kmqc",
+          "title": "To Do Well In College: Don't Work Hard, Work Efficiently",
+          "videoUrl": "https://www.youtube.com/watch?v=UY17uW7Kmqc",
+          "thumbnailUrl": "https://img.youtube.com/vi/UY17uW7Kmqc/mqdefault.jpg",
+          "description": "This is the third in a series of lectures that I am tentatively calling &quot;How to Do Well in College.&quot; This video introduces the central thesis of all of the upcoming videos that present tactics for college success--for getting good grades in undergraduate college courses. That central theme",
+          "durationSeconds": 938,
+          "duration": "15:38"
+        },
+        {
+          "videoId": "fvvX8LgNJJs",
+          "title": "How to Make College Courses Easy and How *Not* to Practice \"Self-Care\"",
+          "videoUrl": "https://www.youtube.com/watch?v=fvvX8LgNJJs",
+          "thumbnailUrl": "https://img.youtube.com/vi/fvvX8LgNJJs/mqdefault.jpg",
+          "description": "This is the fourth in a series of videos intended for first-year college students, tentatively titled &quot;How to Do Well in College.&quot; This video explains that the common question &quot;Is this course easy or hard?&quot; is misplaced. Really, what determines whether a college course is hard or",
+          "durationSeconds": 992,
+          "duration": "16:32"
+        },
+        {
+          "videoId": "vLgV5BvjpPI",
+          "title": "Secret to College Success #4: Actually Learn",
+          "videoUrl": "https://www.youtube.com/watch?v=vLgV5BvjpPI",
+          "thumbnailUrl": "https://img.youtube.com/vi/vLgV5BvjpPI/mqdefault.jpg",
+          "description": "This is the fourth in a series of lectures that I am tentatively calling &quot;How to Do Well in College.&quot; In this lecture video I explain the purpose of intermediate assignments (which were not graded for me at Oxford and Cambridge), such as homework, problem sets, quizzes, and essays. Their p",
+          "durationSeconds": 583,
+          "duration": "9:43"
+        },
+        {
+          "videoId": "mQ_Xmc_Urxw",
+          "title": "How to Read a College Syllabus - And Strategize for How to Best Approach the Course",
+          "videoUrl": "https://www.youtube.com/watch?v=mQ_Xmc_Urxw",
+          "thumbnailUrl": "https://img.youtube.com/vi/mQ_Xmc_Urxw/mqdefault.jpg",
+          "description": "I am writing a book! If you to know when it is ready (and maybe win a free copy), submit your email on my website: https://www.jeffreykaplan.org/ \nI won’t spam you or share your email address with anyone.\n\nThis is the 6th video in a series of 17 videos on How to Do Well in College. This video walks ",
+          "durationSeconds": 810,
+          "duration": "13:30"
+        },
+        {
+          "videoId": "qo8Ok3Me_sE",
+          "title": "Keeping a Calendar in College",
+          "videoUrl": "https://www.youtube.com/watch?v=qo8Ok3Me_sE",
+          "thumbnailUrl": "https://img.youtube.com/vi/qo8Ok3Me_sE/mqdefault.jpg",
+          "description": "I am writing a book! If you to know when it is ready (and maybe win a free copy), submit your email on my website: https://www.jeffreykaplan.org/ \nI won’t spam you or share your email address with anyone.\n\nThis is the seventh in a series of 17 video lectures, tentatively titled &quot;How to do Well ",
+          "durationSeconds": 400,
+          "duration": "6:40"
+        },
+        {
+          "videoId": "i2EEnJedcYU",
+          "title": "Lecture #7 - My Method for Defeating Procrastination",
+          "videoUrl": "https://www.youtube.com/watch?v=i2EEnJedcYU",
+          "thumbnailUrl": "https://img.youtube.com/vi/i2EEnJedcYU/mqdefault.jpg",
+          "description": "I am writing a book! If you want to know when it is ready (and maybe win a free copy), submit your email on my website: https://www.jeffreykaplan.org/ \nI won’t spam you or share your email address with anyone.\n\nThis video lecture is the 7th in a series of lectures for first-year college students, te",
+          "durationSeconds": 1152,
+          "duration": "19:12"
+        },
+        {
+          "videoId": "BykXwKFlUDg",
+          "title": "How much of the reading do you have to do in college courses?",
+          "videoUrl": "https://www.youtube.com/watch?v=BykXwKFlUDg",
+          "thumbnailUrl": "https://img.youtube.com/vi/BykXwKFlUDg/mqdefault.jpg",
+          "description": "I am writing a book! If you to know when it is ready (and maybe win a free copy), submit your email on my website: https://www.jeffreykaplan.org/ \nI won’t spam you or share your email address with anyone.\n\nThis is another lecture that is part of a series on 'How to Do Well in College.' This series i",
+          "durationSeconds": 1216,
+          "duration": "20:16"
+        },
+        {
+          "videoId": "uiNB-6SuqVA",
+          "title": "Lecture #9: How to Read so that you *Retain* Information",
+          "videoUrl": "https://www.youtube.com/watch?v=uiNB-6SuqVA",
+          "thumbnailUrl": "https://img.youtube.com/vi/uiNB-6SuqVA/mqdefault.jpg",
+          "description": "I am writing a book! If you want to know when it is ready (and maybe win a free copy), submit your email on my website: https://www.jeffreykaplan.org/ \nI won’t spam you or share your email address with anyone.\n\nThis is the ninth in a series of lectures, intended for first-year college students, tent",
+          "durationSeconds": 1400,
+          "duration": "23:20"
+        },
+        {
+          "videoId": "oBUhdwTt7ow",
+          "title": "Lecture #10: How to Memorize Anything - EFFICIENTLY",
+          "videoUrl": "https://www.youtube.com/watch?v=oBUhdwTt7ow",
+          "thumbnailUrl": "https://img.youtube.com/vi/oBUhdwTt7ow/mqdefault.jpg",
+          "description": "I am writing a book! If you want to know when it is ready (and maybe win a free copy), submit your email on my website: https://www.jeffreykaplan.org/ \nI won’t spam you or share your email address with anyone.\n\nThis is the tenth lecture in a series of lectures, intended for first-year college and un",
+          "durationSeconds": 583,
+          "duration": "9:43"
+        },
+        {
+          "videoId": "ATmJb3bH2E0",
+          "title": "Lecture #11:  Taking Notes Effectively - which words should you write down?",
+          "videoUrl": "https://www.youtube.com/watch?v=ATmJb3bH2E0",
+          "thumbnailUrl": "https://img.youtube.com/vi/ATmJb3bH2E0/mqdefault.jpg",
+          "description": "I am writing a book! If you want to know when it is ready (and maybe win a free copy), submit your email on my website: https://www.jeffreykaplan.org/ \nI won’t spam you or share your email address with anyone.\n\nThis is part of a series of lectures, intended for first-year college students, on 'How T",
+          "durationSeconds": 1105,
+          "duration": "18:25"
+        },
+        {
+          "videoId": "hl_EldPa2NM",
+          "title": "Rules for Interacting with College Professors - Office Hours, Email, Letters of Recommendation",
+          "videoUrl": "https://www.youtube.com/watch?v=hl_EldPa2NM",
+          "thumbnailUrl": "https://img.youtube.com/vi/hl_EldPa2NM/mqdefault.jpg",
+          "description": "This is part of a series of lectures, intended for first-year college students, on 'How To Do Well in College&quot; or university! This video covers Rules and Norms for Interacting with college professors. Topics include:\nOffice Hours\nEmail Etiquette\nLetters of Recommendation\nHow to Dress\nWhat Quest",
+          "durationSeconds": 1244,
+          "duration": "20:44"
+        }
+      ]
+    },
+    {
+      "id": "fun-rants-coding",
+      "name": "Fun rants about coding!",
+      "author": "Giraffe Academy",
+      "tag": "Coding Perspectives",
+      "url": "https://www.youtube.com/playlist?list=PLLAZ4kZ9dFpMBw1oqfnNOzXjyNbjR1ODe",
+      "suggestedBy": "Zobayer Hasan (CSE-51)",
+      "videos": [
+        {
+          "videoId": "vMU7hfNmiEo",
+          "title": "Coding SUCKS for Beginners | Let's Rant!",
+          "videoUrl": "https://www.youtube.com/watch?v=vMU7hfNmiEo",
+          "thumbnailUrl": "https://img.youtube.com/vi/vMU7hfNmiEo/mqdefault.jpg",
+          "description": "🦒❤️",
+          "durationSeconds": 1060,
+          "duration": "17:40"
+        },
+        {
+          "videoId": "gyZtxZVPfPI",
+          "title": "Programming Languages DON'T MATTER | Let's Rant!",
+          "videoUrl": "https://www.youtube.com/watch?v=gyZtxZVPfPI",
+          "thumbnailUrl": "https://img.youtube.com/vi/gyZtxZVPfPI/mqdefault.jpg",
+          "description": "🦒❤️",
+          "durationSeconds": 604,
+          "duration": "10:04"
+        },
+        {
+          "videoId": "Y1HXRKDDa_0",
+          "title": "Is JavaScript BAD for Beginners? | Let's Rant",
+          "videoUrl": "https://www.youtube.com/watch?v=Y1HXRKDDa_0",
+          "thumbnailUrl": "https://img.youtube.com/vi/Y1HXRKDDa_0/mqdefault.jpg",
+          "description": "🦒❤️",
+          "durationSeconds": 892,
+          "duration": "14:52"
+        },
+        {
+          "videoId": "HX5C_fyimWQ",
+          "title": "Coding is an ART not a SCIENCE | Let's Rant!",
+          "videoUrl": "https://www.youtube.com/watch?v=HX5C_fyimWQ",
+          "thumbnailUrl": "https://img.youtube.com/vi/HX5C_fyimWQ/mqdefault.jpg",
+          "description": "🦒❤️",
+          "durationSeconds": 692,
+          "duration": "11:32"
+        },
+        {
+          "videoId": "rbIZ7vBqvRE",
+          "title": "Are coders just DATA PLUMBERS | Let's Rant!",
+          "videoUrl": "https://www.youtube.com/watch?v=rbIZ7vBqvRE",
+          "thumbnailUrl": "https://img.youtube.com/vi/rbIZ7vBqvRE/mqdefault.jpg",
+          "description": "🦒❤️",
+          "durationSeconds": 673,
+          "duration": "11:13"
+        }
+      ]
+    },
+    {
+      "id": "programming-languages-one-video",
+      "name": "Programming Languages | In One Video",
+      "author": "Giraffe Academy",
+      "tag": "Crash Courses",
+      "url": "https://www.youtube.com/playlist?list=PLLAZ4kZ9dFpOgGFXroiJH0jsmUt1x-R1_",
+      "suggestedBy": "Zobayer Hasan (CSE-51)",
+      "videos": [
+        {
+          "videoId": "aZZkEdWxBQs",
+          "title": "Python Programming | In One Video",
+          "videoUrl": "https://www.youtube.com/watch?v=aZZkEdWxBQs",
+          "thumbnailUrl": "https://img.youtube.com/vi/aZZkEdWxBQs/mqdefault.jpg",
+          "description": "Overview - 1:32\nSetup - 3:45\nPrinting - 4:07\nVariables &amp; Data Types - 5:37\nCasting - 7:24\nStrings - 8:15\nNumbers - 10:22\nUser Input - 12:56\nLists - 14:08\n2d Lists - 15:47\nList Functions - 16:21\nTuples - 18:03\nFunctions - 18:54\nIf Statements - 20:39\nDictionaries - 22:09\nWhile Loops - 24:05\nFor Lo",
+          "durationSeconds": 2270,
+          "duration": "37:50"
+        },
+        {
+          "videoId": "8wZ2ZD--VTk",
+          "title": "Ruby Programming | In One Video",
+          "videoUrl": "https://www.youtube.com/watch?v=8wZ2ZD--VTk",
+          "thumbnailUrl": "https://img.youtube.com/vi/8wZ2ZD--VTk/mqdefault.jpg",
+          "description": "Overview - 1:32\nSetup - 3:16\nPrinting - 3:43\nVariables &amp; Data Types - 4:18\nCasting - 5:58\nStrings - 7:13\nNumbers - 8:56\nUser Input - 11:28\nArrays - 13:14\n2d Arrays - 15:01\nArray Functions - 15:33\nMethods - 16:58\nIf Statements - 18:08\nSwitch Statements - 19:53\nDictionaries - 20:43\nWhile Loops - 2",
+          "durationSeconds": 2196,
+          "duration": "36:36"
+        },
+        {
+          "videoId": "pWBRjQBWuYA",
+          "title": "PHP Programming | In One Video",
+          "videoUrl": "https://www.youtube.com/watch?v=pWBRjQBWuYA",
+          "thumbnailUrl": "https://img.youtube.com/vi/pWBRjQBWuYA/mqdefault.jpg",
+          "description": "Overview - 1:32\nSetup - 3:09\nPrinting - 4:42\nVariables &amp; Data Types - 5:35\nCasting - 7:48\nStrings - 8:36\nNumbers - 10:33\nGET - 12:42\nPOST - 16:26\nLists - 17:24\n2d Lists - 18:55\nList Functions - 19:32\nAssociative Arrays - 20:50\nFunctions - 21:48\nIf Statements - 22:50\nSwitch Statements - 24:08\nWhi",
+          "durationSeconds": 2309,
+          "duration": "38:29"
+        },
+        {
+          "videoId": "TLlGhogq56Y",
+          "title": "JavaScript Programming | In One Video",
+          "videoUrl": "https://www.youtube.com/watch?v=TLlGhogq56Y",
+          "thumbnailUrl": "https://img.youtube.com/vi/TLlGhogq56Y/mqdefault.jpg",
+          "description": "Overview - 1:32\nSetup - 3:15\nPrinting - 5:33\nVariables &amp; Data Types - 7:12 \nCasting - 8:34\nStrings - 9:18\nNumbers - 11:10\nUser Input - 13:55\nAccessing HTML - 14:57\nArrays - 18:33\n2d Arrays - 20:14\nArray Functions - 21:03\nObjects - 22:38\nFunctions -23:51\nEvent Handlers - 24:47\nIf Statements - 30:",
+          "durationSeconds": 2789,
+          "duration": "46:29"
+        },
+        {
+          "videoId": "kJ0PKUMWnQI",
+          "title": "Java Programming | In One Video",
+          "videoUrl": "https://www.youtube.com/watch?v=kJ0PKUMWnQI",
+          "thumbnailUrl": "https://img.youtube.com/vi/kJ0PKUMWnQI/mqdefault.jpg",
+          "description": "Overview - 1:32 \nSetup - 2:55 \nPrinting - 4:18 \nVariables &amp; Data Types - 4:42 \nCasting - 7:16 \nStrings - 8:27 \nNumbers - 10:14\nUser Input - 12:46\nArrays - 14:40\n2d Arrays - 16:31\nArrayLists - 17:26\nMethods - 18:58\nIf Statements - 20:43 \nSwitch Statements - 22:28\nWhile Loops - 23:24   \nFor Loops ",
+          "durationSeconds": 2453,
+          "duration": "40:53"
+        },
+        {
+          "videoId": "irBHuMTDsNg",
+          "title": "C# Programming | In One Video",
+          "videoUrl": "https://www.youtube.com/watch?v=irBHuMTDsNg",
+          "thumbnailUrl": "https://img.youtube.com/vi/irBHuMTDsNg/mqdefault.jpg",
+          "description": "Overview - 1:32\nSetup - 3:08\nPrinting - 4:03\nVariables &amp; Data Types - 4:29\nCasting - 7:44\nStrings - 8:51\nNumbers - 10:30\nUser Input - 12:52\nArrays - 13:43\n2d Arrays - 15:17\nArray Functions - 16:09\nMethods - 17:33\nIf Statements - 19:24\nSwitch Statements - 21:07\nWhile Loops - 22:15\nFor Loops - 23:",
+          "durationSeconds": 2455,
+          "duration": "40:55"
+        },
+        {
+          "videoId": "raZSmcariyU",
+          "title": "C++ Programming | In One Video",
+          "videoUrl": "https://www.youtube.com/watch?v=raZSmcariyU",
+          "thumbnailUrl": "https://img.youtube.com/vi/raZSmcariyU/mqdefault.jpg",
+          "description": "Overview - 1:32\nSetup - 3:21\nPrinting - 4:17\nVariables &amp; Data Types - 4:56\nCasting - 8:08\nPointers - 8:35\nStrings - 10:19\nNumbers - 12:27\nUser Input - 14:59\nArrays - 16:21\n2d Arrays - 17:55\nVectors - 19:15\nFunctions - 21:18\nIf Statements - 22:53\nSwitch Statements - 24:59\nWhile Loops - 26:00\nFor ",
+          "durationSeconds": 2426,
+          "duration": "40:26"
+        },
+        {
+          "videoId": "3lQEunpmtRA",
+          "title": "C Programming | In One Video",
+          "videoUrl": "https://www.youtube.com/watch?v=3lQEunpmtRA",
+          "thumbnailUrl": "https://img.youtube.com/vi/3lQEunpmtRA/mqdefault.jpg",
+          "description": "Overview - 1:32\nSetup - 2:49 \nPrinting - 3:29\nVariables &amp; Data Types - 3:56\nCasting - 7:00\nPointers - 7:33\nNumbers - 9:16\nUser Input - 11:37\nArrays - 14:28\n2d Arrays - 16:02\nFunctions - 17:13\nIf Statements - 18:52\nSwitch Statements - 20:32\nWhile Loops - 21:28\nFor Loops - 22:40\nStructs - 23:25\n\nS",
+          "durationSeconds": 1541,
+          "duration": "25:41"
+        }
+      ]
+    },
+    {
+      "id": "c-cpp-fcc",
+      "name": "C / C++",
+      "author": "freeCodeCamp.org",
+      "tag": "Systems Programming",
+      "url": "https://www.youtube.com/playlist?list=PLWKjhJtqVAbmUE5IqyfGYEYjrZBYzaT4m",
+      "suggestedBy": "Zobayer Hasan (CSE-51)",
+      "videos": [
+        {
+          "videoId": "KJgsSFOSQv0",
+          "title": "C Programming Tutorial for Beginners",
+          "videoUrl": "https://www.youtube.com/watch?v=KJgsSFOSQv0",
+          "thumbnailUrl": "https://img.youtube.com/vi/KJgsSFOSQv0/mqdefault.jpg",
+          "description": "This course will give you a full introduction into all of the core concepts in the C programming language.\n\n❤️ Support for this channel comes from our friends at Scrimba – the coding platform that's reinvented interactive learning: https://scrimba.com/freecodecamp\n\n⭐️ Course Contents ⭐️\n⌨️ (0:00:00)",
+          "durationSeconds": 13573,
+          "duration": "3:46:13"
+        },
+        {
+          "videoId": "vLnPwxZdW4Y",
+          "title": "C++ Tutorial for Beginners - Full Course",
+          "videoUrl": "https://www.youtube.com/watch?v=vLnPwxZdW4Y",
+          "thumbnailUrl": "https://img.youtube.com/vi/vLnPwxZdW4Y/mqdefault.jpg",
+          "description": "This course will give you a full introduction into all of the core concepts in C++. \n\n❤️ Support for this channel comes from our friends at Scrimba – the coding platform that's reinvented interactive learning: https://scrimba.com/freecodecamp\n\n⭐️ Contents ⭐\n⌨️ (0:00:00) Introduction\n⌨️ (0:01:38) Win",
+          "durationSeconds": 14478,
+          "duration": "4:01:18"
+        },
+        {
+          "videoId": "wN0x9eZLix4",
+          "title": "Object Oriented Programming (OOP) in C++ Course",
+          "videoUrl": "https://www.youtube.com/watch?v=wN0x9eZLix4",
+          "thumbnailUrl": "https://img.youtube.com/vi/wN0x9eZLix4/mqdefault.jpg",
+          "description": "Object Oriented Programming (OOP) is commonly used when writing code with C++. In this crash course, you will learn what OOP is and how to implement it using C++.\n\nThis course was developed by Saldina Nurak (CodeBeauty). Check out her channel: https://www.youtube.com/c/CodeBeauty\n\n⭐️ Course Contents",
+          "durationSeconds": 5425,
+          "duration": "1:30:25"
+        },
+        {
+          "videoId": "i_Iq4_Kd7Rc",
+          "title": "Learn Modern C++ by Building an Audio Plugin (w/ JUCE Framework) - Full Course",
+          "videoUrl": "https://www.youtube.com/watch?v=i_Iq4_Kd7Rc",
+          "thumbnailUrl": "https://img.youtube.com/vi/i_Iq4_Kd7Rc/mqdefault.jpg",
+          "description": "In this tutorial you will learn modern C++ by building an audio plugin with the JUCE Framework.\n\n✏️ This course was developed by Matkat Music. Check him out on YouTube and Instagram:\n🔗 https://www.youtube.com/matkatmusic\n🔗 https://www.instagram.com/matkatmusic\n\n💻 Code: https://github.com/matkatmu",
+          "durationSeconds": 18227,
+          "duration": "5:03:47"
+        },
+        {
+          "videoId": "45MIykWJ-C4",
+          "title": "OpenGL Course - Create 3D and 2D Graphics With C++",
+          "videoUrl": "https://www.youtube.com/watch?v=45MIykWJ-C4",
+          "thumbnailUrl": "https://img.youtube.com/vi/45MIykWJ-C4/mqdefault.jpg",
+          "description": "Learn how to use OpenGL to create 2D and 3D vector graphics in this course.\n\nCourse by Victor Gordan. Check out his channel: https://www.youtube.com/channel/UC8WizezjQVClpWfdKMwtcmw\n\n💻 Code: https://github.com/VictorGordan/opengl-tutorials\n\nSee top comment for more resources.\n\n⭐️ Contents ⭐️\n\nIntro",
+          "durationSeconds": 6383,
+          "duration": "1:46:23"
+        },
+        {
+          "videoId": "B31LgI4Y4DQ",
+          "title": "Data Structures - Full Course Using C and C++",
+          "videoUrl": "https://www.youtube.com/watch?v=B31LgI4Y4DQ",
+          "thumbnailUrl": "https://img.youtube.com/vi/B31LgI4Y4DQ/mqdefault.jpg",
+          "description": "Learn about data structures in this comprehensive course. We will be implementing these data structures in C or C++.  \n\nYou should have a good understanding of pointers in C. If you need to learn about pointers, watch this course: https://www.youtube.com/watch?v=zuegQmMdy8M\n\n✏️ Course developed by H",
+          "durationSeconds": 35170,
+          "duration": "9:46:10"
+        },
+        {
+          "videoId": "zuegQmMdy8M",
+          "title": "Pointers in C / C++ [Full Course]",
+          "videoUrl": "https://www.youtube.com/watch?v=zuegQmMdy8M",
+          "thumbnailUrl": "https://img.youtube.com/vi/zuegQmMdy8M/mqdefault.jpg",
+          "description": "Pointers in C and C++ are often challenging to understand. In this course, they will be demystified, allowing you to use pointers more effectively in your code. The concepts you learn in this course apply to both C and  C++.\n\n✏️ Course developed by Harsha and Animesh from MyCodeSchool.\n🔗 Read all a",
+          "durationSeconds": 13642,
+          "duration": "3:47:22"
+        },
+        {
+          "videoId": "ix5jPkxsr7M",
+          "title": "C Programming Language - Intro to Computer Science - Harvard's CS50 (2018)",
+          "videoUrl": "https://www.youtube.com/watch?v=ix5jPkxsr7M",
+          "thumbnailUrl": "https://img.youtube.com/vi/ix5jPkxsr7M/mqdefault.jpg",
+          "description": "Learn the the basics of the C programming language.\n\nThis course teaches the foundations of computer science. This video is lecture 1 of Harvard University's CS50 2018 course (part 2 since the lectures start at 0).\n\n🔗Notes: https://cs50.harvard.edu/x/2020/notes/1/\n🔗Problem Set: https://cs50.harvar",
+          "durationSeconds": 7996,
+          "duration": "2:13:16"
+        }
+      ]
+    },
+    {
+      "id": "popular-programming-courses",
+      "name": "Popular Programming Courses",
+      "author": "freeCodeCamp.org",
+      "tag": "Full Courses",
+      "url": "https://www.youtube.com/playlist?list=PLWKjhJtqVAblfum5WiQblKPwIbqYXkDoC",
+      "suggestedBy": "Zobayer Hasan (CSE-51)",
+      "videos": [
+        {
+          "videoId": "8mAITcNt710",
+          "title": "Harvard CS50 – Full Computer Science University Course",
+          "videoUrl": "https://www.youtube.com/watch?v=8mAITcNt710",
+          "thumbnailUrl": "https://img.youtube.com/vi/8mAITcNt710/mqdefault.jpg",
+          "description": "Learn the basics of computer science from Harvard University. This is CS50, an introduction to the intellectual enterprises of computer science and the art of programming.\n\n💻 Slides, source code, and more at https://cs50.harvard.edu/x. \n\n❤️ Support for this channel comes from our friends at Scrimba",
+          "durationSeconds": 89497,
+          "duration": "24:51:37"
+        },
+        {
+          "videoId": "8jLOx1hD3_o",
+          "title": "C++ Programming Course - Beginner to Advanced",
+          "videoUrl": "https://www.youtube.com/watch?v=8jLOx1hD3_o",
+          "thumbnailUrl": "https://img.youtube.com/vi/8jLOx1hD3_o/mqdefault.jpg",
+          "description": "Learn modern C++ 20 programming in this comprehensive course.\n\n💻 Source code: https://github.com/rutura/The-C-20-Masterclass-Source-Code\n\n✏️ Course developed by Daniel Gakwaya. Check out his YouTube channel: https://www.youtube.com/channel/UCUYUFiuJ5XZ3JYtbq5dXRKQ\n🐦 Twitter: https://twitter.com/le",
+          "durationSeconds": 112049,
+          "duration": "31:07:29"
+        },
+        {
+          "videoId": "zJSY8tbf_ys",
+          "title": "Frontend Web Development Bootcamp Course (JavaScript, HTML, CSS)",
+          "videoUrl": "https://www.youtube.com/watch?v=zJSY8tbf_ys",
+          "thumbnailUrl": "https://img.youtube.com/vi/zJSY8tbf_ys/mqdefault.jpg",
+          "description": "Learn JavaScript, HTML, and CSS in this Frontend Web Development course. In this massive course, you will go from no coding experience to having the essential skills of a frontend web developer. You will learn various web development technologies and create a few projects along the way. \n\n✏️ Course ",
+          "durationSeconds": 76482,
+          "duration": "21:14:42"
+        },
+        {
+          "videoId": "WXsD0ZgxjRw",
+          "title": "APIs for Beginners - How to use an API (Full Course / Tutorial)",
+          "videoUrl": "https://www.youtube.com/watch?v=WXsD0ZgxjRw",
+          "thumbnailUrl": "https://img.youtube.com/vi/WXsD0ZgxjRw/mqdefault.jpg",
+          "description": "What is an API? Learn all about APIs (Application Programming Interfaces) in this full tutorial for beginners. You will learn what APIs do, why APIs exist, and the many benefits of APIs. APIs are used all the time in programming and web development so it is important to understand how to use them.\n\n",
+          "durationSeconds": 11226,
+          "duration": "3:07:06"
+        },
+        {
+          "videoId": "i_LwzRVP7bg",
+          "title": "Machine Learning for Everybody – Full Course",
+          "videoUrl": "https://www.youtube.com/watch?v=i_LwzRVP7bg",
+          "thumbnailUrl": "https://img.youtube.com/vi/i_LwzRVP7bg/mqdefault.jpg",
+          "description": "Learn Machine Learning in a way that is accessible to absolute beginners. You will learn the basics of Machine Learning and how to use TensorFlow to implement many different concepts.\n\n✏️ Kylie Ying developed this course. Check out her channel: https://www.youtube.com/c/YCubed\n\n⭐️ Code and Resources",
+          "durationSeconds": 14033,
+          "duration": "3:53:53"
+        },
+        {
+          "videoId": "y2kg3MOk1sY",
+          "title": "Computer & Technology Basics Course for Absolute Beginners",
+          "videoUrl": "https://www.youtube.com/watch?v=y2kg3MOk1sY",
+          "thumbnailUrl": "https://img.youtube.com/vi/y2kg3MOk1sY/mqdefault.jpg",
+          "description": "Learn basic computer and technology skills. This course is for people new to working with computers or people that want to fill in some gaps about their computer knowledge.\n\n✏️ This course was developed by GCF Global. Check out their YouTube channel: https://www.youtube.com/c/GcflearnfreeOrgplus\n🔗 ",
+          "durationSeconds": 3303,
+          "duration": "55:03"
+        },
+        {
+          "videoId": "PkZNo7MFNFg",
+          "title": "Learn JavaScript - Full Course for Beginners",
+          "videoUrl": "https://www.youtube.com/watch?v=PkZNo7MFNFg",
+          "thumbnailUrl": "https://img.youtube.com/vi/PkZNo7MFNFg/mqdefault.jpg",
+          "description": "This complete 134-part JavaScript tutorial for beginners will teach you everything you need to know to get started with the JavaScript programming language.\n\n✏️ Course created by @beau \n\nClick the ⚙️ to change to a dub track in Hindi (Dubbed via Melt Labs - https://www.withmelt.com/)\n\n⭐️Curriculum⭐️",
+          "durationSeconds": 12403,
+          "duration": "3:26:43"
+        },
+        {
+          "videoId": "RBSGKlAvoiM",
+          "title": "Data Structures Easy to Advanced Course - Full Tutorial from a Google Engineer",
+          "videoUrl": "https://www.youtube.com/watch?v=RBSGKlAvoiM",
+          "thumbnailUrl": "https://img.youtube.com/vi/RBSGKlAvoiM/mqdefault.jpg",
+          "description": "Learn and master the most common data structures in this full course from Google engineer William Fiset. This course teaches data structures to beginners using high quality animations to represent the data structures visually.\n\nYou will learn how to code various data structures together with simple ",
+          "durationSeconds": 28997,
+          "duration": "8:03:17"
+        },
+        {
+          "videoId": "rfscVS0vtbw",
+          "title": "Learn Python - Full Course for Beginners [Tutorial]",
+          "videoUrl": "https://www.youtube.com/watch?v=rfscVS0vtbw",
+          "thumbnailUrl": "https://img.youtube.com/vi/rfscVS0vtbw/mqdefault.jpg",
+          "description": "This course will give you a full introduction into all of the core concepts in python. Follow along with the videos and you'll be a python programmer in no time!\n\nClick the ⚙️ to change to a dub track in Spanish, Arabic, or Portuguese, or Hindi. \n(Hindi dubbed via Melt Labs - https://www.withmelt.co",
+          "durationSeconds": 16012,
+          "duration": "4:26:52"
+        },
+        {
+          "videoId": "VPvVD8t02U8",
+          "title": "Flutter Course for Beginners – 37-hour Cross Platform App Development Tutorial",
+          "videoUrl": "https://www.youtube.com/watch?v=VPvVD8t02U8",
+          "thumbnailUrl": "https://img.youtube.com/vi/VPvVD8t02U8/mqdefault.jpg",
+          "description": "Learn how to use Flutter in this complete course for beginners. Flutter is an open-source UI software development kit used to create cross-platform applications for iOS, Android, Windows, Mac, and more. \n\n💻 GitHub repo: https://github.com/vandadnp/mynotes-course\n\n✏️ Course developed by Vandad Nahav",
+          "durationSeconds": 131962,
+          "duration": "36:39:22"
+        },
+        {
+          "videoId": "Rs_rAxEsAvI",
+          "title": "Self-Driving Car with JavaScript Course – Neural Networks and Machine Learning",
+          "videoUrl": "https://www.youtube.com/watch?v=Rs_rAxEsAvI",
+          "thumbnailUrl": "https://img.youtube.com/vi/Rs_rAxEsAvI/mqdefault.jpg",
+          "description": "Learn how to create a neural network using JavaScript with no libraries. In this course you will learn to make a self-driving car simulation by implementing every component step-by-step. You will learn how to implement the car driving mechanics, how to define the environment, how to simulate some se",
+          "durationSeconds": 9160,
+          "duration": "2:32:40"
+        },
+        {
+          "videoId": "nu_pCVPKzTk",
+          "title": "Full Stack Web Development for Beginners (Full Course on HTML, CSS, JavaScript, Node.js, MongoDB)",
+          "videoUrl": "https://www.youtube.com/watch?v=nu_pCVPKzTk",
+          "thumbnailUrl": "https://img.youtube.com/vi/nu_pCVPKzTk/mqdefault.jpg",
+          "description": "Learn full-stack web development in this full course for beginners. First, you will learn the basics of HTML, CSS, and JavaScript. Then, you will learn how to put everything together to create a frontend movie search app. Finally, you will learn how to create a backend API to create movie reviews an",
+          "durationSeconds": 26951,
+          "duration": "7:29:11"
+        },
+        {
+          "videoId": "HXV3zeQKqGY",
+          "title": "SQL Tutorial - Full Database Course for Beginners",
+          "videoUrl": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+          "thumbnailUrl": "https://img.youtube.com/vi/HXV3zeQKqGY/mqdefault.jpg",
+          "description": "In this course, we'll be looking at database management basics and SQL using the MySQL RDBMS. \n\nThe course is designed for beginners to SQL and database management systems, and will introduce common database management topics.\n\nThroughout the course we'll be looking at various topics including schem",
+          "durationSeconds": 15639,
+          "duration": "4:20:39"
+        }
+      ]
+    },
+    {
+      "id": "calculus-i-course",
+      "name": "Calculus I Course",
+      "author": "The College Prep School",
+      "tag": "Mathematics",
+      "url": "https://www.youtube.com/playlist?list=PLm2VEQtiYjhrZz-k1HnnOe0C8TS46WbXm",
+      "suggestedBy": "Prottoy U (NDC-22)",
+      "videos": [
+        {
+          "videoId": "6f_eUMJxEI8",
+          "title": "Calculus I Course --Class 2: Precalculus Review",
+          "videoUrl": "https://www.youtube.com/watch?v=6f_eUMJxEI8",
+          "thumbnailUrl": "https://img.youtube.com/vi/6f_eUMJxEI8/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5160,
+          "duration": "1:26:00"
+        },
+        {
+          "videoId": "-JSD58dOZaY",
+          "title": "Calculus I Course--Class 3: Precalculus Review (Part II)",
+          "videoUrl": "https://www.youtube.com/watch?v=-JSD58dOZaY",
+          "thumbnailUrl": "https://img.youtube.com/vi/-JSD58dOZaY/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5547,
+          "duration": "1:32:27"
+        },
+        {
+          "videoId": "_CGg6Q1FjI0",
+          "title": "Calculus I Course--Class 4: Limits (Part I)",
+          "videoUrl": "https://www.youtube.com/watch?v=_CGg6Q1FjI0",
+          "thumbnailUrl": "https://img.youtube.com/vi/_CGg6Q1FjI0/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6532,
+          "duration": "1:48:52"
+        },
+        {
+          "videoId": "se7DJu8cXi8",
+          "title": "Calculus I Course--Class 5: Limits (Part II)",
+          "videoUrl": "https://www.youtube.com/watch?v=se7DJu8cXi8",
+          "thumbnailUrl": "https://img.youtube.com/vi/se7DJu8cXi8/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5597,
+          "duration": "1:33:17"
+        },
+        {
+          "videoId": "NSoOaspqNTI",
+          "title": "Calculus I Course--Class 6: Limits (Part III)",
+          "videoUrl": "https://www.youtube.com/watch?v=NSoOaspqNTI",
+          "thumbnailUrl": "https://img.youtube.com/vi/NSoOaspqNTI/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 4977,
+          "duration": "1:22:57"
+        },
+        {
+          "videoId": "PzNUXdrK-rs",
+          "title": "Calculus I Course--Class 7: Limits (Part IV)",
+          "videoUrl": "https://www.youtube.com/watch?v=PzNUXdrK-rs",
+          "thumbnailUrl": "https://img.youtube.com/vi/PzNUXdrK-rs/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 4615,
+          "duration": "1:16:55"
+        },
+        {
+          "videoId": "hlwdkD3r2UI",
+          "title": "Calculus I Course--Class 8: The Derivative (An Introduction to Differential Calculus)",
+          "videoUrl": "https://www.youtube.com/watch?v=hlwdkD3r2UI",
+          "thumbnailUrl": "https://img.youtube.com/vi/hlwdkD3r2UI/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5717,
+          "duration": "1:35:17"
+        },
+        {
+          "videoId": "CTjfllh_IyY",
+          "title": "Calculus I Course--Class 9: Formulas for Calculating Derivatives",
+          "videoUrl": "https://www.youtube.com/watch?v=CTjfllh_IyY",
+          "thumbnailUrl": "https://img.youtube.com/vi/CTjfllh_IyY/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5315,
+          "duration": "1:28:35"
+        },
+        {
+          "videoId": "ni929ESUM4M",
+          "title": "Calculus I Course--Class 10: Formulas for Calculating Derivatives (Part II)",
+          "videoUrl": "https://www.youtube.com/watch?v=ni929ESUM4M",
+          "thumbnailUrl": "https://img.youtube.com/vi/ni929ESUM4M/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5491,
+          "duration": "1:31:31"
+        },
+        {
+          "videoId": "m2CxvA_-qic",
+          "title": "Calculus I Course--Class 11: Review for Test I",
+          "videoUrl": "https://www.youtube.com/watch?v=m2CxvA_-qic",
+          "thumbnailUrl": "https://img.youtube.com/vi/m2CxvA_-qic/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 8103,
+          "duration": "2:15:03"
+        },
+        {
+          "videoId": "YByADjIBTpU",
+          "title": "Calculus I Course--Class 12: Test I",
+          "videoUrl": "https://www.youtube.com/watch?v=YByADjIBTpU",
+          "thumbnailUrl": "https://img.youtube.com/vi/YByADjIBTpU/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 752,
+          "duration": "12:32"
+        },
+        {
+          "videoId": "aQp9cCGx9cE",
+          "title": "Calculus I Course--Class 13: The Chain Rule",
+          "videoUrl": "https://www.youtube.com/watch?v=aQp9cCGx9cE",
+          "thumbnailUrl": "https://img.youtube.com/vi/aQp9cCGx9cE/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 4893,
+          "duration": "1:21:33"
+        },
+        {
+          "videoId": "LKdjC_sY2Gk",
+          "title": "Calculus I Course--Class 14: Using the Chain Rule with the Product Rule and the Quotient Rule",
+          "videoUrl": "https://www.youtube.com/watch?v=LKdjC_sY2Gk",
+          "thumbnailUrl": "https://img.youtube.com/vi/LKdjC_sY2Gk/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 4697,
+          "duration": "1:18:17"
+        },
+        {
+          "videoId": "ffO6W81DyRs",
+          "title": "Calculus I Course--Class 15: Derivatives of Exponential or Logarithmic Functions and More Practice",
+          "videoUrl": "https://www.youtube.com/watch?v=ffO6W81DyRs",
+          "thumbnailUrl": "https://img.youtube.com/vi/ffO6W81DyRs/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5524,
+          "duration": "1:32:04"
+        },
+        {
+          "videoId": "yIgaaHFf2Hw",
+          "title": "Calculus I Course--Class 16: Implicit Differentiation",
+          "videoUrl": "https://www.youtube.com/watch?v=yIgaaHFf2Hw",
+          "thumbnailUrl": "https://img.youtube.com/vi/yIgaaHFf2Hw/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 4894,
+          "duration": "1:21:34"
+        },
+        {
+          "videoId": "L85Al5MlxMg",
+          "title": "Calculus I Course--Class 17: Applications of Differential Calculus (Related Rates)",
+          "videoUrl": "https://www.youtube.com/watch?v=L85Al5MlxMg",
+          "thumbnailUrl": "https://img.youtube.com/vi/L85Al5MlxMg/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5459,
+          "duration": "1:30:59"
+        },
+        {
+          "videoId": "7zl_b1Y-t2o",
+          "title": "Calculus I Course--Class 18: Applications of Differential Calculus (Related Rates Part II)",
+          "videoUrl": "https://www.youtube.com/watch?v=7zl_b1Y-t2o",
+          "thumbnailUrl": "https://img.youtube.com/vi/7zl_b1Y-t2o/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5249,
+          "duration": "1:27:29"
+        },
+        {
+          "videoId": "h12sdtP7bmQ",
+          "title": "Calculus I Course--Class 19: Finding the Equation of a Tangent Line",
+          "videoUrl": "https://www.youtube.com/watch?v=h12sdtP7bmQ",
+          "thumbnailUrl": "https://img.youtube.com/vi/h12sdtP7bmQ/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 4539,
+          "duration": "1:15:39"
+        },
+        {
+          "videoId": "4kETDHKDinM",
+          "title": "Calculus I Course--Class 20: Differentiability and Review on Domain and Interval Notation",
+          "videoUrl": "https://www.youtube.com/watch?v=4kETDHKDinM",
+          "thumbnailUrl": "https://img.youtube.com/vi/4kETDHKDinM/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6279,
+          "duration": "1:44:39"
+        },
+        {
+          "videoId": "Mh_dC6dekkQ",
+          "title": "Calculus I Course--Class 21: Applications of Differential Calculus (Maximum and Minimum Values)",
+          "videoUrl": "https://www.youtube.com/watch?v=Mh_dC6dekkQ",
+          "thumbnailUrl": "https://img.youtube.com/vi/Mh_dC6dekkQ/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6605,
+          "duration": "1:50:05"
+        },
+        {
+          "videoId": "jJ7GYRAKRgI",
+          "title": "Calculus I Course--Class 22: The First Derivative Test",
+          "videoUrl": "https://www.youtube.com/watch?v=jJ7GYRAKRgI",
+          "thumbnailUrl": "https://img.youtube.com/vi/jJ7GYRAKRgI/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 4945,
+          "duration": "1:22:25"
+        },
+        {
+          "videoId": "0YiGLSZ5Huw",
+          "title": "Calculus I Course--Class 23: Higher Derivatives, the 2nd Derivative Test, Concavity, Inflection Pts.",
+          "videoUrl": "https://www.youtube.com/watch?v=0YiGLSZ5Huw",
+          "thumbnailUrl": "https://img.youtube.com/vi/0YiGLSZ5Huw/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5989,
+          "duration": "1:39:49"
+        },
+        {
+          "videoId": "WsZZmehrCDI",
+          "title": "Calculus I Course--Class 24: Applications of Differential Calculus (Optimization Problems)",
+          "videoUrl": "https://www.youtube.com/watch?v=WsZZmehrCDI",
+          "thumbnailUrl": "https://img.youtube.com/vi/WsZZmehrCDI/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6280,
+          "duration": "1:44:40"
+        },
+        {
+          "videoId": "-8WN4v7VUqM",
+          "title": "Calculus I Course--Class 25: Applications of Differential Calculus (Optimization Problems-Part II)",
+          "videoUrl": "https://www.youtube.com/watch?v=-8WN4v7VUqM",
+          "thumbnailUrl": "https://img.youtube.com/vi/-8WN4v7VUqM/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5927,
+          "duration": "1:38:47"
+        },
+        {
+          "videoId": "891Idu2At7A",
+          "title": "Calculus I Course--Class 26: Precalculus Review (Part III) and Limits at Infinity",
+          "videoUrl": "https://www.youtube.com/watch?v=891Idu2At7A",
+          "thumbnailUrl": "https://img.youtube.com/vi/891Idu2At7A/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6096,
+          "duration": "1:41:36"
+        },
+        {
+          "videoId": "TxR_F6Uynmo",
+          "title": "Calculus I Course--Class 27: An Introduction to Integral Calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=TxR_F6Uynmo",
+          "thumbnailUrl": "https://img.youtube.com/vi/TxR_F6Uynmo/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 4944,
+          "duration": "1:22:24"
+        },
+        {
+          "videoId": "UFSs6qlr6S4",
+          "title": "Calculus I Course--Class 28: An Introduction to Integral Calculus (Part II)",
+          "videoUrl": "https://www.youtube.com/watch?v=UFSs6qlr6S4",
+          "thumbnailUrl": "https://img.youtube.com/vi/UFSs6qlr6S4/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6436,
+          "duration": "1:47:16"
+        },
+        {
+          "videoId": "LYPkuEsCjmY",
+          "title": "Calculus I Course--Class 29: Antiderivatives and Indefinite Integrals",
+          "videoUrl": "https://www.youtube.com/watch?v=LYPkuEsCjmY",
+          "thumbnailUrl": "https://img.youtube.com/vi/LYPkuEsCjmY/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5267,
+          "duration": "1:27:47"
+        },
+        {
+          "videoId": "2TPiXhKjrss",
+          "title": "Calculus I Course--Class 30: Definite Integrals and the Fundamental Theorem of Calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=2TPiXhKjrss",
+          "thumbnailUrl": "https://img.youtube.com/vi/2TPiXhKjrss/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6704,
+          "duration": "1:51:44"
+        },
+        {
+          "videoId": "FFmTAQ7YcmI",
+          "title": "A Proof of the Fundamental Theorem of Calculus (not a required class)",
+          "videoUrl": "https://www.youtube.com/watch?v=FFmTAQ7YcmI",
+          "thumbnailUrl": "https://img.youtube.com/vi/FFmTAQ7YcmI/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 1742,
+          "duration": "29:02"
+        },
+        {
+          "videoId": "J-BJwp9bKEA",
+          "title": "Calculus I Course--Class 31: Properties of Definite Integrals and the Substitution Rule",
+          "videoUrl": "https://www.youtube.com/watch?v=J-BJwp9bKEA",
+          "thumbnailUrl": "https://img.youtube.com/vi/J-BJwp9bKEA/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6609,
+          "duration": "1:50:09"
+        },
+        {
+          "videoId": "W2ivuAlmbeI",
+          "title": "Calculus I Course--Class 32: The Substitution Rule (Continued)",
+          "videoUrl": "https://www.youtube.com/watch?v=W2ivuAlmbeI",
+          "thumbnailUrl": "https://img.youtube.com/vi/W2ivuAlmbeI/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5290,
+          "duration": "1:28:10"
+        },
+        {
+          "videoId": "CmaYkkyXeU4",
+          "title": "Calculus I Course--Class 33: Calculating the Area Enclosed by Two or More Graphs",
+          "videoUrl": "https://www.youtube.com/watch?v=CmaYkkyXeU4",
+          "thumbnailUrl": "https://img.youtube.com/vi/CmaYkkyXeU4/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 4982,
+          "duration": "1:23:02"
+        },
+        {
+          "videoId": "M6THqOXZIf0",
+          "title": "Calculus I Course--Class 34: Volumes of Solids of Revolution",
+          "videoUrl": "https://www.youtube.com/watch?v=M6THqOXZIf0",
+          "thumbnailUrl": "https://img.youtube.com/vi/M6THqOXZIf0/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5237,
+          "duration": "1:27:17"
+        },
+        {
+          "videoId": "O4FT3Oj4dqk",
+          "title": "Calculus I Course--Class 35: Volumes of Solids of Revolution (Part II)",
+          "videoUrl": "https://www.youtube.com/watch?v=O4FT3Oj4dqk",
+          "thumbnailUrl": "https://img.youtube.com/vi/O4FT3Oj4dqk/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 4878,
+          "duration": "1:21:18"
+        },
+        {
+          "videoId": "Eg2XyT6stJs",
+          "title": "Calculus I Course--Class 36: Volumes of Solids of Revolution (Part III)",
+          "videoUrl": "https://www.youtube.com/watch?v=Eg2XyT6stJs",
+          "thumbnailUrl": "https://img.youtube.com/vi/Eg2XyT6stJs/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5673,
+          "duration": "1:34:33"
+        },
+        {
+          "videoId": "BQ_P2GSU5K0",
+          "title": "Calculus I Course--Class 37: More Volume and Area Problems",
+          "videoUrl": "https://www.youtube.com/watch?v=BQ_P2GSU5K0",
+          "thumbnailUrl": "https://img.youtube.com/vi/BQ_P2GSU5K0/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6399,
+          "duration": "1:46:39"
+        },
+        {
+          "videoId": "JMyI3Yc9v7U",
+          "title": "Calculus I Course--Class 38: Differential Equations",
+          "videoUrl": "https://www.youtube.com/watch?v=JMyI3Yc9v7U",
+          "thumbnailUrl": "https://img.youtube.com/vi/JMyI3Yc9v7U/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5277,
+          "duration": "1:27:57"
+        },
+        {
+          "videoId": "p0N3m8ltwD4",
+          "title": "Calculus I Course--Class 39: Differential Equations (Part II)",
+          "videoUrl": "https://www.youtube.com/watch?v=p0N3m8ltwD4",
+          "thumbnailUrl": "https://img.youtube.com/vi/p0N3m8ltwD4/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6302,
+          "duration": "1:45:02"
+        },
+        {
+          "videoId": "Uz7wDCM4ScU",
+          "title": "Calculus I Course--Class 40: More Limits at Infinity",
+          "videoUrl": "https://www.youtube.com/watch?v=Uz7wDCM4ScU",
+          "thumbnailUrl": "https://img.youtube.com/vi/Uz7wDCM4ScU/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5155,
+          "duration": "1:25:55"
+        },
+        {
+          "videoId": "UZEhRb_dVUU",
+          "title": "Calculus I Course--Class 41: The Squeeze Theorem",
+          "videoUrl": "https://www.youtube.com/watch?v=UZEhRb_dVUU",
+          "thumbnailUrl": "https://img.youtube.com/vi/UZEhRb_dVUU/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 4784,
+          "duration": "1:19:44"
+        },
+        {
+          "videoId": "iEWGltZN3eg",
+          "title": "Calculus I Course--Class 42: Using Tables with Calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=iEWGltZN3eg",
+          "thumbnailUrl": "https://img.youtube.com/vi/iEWGltZN3eg/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6375,
+          "duration": "1:46:15"
+        },
+        {
+          "videoId": "8Rp6zSjYgmQ",
+          "title": "Calculus I Course--Class 43: L'Hopital's Rule",
+          "videoUrl": "https://www.youtube.com/watch?v=8Rp6zSjYgmQ",
+          "thumbnailUrl": "https://img.youtube.com/vi/8Rp6zSjYgmQ/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6206,
+          "duration": "1:43:26"
+        },
+        {
+          "videoId": "fBdNMel-4Fw",
+          "title": "Calculus I Course-Class 44: L'Hopital's Rule (cont.) and an Alternative Definition of the Derivative",
+          "videoUrl": "https://www.youtube.com/watch?v=fBdNMel-4Fw",
+          "thumbnailUrl": "https://img.youtube.com/vi/fBdNMel-4Fw/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6662,
+          "duration": "1:51:02"
+        },
+        {
+          "videoId": "kq6oDxF2itU",
+          "title": "Calculus I Course--Class 45: Continuity of Piecewise Functions",
+          "videoUrl": "https://www.youtube.com/watch?v=kq6oDxF2itU",
+          "thumbnailUrl": "https://img.youtube.com/vi/kq6oDxF2itU/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6470,
+          "duration": "1:47:50"
+        },
+        {
+          "videoId": "RYy6YZqqe8Q",
+          "title": "Calculus I Course--Class 46: Differentiability of Piecewise Functions",
+          "videoUrl": "https://www.youtube.com/watch?v=RYy6YZqqe8Q",
+          "thumbnailUrl": "https://img.youtube.com/vi/RYy6YZqqe8Q/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5078,
+          "duration": "1:24:38"
+        },
+        {
+          "videoId": "HKxI2kGzx14",
+          "title": "Calculus I Course--Class 47: Derivatives of Inverse Functions and Review",
+          "videoUrl": "https://www.youtube.com/watch?v=HKxI2kGzx14",
+          "thumbnailUrl": "https://img.youtube.com/vi/HKxI2kGzx14/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5220,
+          "duration": "1:27:00"
+        },
+        {
+          "videoId": "ijwdkCHZwk8",
+          "title": "Calculus I Course--Class 48: Linear Approximation, the Midpoint Rule, and the Trapezoid Rule",
+          "videoUrl": "https://www.youtube.com/watch?v=ijwdkCHZwk8",
+          "thumbnailUrl": "https://img.youtube.com/vi/ijwdkCHZwk8/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6862,
+          "duration": "1:54:22"
+        },
+        {
+          "videoId": "YNfifZqihzo",
+          "title": "Calculus I Course--Class 49: Other Important Theorems",
+          "videoUrl": "https://www.youtube.com/watch?v=YNfifZqihzo",
+          "thumbnailUrl": "https://img.youtube.com/vi/YNfifZqihzo/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6361,
+          "duration": "1:46:01"
+        },
+        {
+          "videoId": "ef4I3AxZSiM",
+          "title": "Calculus I Course--Class 50: The Net Change Theorem & Part 1 of the Fundamental Theorem of Calculus",
+          "videoUrl": "https://www.youtube.com/watch?v=ef4I3AxZSiM",
+          "thumbnailUrl": "https://img.youtube.com/vi/ef4I3AxZSiM/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5882,
+          "duration": "1:38:02"
+        },
+        {
+          "videoId": "bA1747MBAUc",
+          "title": "Calculus I Course--Class 51: Position, Velocity, and Acceleration in One Dimension",
+          "videoUrl": "https://www.youtube.com/watch?v=bA1747MBAUc",
+          "thumbnailUrl": "https://img.youtube.com/vi/bA1747MBAUc/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 5155,
+          "duration": "1:25:55"
+        },
+        {
+          "videoId": "3DHr-lqlgS8",
+          "title": "Calculus I Course: Class 52--Position, Velocity, and Acceleration in One Dimension (Part II)",
+          "videoUrl": "https://www.youtube.com/watch?v=3DHr-lqlgS8",
+          "thumbnailUrl": "https://img.youtube.com/vi/3DHr-lqlgS8/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6251,
+          "duration": "1:44:11"
+        },
+        {
+          "videoId": "M7P304jF9-E",
+          "title": "Calculus I Course--Class 53: Using Long Division and Completing the Square to Integrate",
+          "videoUrl": "https://www.youtube.com/watch?v=M7P304jF9-E",
+          "thumbnailUrl": "https://img.youtube.com/vi/M7P304jF9-E/mqdefault.jpg",
+          "description": "",
+          "durationSeconds": 6309,
+          "duration": "1:45:09"
+        }
+      ]
     }
   ],
   "schedule": [
     {
       "week": 1,
       "date": "Week of Dec 2, 2026",
-      "status": "upcoming",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-08",
       "playlist": "eoc",
-      "episodeTitle": "Chapter 1: The Essence of Calculus",
-      "episodeNum": "Ep. 1",
-      "duration": "17 min",
-      "videoUrl": "https://www.youtube.com/watch?v=WUvTyaaNkzM",
-      "thumbnailUrl": "https://img.youtube.com/vi/WUvTyaaNkzM/mqdefault.jpg",
-      "description": "A bird's-eye view of calculus — derivatives, integrals, and how they come together as the fundamental theorem of calculus. No prior calculus needed."
+      "title": "Essence of Calculus — Complete Visual Series"
     },
     {
       "week": 2,
       "date": "Week of Dec 9, 2026",
-      "status": "upcoming",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-15",
       "playlist": "cs50x",
-      "episodeTitle": "Lecture 0: Scratch",
-      "episodeNum": "Ep. 1",
-      "duration": "~2 hr",
-      "videoUrl": "https://www.youtube.com/watch?v=jjqgP9dpD1k",
-      "thumbnailUrl": "https://img.youtube.com/vi/jjqgP9dpD1k/mqdefault.jpg",
-      "description": "CS50's legendary opening lecture — algorithmic thinking, Scratch programming, and the magic of representing the world in binary."
+      "title": "CS50x — Core Computer Science Foundations"
     },
     {
       "week": 3,
       "date": "Week of Dec 16, 2026",
-      "status": "upcoming",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-22",
       "playlist": "missing-semester",
-      "episodeTitle": "Lecture 1: Course Overview + The Shell",
-      "episodeNum": "Ep. 1",
-      "duration": "48 min",
-      "videoUrl": "https://www.youtube.com/watch?v=Z56Jmr9Z34Q",
-      "thumbnailUrl": "https://img.youtube.com/vi/Z56Jmr9Z34Q/mqdefault.jpg",
-      "description": "The shell is the most powerful tool a CS student has — and most curricula skip it entirely. MIT's Missing Semester fixes that."
+      "title": "MIT Missing Semester — Developer Tooling"
     },
     {
       "week": 4,
       "date": "Week of Dec 23, 2026",
-      "status": "upcoming",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-29",
       "playlist": "binary-exploitation",
-      "episodeTitle": "Introduction to Binary Exploitation",
-      "episodeNum": "Ep. 1",
-      "duration": "~30 min",
-      "videoUrl": "https://www.youtube.com/watch?v=-I_SP-od_MQ",
-      "thumbnailUrl": "https://img.youtube.com/vi/-I_SP-od_MQ/mqdefault.jpg",
-      "description": "LiveOverflow kicks off one of the best security series on YouTube — covering what binary exploitation is and why it matters for every systems programmer."
+      "title": "Binary Exploitation / Pwn — Fundamentals"
+    },
+    {
+      "week": 5,
+      "date": "Week of Dec 30, 2026",
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-05",
+      "playlist": "how-to-do-well-in-college",
+      "title": "How to Do Well in College — Academic Strategy"
     }
   ]
 }

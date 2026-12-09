@@ -37,6 +37,8 @@ Here is a summary of the main files in this repository:
 | **[json/resource.json](json/resource.json)** | Curated academic resources, toolkits, drive links, and course/lecture mappings. |
 | **[json/obe_data.json](json/obe_data.json)** | Content database for CO/PO outcome mappings, Knowledge Profiles (K-Profile), and sandbox tasks. |
 | **[json/admins.json](json/admins.json)** | Content database for department batchwise student admins and support links. |
+| **[scripts/build-env.js](scripts/build-env.js)** | Build-time script injecting `SUPABASE_URL` and `SUPABASE_ANON_KEY` into `env-config.js` for GitHub Actions and Netlify. |
+| **[doc/db/supabase_setup_guide.md](doc/db/supabase_setup_guide.md)** | Setup guide and SQL schemas (`user_profile_schema.sql`, `course_schema.sql`) for connecting to the oU1TS Central Supabase database. |
 | **[documentation.md](documentation.md)** | Technical reference describing routing flow, lifecycle architecture, and state. |
 | **[explain.md](explain.md)** | Mapping guidelines explaining JSON schemas and corresponding view renderers. |
 

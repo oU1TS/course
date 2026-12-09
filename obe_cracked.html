@@ -35,9 +35,20 @@
         <a href="index.html#watch-party" class="nav-link">Watch Party</a>
         <a href="obe_cracked.html" class="nav-link active">OBE Cracked</a>
         <a href="index.html#resources" class="nav-link">Resources</a>
-        <a href="index.html#about" class="nav-link">About Us</a>
-        <a href="index.html#join" class="nav-link">Join Us</a>
+        <a href="index.html#about" class="nav-link" data-nav-overflow="always">About Us</a>
+        <a href="index.html#join" class="nav-link" data-nav-overflow="always">Join Us</a>
+        <a href="index.html#auth" class="nav-link" id="nav-auth-link" data-nav-priority="keep">Login</a>
       </nav>
+
+      <!-- Desktop Priority+ Overflow Hamburger Dropdown -->
+      <div class="nav-more-wrap" id="nav-more-wrap">
+        <button type="button" id="nav-more-btn" class="nav-more-btn" aria-label="More navigation links" aria-expanded="false" aria-controls="nav-more-menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <div class="nav-more-menu" id="nav-more-menu" role="menu"></div>
+      </div>
 
       <!-- Theme Switcher Control -->
       <button id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Toggle Theme">
@@ -70,6 +81,13 @@
       </button>
     </div>
   </header>
+
+  <!-- Watch Party Room Quick-Open Red Playback Button (below header, top-right) -->
+  <a href="index.html#watch-party?rooms=1" class="nav-watch-room-btn" aria-label="Open Watch Party Rooms" title="Watch Party Rooms">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <polygon points="6 3 21 12 6 21 6 3"></polygon>
+    </svg>
+  </a>
 
   <!-- Main OBE Cracked Container -->
   <main class="main-content" id="obe-app">

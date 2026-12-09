@@ -1,1 +1,6 @@
+
+env-config.js
+.env
+.env.local
+scratch/
 temp/
