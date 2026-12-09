@@ -6,7 +6,7 @@
       "discussions": [
         {
           "discussionId": "tech-disc-2.4",
-          "title": "Linux Fundamentals 02 [3rd Class]",
+          "title": "Linux Fundamentals 3",
           "semester": "Autumn 2026",
           "instructor": "Redhat_G5",
           "description": "",
@@ -15,7 +15,7 @@
         },
         {
           "discussionId": "tech-disc-2.3",
-          "title": "Linux Fundamentals 01 [2nd Class]",
+          "title": "Linux Fundamentals 2",
           "semester": "Autumn 2026",
           "instructor": "Redhat_G5",
           "description": "",
@@ -24,7 +24,7 @@
         },
         {
           "discussionId": "tech-disc-2.2",
-          "title": "Kali Linux 1st Class [Part 02]",
+          "title": "Kali Linux Class-1.2",
           "semester": "Autumn 2026",
           "instructor": "Redhat_G5",
           "description": "",
@@ -33,7 +33,7 @@
         },
         {
           "discussionId": "tech-disc-2.1",
-          "title": "Kali Linux 1st Class [Part 01]",
+          "title": "Kali Linux Class-1.1",
           "semester": "Autumn 2026",
           "instructor": "Redhat_G5",
           "description": "",
