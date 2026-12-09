@@ -2,22 +2,40 @@
   "topics": [
     {
       "topicId": "tech-disc-2",
-      "topicName": "#2 — Kali Linux",
+      "topicName": "#2 — Linux Fundamentals by Redhat_G5",
       "discussions": [
         {
-          "discussionId": "tech-disc-2.2",
-          "title": "Kali Linux 1st Class Part 02 002",
+          "discussionId": "tech-disc-2.4",
+          "title": "Linux Fundamentals 02 [3rd Class]",
           "semester": "Autumn 2026",
-          "instructor": "",
+          "instructor": "Redhat_G5",
+          "description": "",
+          "videoUrl": "https://youtu.be/h37PHyBAQTk",
+          "notesUrl": ""
+        },
+        {
+          "discussionId": "tech-disc-2.3",
+          "title": "Linux Fundamentals 01 [2nd Class]",
+          "semester": "Autumn 2026",
+          "instructor": "Redhat_G5",
+          "description": "",
+          "videoUrl": "https://youtu.be/tfatikeQwUU",
+          "notesUrl": ""
+        },
+        {
+          "discussionId": "tech-disc-2.2",
+          "title": "Kali Linux 1st Class [Part 02]",
+          "semester": "Autumn 2026",
+          "instructor": "Redhat_G5",
           "description": "",
           "videoUrl": "https://youtu.be/eeh2nRRMKLc",
           "notesUrl": ""
         },
         {
           "discussionId": "tech-disc-2.1",
-          "title": "Kali Linux 1st Class Part 01",
+          "title": "Kali Linux 1st Class [Part 01]",
           "semester": "Autumn 2026",
-          "instructor": "",
+          "instructor": "Redhat_G5",
           "description": "",
           "videoUrl": "https://youtu.be/lKJSEcNru5Q",
           "notesUrl": ""
