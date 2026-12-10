@@ -11,7 +11,10 @@
           "instructor": "Redhat_G5",
           "description": "",
           "videoUrl": "https://youtu.be/h37PHyBAQTk",
-          "notesUrl": ""
+          "notesUrl": [
+            "render.html?file=note/transcripts/linuxFundamentals-3/EnglishTranscript[LF-3].md",
+            "render.html?file=note/transcripts/linuxFundamentals-3/BanglaTranscript[LF-3].md"
+          ]
         },
         {
           "discussionId": "tech-disc-2.3",
@@ -20,7 +23,10 @@
           "instructor": "Redhat_G5",
           "description": "",
           "videoUrl": "https://youtu.be/tfatikeQwUU",
-          "notesUrl": ""
+          "notesUrl": [
+            "render.html?file=note/transcripts/linuxFundamentals-2/EnglishTranscript[LF-2]",
+            "render.html?file=note/transcripts/linuxFundamentals-2/BanglaTranscript[LF-2].md"
+          ]
         },
         {
           "discussionId": "tech-disc-2.2",
@@ -29,7 +35,10 @@
           "instructor": "Redhat_G5",
           "description": "",
           "videoUrl": "https://youtu.be/eeh2nRRMKLc",
-          "notesUrl": ""
+          "notesUrl": [
+            "render.html?file=note/transcripts/linuxFundamentals-1.2/EnglishTranscript[LF-1.2].md",
+            "render.html?file=note/transcripts/linuxFundamentals-1.2/BanglaTranscript[LF-1.2].md"
+          ]
         },
         {
           "discussionId": "tech-disc-2.1",
@@ -38,7 +47,10 @@
           "instructor": "Redhat_G5",
           "description": "",
           "videoUrl": "https://youtu.be/lKJSEcNru5Q",
-          "notesUrl": ""
+          "notesUrl": [
+            "render.html?file=note/transcripts/linuxFundamentals-1.2/EnglishTranscript[LF-1.12].md",
+            "render.html?file=note/transcripts/linuxFundamentals-1.2/BanglaTranscript[LF-1.21].md"
+          ]
         }
       ]
     },
