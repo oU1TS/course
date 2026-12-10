@@ -24,7 +24,7 @@
           "description": "",
           "videoUrl": "https://youtu.be/tfatikeQwUU",
           "notesUrl": [
-            "render.html?file=note/transcripts/linuxFundamentals-2/EnglishTranscript[LF-2]",
+            "render.html?file=note/transcripts/linuxFundamentals-2/EnglishTranscript[LF-2].md",
             "render.html?file=note/transcripts/linuxFundamentals-2/BanglaTranscript[LF-2].md"
           ]
         },
