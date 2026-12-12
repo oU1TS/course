@@ -5,6 +5,16 @@
       "topicName": "#3 — AI and ML Discussions by Nelo_Angelo",
       "discussions": [
         {
+          "discussionId": "tech-disc-3.2",
+          "title": "AI and ML Discussion 2",
+          "semester": "Autumn 2026",
+          "instructor": "Nelo_Angelo",
+          "description": "",
+          "videoUrl": "https://youtu.be/VAJXFUCuUJA",
+          "backupVideoUrl": "https://youtu.be/3DlYW4odhBo",
+          "notesUrl": []
+        },
+        {
           "discussionId": "tech-disc-3.1",
           "title": "AI and ML Discussion 1",
           "semester": "Autumn 2026",
