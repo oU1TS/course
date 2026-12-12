@@ -39,6 +39,7 @@ document.addEventListener('DOMContentLoaded', () => {
   let adminsState = null;    // Holds json/admins.json content
   let watchPartyState = null; // Holds json/watch_party.json content
   let clubClassesState = null; // Holds json/club_classes.json content
+  let facultyGuidesState = null; // Holds json/faculty_guides.json content
   let isDataLoading = false;
 
   // Central Database & Auth State (shared oU1TS Supabase project)
@@ -924,6 +925,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const courseData = (data && data.courseData) || { courses: [] };
       const techData = (data && data.techData) || { discussions: [] };
       const clubData = (data && data.clubData) || { discussions: [] };
+      const facultyGuidesData = (data && data.facultyGuidesData) || { discussions: [] };
 
       function collectTopicDiscussions(topics) {
         if (!Array.isArray(topics)) return [];
@@ -940,6 +942,9 @@ document.addEventListener('DOMContentLoaded', () => {
       const clubClasses = clubData.topics
         ? collectTopicDiscussions(clubData.topics)
         : (clubData.discussions || []);
+      const facultyGuides = facultyGuidesData.topics
+        ? collectTopicDiscussions(facultyGuidesData.topics)
+        : (facultyGuidesData.discussions || []);
 
       // Calculate total counts
       let totalCourseLectures = 0;
@@ -947,6 +952,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const totalTechDiscussions = techDiscussions.length;
       const totalClubClasses = clubClasses.length;
+      const totalFacultyGuides = facultyGuides.length;
 
       // Helper function to build a single discussion item card HTML
       function renderDiscussionCard(item) {
@@ -1155,6 +1161,11 @@ document.addEventListener('DOMContentLoaded', () => {
         clubClasses,
         'No classes by the club available yet. Coming soon.'
       );
+      const facultyGuidesHtml = renderTopicsOrFlat(
+        facultyGuidesData,
+        facultyGuides,
+        'No faculty guides available yet.'
+      );
 
       // Build Course Discussions Accordion HTML
       let courseAccordionHtml = '';
@@ -1331,6 +1342,28 @@ document.addEventListener('DOMContentLoaded', () => {
               </div>
               <div class="root-accordion-content" id="classes-by-the-club-content" style="max-height: 0;">
                 ${clubClassesHtml}
+              </div>
+            </div>
+
+            <!-- Root Dropdown Menu 4: Faculty Guides -->
+            <div class="root-accordion-item" id="root-section-faculty-guides">
+              <div style="display: flex; align-items: center; justify-content: space-between; padding-right: 1rem; position: relative;">
+                <button class="root-accordion-header" aria-expanded="false" aria-controls="faculty-guides-content" style="flex: 1; padding-right: 2.5rem; position: relative;">
+                  <span class="root-title-text">Faculty Guides</span>
+                  <svg class="accordion-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                  <span class="root-count">${totalFacultyGuides}</span>
+                </button>
+                <button class="btn-copy-id" data-copy-type="section" data-copy-id="faculty-guides" title="Copy Faculty Guides Link" style="flex-shrink: 0; margin-left: 0.5rem;">
+                  <svg class="copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                    <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                  </svg>
+                </button>
+              </div>
+              <div class="root-accordion-content" id="faculty-guides-content" style="max-height: 0;">
+                ${facultyGuidesHtml}
               </div>
             </div>
           </div>
@@ -2024,6 +2057,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (cleanName === 'admins.json' && adminsState) return adminsState;
     if (cleanName === 'watch_party.json' && watchPartyState) return watchPartyState;
     if (cleanName === 'club_classes.json' && clubClassesState) return clubClassesState;
+    if (cleanName === 'faculty_guides.json' && facultyGuidesState) return facultyGuidesState;
     if (isDataLoading) return null;
 
     isDataLoading = true;
@@ -2043,6 +2077,7 @@ document.addEventListener('DOMContentLoaded', () => {
       else if (cleanName === 'admins.json') adminsState = data;
       else if (cleanName === 'watch_party.json') watchPartyState = data;
       else if (cleanName === 'club_classes.json') clubClassesState = data;
+      else if (cleanName === 'faculty_guides.json') facultyGuidesState = data;
       return data;
     } catch (err) {
       console.error(`Error fetching ${fileName}:`, err);
@@ -2179,7 +2214,8 @@ document.addEventListener('DOMContentLoaded', () => {
       const courseData = await fetchAppData('json/course.json');
       const techData = await fetchAppData('json/technical.json');
       const clubData = await fetchAppData('json/club_classes.json');
-      data = { courseData, techData, clubData };
+      const facultyGuidesData = await fetchAppData('json/faculty_guides.json');
+      data = { courseData, techData, clubData, facultyGuidesData };
     } else if (renderKey === 'watchParty') {
       data = await fetchAppData('json/watch_party.json');
     } else if (renderKey === 'resources') {

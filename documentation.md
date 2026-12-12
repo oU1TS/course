@@ -22,6 +22,7 @@ c:\Users\gsmur\Documents\GitHub\[oU1TS]\course
 │   ├── lecture.json    # Synced content database for recorded peer classes and lectures
 │   ├── technical.json  # Content database for technical discussions and workshops
 │   ├── club_classes.json # Content database for Classes by the Club sessions
+│   ├── faculty_guides.json # Content database for Faculty Guides sessions
 │   ├── resource.json   # Content database for academic toolkits, drives, and trackers
 │   ├── obe_data.json   # Content database for CO/PO outcome mappings, K-profiles, and sandbox tasks
 │   └── admins.json     # Content database for department batchwise student admins and support links
@@ -109,7 +110,10 @@ graph TD
 
 ## 🕒 Version History
 
-### 🔗 v1.9.2 — AI & ML Technical Discussions & Backup Video Support (Current)
+### 🔗 v1.9.3 — Faculty Guides Dropdown (Current)
+* **Faculty Guides (`json/faculty_guides.json`, `app.js`)**: Added a new **Faculty Guides** root dropdown (`#root-section-faculty-guides`) in the Discussions view backed by `json/faculty_guides.json`, cached in `facultyGuidesState`, and rendered via `renderTopicsOrFlat()`. Added the first entry: `Competitive Programming Guide by Akash Sir` (`faculty-guide-1`).
+
+### 🔗 v1.9.2 — AI & ML Technical Discussions & Backup Video Support
 * **New Technical Discussions Topic (`tech-disc-3`)**: Added `#3 — AI and ML Discussions by Nelo_Angelo` (`tech-disc-3.1`) to `json/technical.json` with primary (`videoUrl`) and backup (`backupVideoUrl`) YouTube links.
 * **Optional Backup Video Button (`app.js`)**: Updated `renderDiscussionCard()` to render an additional **Backup Video** `.btn-video` button when `item.backupVideoUrl` is present.
 

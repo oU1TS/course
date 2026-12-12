@@ -34,6 +34,7 @@ Here is a summary of the main files in this repository:
 | **[json/course.json](json/course.json)** | Content database for recorded peer classes and course lectures indexed by `courseId`. |
 | **[json/technical.json](json/technical.json)** | Content database for technical workshops and discussions grouped by sequence/topic (`topicId`). |
 | **[json/club_classes.json](json/club_classes.json)** | Content database for Classes by the Club sessions grouped by topic (`topicId`) and optional nested `subtopics` (e.g., batch layers like `CSE-60`). |
+| **[json/faculty_guides.json](json/faculty_guides.json)** | Content database for Faculty Guides sessions (`discussions` or `topics`). |
 | **[json/resource.json](json/resource.json)** | Curated academic resources, toolkits, drive links, and course/lecture mappings. |
 | **[json/obe_data.json](json/obe_data.json)** | Content database for CO/PO outcome mappings, Knowledge Profiles (K-Profile), and sandbox tasks. |
 | **[json/admins.json](json/admins.json)** | Content database for department batchwise student admins and support links. |

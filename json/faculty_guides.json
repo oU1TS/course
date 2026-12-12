@@ -1,0 +1,16 @@
+{
+  "discussions": [
+    {
+      "discussionId": "faculty-guide-1",
+      "title": "Competitive Programming Guide by Akash Sir",
+      "semester": "",
+      "instructor": "Akash Sir",
+      "description": "",
+      "videoUrl": "https://youtu.be/90mBr_Pfcos",
+      "notesUrl": [
+        "render.html?file=note/transcripts/GuideAkashSirOnCP-26/BanglaTranscript[Guide-1].md",
+        "render.html?file=note/transcripts/GuideAkashSirOnCP-26/EnglishTranscript[Guide-1].md"
+      ]
+    }
+  ]
+}
