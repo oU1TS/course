@@ -975,6 +975,15 @@ document.addEventListener('DOMContentLoaded', () => {
         const instructorHtml = item.instructor
           ? `<p class="lecture-instructor">Guided by: <strong>${escapeHTML(item.instructor)}</strong></p>`
           : '';
+        const backupVideoBtnHtml = item.backupVideoUrl
+          ? `<a href="${escapeHTML(item.backupVideoUrl)}" class="card-btn btn-video" data-video-title="${escapeHTML(item.title)} (Backup)" data-video-desc="${escapeHTML(item.description || '')}" data-video-tag="${escapeHTML(item.semester || item.discussionId || 'Backup Video')}" data-progress-type="discussion" data-progress-id="${escapeHTML(item.discussionId)}" target="_blank" rel="noopener noreferrer">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                      <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+                    </svg>
+                    <span>Backup Video</span>
+                  </a>`
+          : '';
 
         return `
           <div class="discussion-accordion-item" id="discussion-${escapeHTML(item.discussionId)}">
@@ -1008,6 +1017,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     </svg>
                     <span>Video Recording</span>
                   </a>
+                  ${backupVideoBtnHtml}
                   ${notesBtnHtml}
                   ${renderProgressButtonsHtml('discussion', item.discussionId, item.title, true)}
                 </div>

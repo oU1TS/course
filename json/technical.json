@@ -1,6 +1,25 @@
 {
   "topics": [
     {
+      "topicId": "tech-disc-3",
+      "topicName": "#3 — AI and ML Discussions by Nelo_Angelo",
+      "discussions": [
+        {
+          "discussionId": "tech-disc-3.1",
+          "title": "AI and ML Discussion 1",
+          "semester": "Autumn 2026",
+          "instructor": "Nelo_Angelo",
+          "description": "",
+          "videoUrl": "https://youtu.be/snCSLjF9k1M",
+          "backupVideoUrl": "https://youtu.be/HqwvyEvB5y4",
+          "notesUrl": [
+            "render.html?file=note/transcripts/AI-ML-1/BanglaTranscript[AI-1].md",
+            "render.html?file=note/transcripts/AI-ML-1/Note_EnglishTranscript[AI-2].md"
+          ]
+        }
+      ]
+    },
+    {
       "topicId": "tech-disc-2",
       "topicName": "#2 — Linux Fundamentals by Redhat_G5",
       "discussions": [

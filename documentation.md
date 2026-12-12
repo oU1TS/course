@@ -109,7 +109,11 @@ graph TD
 
 ## 🕒 Version History
 
-### 🔗 v1.9.1 — Watch Party Multi-Video ~2h Scheduler, Checkboxes & New Playlists (Current)
+### 🔗 v1.9.2 — AI & ML Technical Discussions & Backup Video Support (Current)
+* **New Technical Discussions Topic (`tech-disc-3`)**: Added `#3 — AI and ML Discussions by Nelo_Angelo` (`tech-disc-3.1`) to `json/technical.json` with primary (`videoUrl`) and backup (`backupVideoUrl`) YouTube links.
+* **Optional Backup Video Button (`app.js`)**: Updated `renderDiscussionCard()` to render an additional **Backup Video** `.btn-video` button when `item.backupVideoUrl` is present.
+
+### 🔗 v1.9.1 — Watch Party Multi-Video ~2h Scheduler, Checkboxes & New Playlists
 * **10 Active Playlists (`json/watch_party.json`)**: Added 4 playlists suggested by `Zobayer Hasan (CSE-51)` (`Fun rants about coding!`, `Programming Languages | In One Video`, `C / C++`, `Popular Programming Courses`) plus `Calculus I Course` (`The College Prep School`, 53 videos) with exact video durations (`durationSeconds`, `duration`), removed `Recommended Channels & Platforms`, and made **Active Playlists** a collapsible dropdown (`.wp-playlists-dropdown`).
 * **~2-Hour Day-Session Scheduler & Sorted Timeline (`app.js`, `style.css`)**: Updated `.wp-schedule-timeline` to sort ascending (`Week 1` → `Week 5`), splitting `> 2 hour` videos into `<= 2 hour` timestamped parts (`&t=...&end=...`) with a 15-minute rough-tail tolerance (so ~2h03m videos stay whole), coupling `< 40 min` / short intro videos alongside the next video, and rendering multi-video days as a collapsible dropdown on desktop (`>= 701px`) and a diagonally stacked card deck (`.wp-day-mobile-stack`) on mobile (`<= 700px`).
 * **Dynamic Per-User Shuffled Continuation & 6-Month Reset (`Week 6–10+`)**: After Week 5 ends, or via the preview toggle, Watch Party shuffles all remaining unchecked videos deterministically per user into 5-week sprints (`Week 6–10`, `Week 11–15`, ...). The weekly sequence automatically resets to `Week 1` every 6 months anchored to **January 01** (`Jan 1` & `Jul 1`), and an extended timeline teaser (`.wp-schedule-next-teaser`) displays the next week count below the last week without revealing its content.
