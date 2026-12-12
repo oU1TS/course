@@ -12,7 +12,10 @@
           "description": "",
           "videoUrl": "https://youtu.be/VAJXFUCuUJA",
           "backupVideoUrl": "https://youtu.be/3DlYW4odhBo",
-          "notesUrl": []
+          "notesUrl": [
+            "render.html?file=note/transcripts/AI-ML-2/BanglaTranscript[AI-2].md",
+            "render.html?file=note/transcripts/AI-ML-1/Note_EnglishTranscript[AI-2].md"
+          ]
         },
         {
           "discussionId": "tech-disc-3.1",
@@ -24,7 +27,7 @@
           "backupVideoUrl": "https://youtu.be/HqwvyEvB5y4",
           "notesUrl": [
             "render.html?file=note/transcripts/AI-ML-1/BanglaTranscript[AI-1].md",
-            "render.html?file=note/transcripts/AI-ML-1/Note_EnglishTranscript[AI-2].md"
+            "render.html?file=note/transcripts/AI-ML-1/Note_EnglishTranscript[AI-1].md"
           ]
         }
       ]
