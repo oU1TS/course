@@ -1790,6 +1790,14 @@ body.light-theme .modal-wrapper {
   }
 }
 
+/* Narrow Mobile Screens (smaller than 480px standard) */
+@media (max-width: 479px) {
+  html {
+    zoom: 90%;
+    overflow-x: hidden;
+  }
+}
+
 
 
 /* ==========================================================================

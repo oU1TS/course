@@ -110,7 +110,10 @@ graph TD
 
 ## 🕒 Version History
 
-### 🔗 v1.9.3 — Faculty Guides Dropdown (Current)
+### 🔗 v1.9.4 — Narrow Mobile Horizontal Clipping Fix (Current)
+* **Narrow Mobile Zoom (`style.css`, `css/render.css`)**: Added `@media (max-width: 479px)` setting `zoom: 90%` and `overflow-x: hidden` on `html` so viewports narrower than the `480px` mobile standard scale proportionally without horizontal clipping across both the main portal and the Markdown viewer.
+
+### 🔗 v1.9.3 — Faculty Guides Dropdown
 * **Faculty Guides (`json/faculty_guides.json`, `app.js`)**: Added a new **Faculty Guides** root dropdown (`#root-section-faculty-guides`) in the Discussions view backed by `json/faculty_guides.json`, cached in `facultyGuidesState`, and rendered via `renderTopicsOrFlat()`. Added the first entry: `Competitive Programming Guide by Akash Sir` (`faculty-guide-1`).
 * **AI & ML Discussion 2 (`json/technical.json`)**: Added `tech-disc-3.2` under `#3 — AI and ML Discussions by Nelo_Angelo` with primary (`videoUrl`) and backup (`backupVideoUrl`) YouTube links.
 * **Club CP Class (`json/club_classes.json`)**: Added `club-cp-8` (`C++ Basics and Career discussion`) at the top of `CSE-60` under `CP Classes`.
