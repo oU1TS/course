@@ -113,6 +113,7 @@ graph TD
 ### 🔗 v1.9.3 — Faculty Guides Dropdown (Current)
 * **Faculty Guides (`json/faculty_guides.json`, `app.js`)**: Added a new **Faculty Guides** root dropdown (`#root-section-faculty-guides`) in the Discussions view backed by `json/faculty_guides.json`, cached in `facultyGuidesState`, and rendered via `renderTopicsOrFlat()`. Added the first entry: `Competitive Programming Guide by Akash Sir` (`faculty-guide-1`).
 * **AI & ML Discussion 2 (`json/technical.json`)**: Added `tech-disc-3.2` under `#3 — AI and ML Discussions by Nelo_Angelo` with primary (`videoUrl`) and backup (`backupVideoUrl`) YouTube links.
+* **Club CP Class (`json/club_classes.json`)**: Added `club-cp-8` (`C++ Basics and Career discussion`) at the top of `CSE-60` under `CP Classes`.
 
 ### 🔗 v1.9.2 — AI & ML Technical Discussions & Backup Video Support
 * **New Technical Discussions Topic (`tech-disc-3`)**: Added `#3 — AI and ML Discussions by Nelo_Angelo` (`tech-disc-3.1`) to `json/technical.json` with primary (`videoUrl`) and backup (`backupVideoUrl`) YouTube links.

@@ -47,6 +47,15 @@
           "topicName": "CSE-60",
           "discussions": [
             {
+              "discussionId": "club-cp-8",
+              "title": "C++ Basics and Career discussion",
+              "semester": "",
+              "instructor": "",
+              "description": "",
+              "videoUrl": "https://youtu.be/l7W8JB5vaOw",
+              "notesUrl": ""
+            },
+            {
               "discussionId": "club-cp-7",
               "title": "7th CP Class",
               "semester": "",
